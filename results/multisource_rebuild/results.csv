@@ -1,0 +1,41 @@
+test_set,probe,preparation,arm,n,accuracy,balanced_accuracy,precision,pneumonia_recall,normal_specificity,f1,tp,fn,tn,fp
+original_internal_test,old_2class,original,probe only,1400,0.985,0.985,0.9913,0.9786,0.9914,0.9849,685,15,694,6
+original_internal_test,old_2class,tidied,probe only,1400,0.9407,0.9407,0.9952,0.8857,0.9957,0.9373,620,80,697,3
+original_internal_test,control,tidied,probe only,1400,0.9179,0.9179,0.8926,0.95,0.8857,0.9204,665,35,620,80
+original_internal_test,multisource,tidied,probe only,1400,0.9086,0.9086,0.904,0.9143,0.9029,0.9091,640,60,632,68
+original_internal_test,prompt only,tidied,prompt only,1400,0.9,0.9,0.8544,0.9643,0.8357,0.906,675,25,585,115
+original_internal_test,old_2class,original,probe + prompt 50/50,1400,0.9857,0.9857,0.9899,0.9814,0.99,0.9857,687,13,693,7
+original_internal_test,control,tidied,probe + prompt 50/50,1400,0.9314,0.9314,0.907,0.9614,0.9014,0.9334,673,27,631,69
+original_internal_test,multisource,tidied,probe + prompt 50/50,1400,0.9321,0.9321,0.9207,0.9457,0.9186,0.9331,662,38,643,57
+new_multisource_test,old_2class,original,probe only,300,0.85,0.85,0.9565,0.7333,0.9667,0.8302,110,40,145,5
+new_multisource_test,old_2class,tidied,probe only,300,0.8267,0.8267,0.9623,0.68,0.9733,0.7969,102,48,146,4
+new_multisource_test,control,tidied,probe only,300,0.9133,0.9133,0.9189,0.9067,0.92,0.9128,136,14,138,12
+new_multisource_test,multisource,tidied,probe only,300,0.8667,0.8667,0.8986,0.8267,0.9067,0.8611,124,26,136,14
+new_multisource_test,prompt only,tidied,prompt only,300,0.84,0.84,0.7965,0.9133,0.7667,0.8509,137,13,115,35
+new_multisource_test,old_2class,original,probe + prompt 50/50,300,0.87,0.87,0.9587,0.7733,0.9667,0.8561,116,34,145,5
+new_multisource_test,control,tidied,probe + prompt 50/50,300,0.9267,0.9267,0.9267,0.9267,0.9267,0.9267,139,11,139,11
+new_multisource_test,multisource,tidied,probe + prompt 50/50,300,0.8867,0.8867,0.8867,0.8867,0.8867,0.8867,133,17,133,17
+indiana_80,old_2class,original,probe only,80,0.65,0.65,1.0,0.3,1.0,0.4615,12,28,40,0
+indiana_80,old_2class,tidied,probe only,80,0.6375,0.6375,1.0,0.275,1.0,0.4314,11,29,40,0
+indiana_80,control,tidied,probe only,80,0.875,0.875,0.9167,0.825,0.925,0.8684,33,7,37,3
+indiana_80,multisource,tidied,probe only,80,0.825,0.825,0.8611,0.775,0.875,0.8158,31,9,35,5
+indiana_80,prompt only,tidied,prompt only,80,0.8625,0.8625,0.9677,0.75,0.975,0.8451,30,10,39,1
+indiana_80,old_2class,original,probe + prompt 50/50,80,0.7375,0.7375,1.0,0.475,1.0,0.6441,19,21,40,0
+indiana_80,control,tidied,probe + prompt 50/50,80,0.875,0.875,0.9412,0.8,0.95,0.8649,32,8,38,2
+indiana_80,multisource,tidied,probe + prompt 50/50,80,0.875,0.875,0.9412,0.8,0.95,0.8649,32,8,38,2
+indiana_40,old_2class,original,probe only,40,0.6,0.6,1.0,0.2,1.0,0.3333,4,16,20,0
+indiana_40,old_2class,tidied,probe only,40,0.575,0.575,1.0,0.15,1.0,0.2609,3,17,20,0
+indiana_40,control,tidied,probe only,40,0.9,0.9,0.9444,0.85,0.95,0.8947,17,3,19,1
+indiana_40,multisource,tidied,probe only,40,0.825,0.825,0.8421,0.8,0.85,0.8205,16,4,17,3
+indiana_40,prompt only,tidied,prompt only,40,0.85,0.85,0.9375,0.75,0.95,0.8333,15,5,19,1
+indiana_40,old_2class,original,probe + prompt 50/50,40,0.7,0.7,1.0,0.4,1.0,0.5714,8,12,20,0
+indiana_40,control,tidied,probe + prompt 50/50,40,0.9,0.9,1.0,0.8,1.0,0.8889,16,4,20,0
+indiana_40,multisource,tidied,probe + prompt 50/50,40,0.875,0.875,0.9412,0.8,0.95,0.8649,16,4,19,1
+nih_existing_eval,old_2class,original,probe only,600,0.625,0.625,0.7953,0.3367,0.9133,0.4731,101,199,274,26
+nih_existing_eval,old_2class,tidied,probe only,600,0.6167,0.6167,0.7917,0.3167,0.9167,0.4524,95,205,275,25
+nih_existing_eval,control,tidied,probe only,600,0.6683,0.6683,0.6667,0.6733,0.6633,0.67,202,98,199,101
+nih_existing_eval,multisource,tidied,probe only,600,0.6733,0.6733,0.708,0.59,0.7567,0.6436,177,123,227,73
+nih_existing_eval,prompt only,tidied,prompt only,600,0.6917,0.6917,0.7032,0.6633,0.72,0.6827,199,101,216,84
+nih_existing_eval,old_2class,original,probe + prompt 50/50,600,0.64,0.64,0.7838,0.3867,0.8933,0.5179,116,184,268,32
+nih_existing_eval,control,tidied,probe + prompt 50/50,600,0.6733,0.6733,0.6745,0.67,0.6767,0.6722,201,99,203,97
+nih_existing_eval,multisource,tidied,probe + prompt 50/50,600,0.69,0.69,0.7143,0.6333,0.7467,0.6714,190,110,224,76

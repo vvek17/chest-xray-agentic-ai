@@ -1,0 +1,12 @@
+{
+  "control": {
+    "best_round": 4,
+    "val_accuracy": 0.84,
+    "n_train": 1400
+  },
+  "multisource": {
+    "best_round": 3,
+    "val_accuracy": 0.8267,
+    "n_train": 1400
+  }
+}

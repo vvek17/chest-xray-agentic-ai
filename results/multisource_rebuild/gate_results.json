@@ -1,0 +1,118 @@
+{
+  "gate_a_original_files": {
+    "when": "before",
+    "n_train": 2100,
+    "n_check": 300,
+    "balanced_accuracy": 0.6967,
+    "ci95_low": 0.6451,
+    "ci95_high": 0.7456,
+    "confusion_rows_truth": [
+      [
+        "",
+        "said Normal",
+        "said Pneumonia"
+      ],
+      [
+        "really Normal",
+        104,
+        46
+      ],
+      [
+        "really Pneumonia",
+        45,
+        105
+      ]
+    ],
+    "most_useful_facts": [
+      [
+        "file size",
+        0.3596
+      ],
+      [
+        "size per pixel",
+        0.3148
+      ],
+      [
+        "height",
+        0.0864
+      ],
+      [
+        "pixels",
+        0.0807
+      ],
+      [
+        "width",
+        0.0757
+      ],
+      [
+        "shape ratio",
+        0.0549
+      ],
+      [
+        "is JPEG",
+        0.0279
+      ]
+    ]
+  },
+  "gate_b_after_tidying": {
+    "when": "after",
+    "n_train": 2100,
+    "n_check": 300,
+    "balanced_accuracy": 0.5733,
+    "ci95_low": 0.512,
+    "ci95_high": 0.6241,
+    "confusion_rows_truth": [
+      [
+        "",
+        "said Normal",
+        "said Pneumonia"
+      ],
+      [
+        "really Normal",
+        93,
+        57
+      ],
+      [
+        "really Pneumonia",
+        71,
+        79
+      ]
+    ],
+    "most_useful_facts": [
+      [
+        "size per pixel",
+        0.507
+      ],
+      [
+        "file size",
+        0.493
+      ],
+      [
+        "width",
+        0.0
+      ],
+      [
+        "height",
+        0.0
+      ],
+      [
+        "shape ratio",
+        0.0
+      ],
+      [
+        "pixels",
+        0.0
+      ],
+      [
+        "is JPEG",
+        0.0
+      ]
+    ]
+  },
+  "gate_c_source_balance": {
+    "passed": true,
+    "unbalanced_cells": [],
+    "best_guess_from_source_alone": 0.5
+  },
+  "note": "Gates A and B are reports only. Gate C must pass before training."
+}

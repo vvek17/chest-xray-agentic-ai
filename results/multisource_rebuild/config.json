@@ -1,0 +1,42 @@
+{
+  "what_we_are_testing": "Does training on two hospitals instead of one help the model work on a third hospital?",
+  "classes": [
+    "Normal",
+    "Pneumonia"
+  ],
+  "seed": 42,
+  "pictures_per_source_per_class": 500,
+  "split_sizes_per_source_per_class": {
+    "train": 350,
+    "val": 75,
+    "test": 75
+  },
+  "max_pictures_per_patient": 3,
+  "image_preparation": "grey, centred black square, 512x512 Lanczos, saved as PNG",
+  "backbone": {
+    "name": "google/medsiglip-448",
+    "frozen": true,
+    "feature_size": 1152
+  },
+  "probe": {
+    "type": "one nn.Linear(1152,2)",
+    "optimiser": "Adam",
+    "learning_rate": 0.001,
+    "rounds": 10,
+    "kept": "best round on validation"
+  },
+  "probes_trained": {
+    "guangzhou_control": "1,400 Guangzhou pictures only",
+    "multisource": "700 Guangzhou + 700 NIH pictures"
+  },
+  "baseline_checkpoint": "models/probe_medsiglip-448_2class.pth",
+  "baseline_sha256": "7bde4c98d993d72afc6fdc6c9bfe55d71f19b98cc99b42bd637fc3fa9736e076",
+  "nih_mirror": "alkzar90/NIH-Chest-X-ray-dataset",
+  "nih_revision": "36778e3b0e4f4b4fad31d1728d6190f3eda5b543",
+  "held_out_completely": "Indiana (data/external/IU_Indiana) - never used for training, validation or any choice",
+  "gates": {
+    "A": "report only",
+    "B": "report only",
+    "C": "must pass before training"
+  }
+}

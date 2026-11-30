@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "device_used": "mps",
+  "libraries": {
+    "torch": "2.14.0",
+    "transformers": "5.19.0",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "pillow": "12.3.0",
+    "scipy": "1.18.1"
+  }
+}
