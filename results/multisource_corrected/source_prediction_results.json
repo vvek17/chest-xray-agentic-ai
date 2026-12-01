@@ -1,0 +1,8 @@
+{
+  "hospital_from_embeddings_balanced_accuracy": 0.9967,
+  "illness_within_each_hospital_balanced_accuracy": {
+    "Guangzhou": 0.9467,
+    "NIH": 0.76
+  },
+  "note": "A high hospital score is expected and allowed. It only matters that hospital no longer lines up with illness, which Gate C checks."
+}

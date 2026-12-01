@@ -1,0 +1,92 @@
+test_set,probe,preparation,arm,n,accuracy,balanced_accuracy,precision,pneumonia_recall,normal_specificity,f1,roc_auc,tp,fn,tn,fp,combo_fixed_probe_errors,combo_broke_correct_probe
+original_internal_test,prompt_only,tidied,prompt only,1400,0.9,0.9,0.8544,0.9643,0.8357,0.906,0.9719,675,25,585,115,,
+original_internal_test,old_2class,original,probe only,1400,0.985,0.985,0.9913,0.9786,0.9914,0.9849,0.9992,685,15,694,6,,
+original_internal_test,old_2class,original,probe + prompt 50/50,1400,0.9857,0.9857,0.9899,0.9814,0.99,0.9857,0.9978,687,13,693,7,4,3
+original_internal_test,old_2class,tidied,probe only,1400,0.9407,0.9407,0.9952,0.8857,0.9957,0.9373,0.9978,620,80,697,3,,
+original_internal_test,old_2class,tidied,probe + prompt 50/50,1400,0.95,0.95,0.9953,0.9043,0.9957,0.9476,0.9935,633,67,697,3,14,1
+original_internal_test,control,tidied,probe only,1400,0.9279,0.9279,0.9309,0.9243,0.9314,0.9276,0.9828,647,53,652,48,,
+original_internal_test,control,tidied,probe + prompt 50/50,1400,0.9336,0.9336,0.9281,0.94,0.9271,0.934,0.983,658,42,649,51,17,9
+original_internal_test,multisource,tidied,probe only,1400,0.9164,0.9164,0.9182,0.9143,0.9186,0.9162,0.9742,640,60,643,57,,
+original_internal_test,multisource,tidied,probe + prompt 50/50,1400,0.9321,0.9321,0.9207,0.9457,0.9186,0.9331,0.9819,662,38,643,57,34,12
+original_internal_test,guangzhou_350,tidied,probe only,1400,0.9079,0.9079,0.8916,0.9286,0.8871,0.9097,0.9714,650,50,621,79,,
+original_internal_test,guangzhou_350,tidied,probe + prompt 50/50,1400,0.9214,0.9214,0.9052,0.9414,0.9014,0.923,0.9775,659,41,631,69,22,3
+original_internal_test,nih_350,tidied,probe only,1400,0.8514,0.8514,0.9141,0.7757,0.9271,0.8393,0.9446,543,157,649,51,,
+original_internal_test,nih_350,tidied,probe + prompt 50/50,1400,0.8914,0.8914,0.8948,0.8871,0.8957,0.891,0.9615,621,79,627,73,80,24
+new_test_all,prompt_only,tidied,prompt only,300,0.82,0.82,0.7697,0.9133,0.7267,0.8354,0.9252,137,13,109,41,,
+new_test_all,old_2class,original,probe only,300,0.85,0.85,0.9565,0.7333,0.9667,0.8302,0.9002,110,40,145,5,,
+new_test_all,old_2class,original,probe + prompt 50/50,300,0.8733,0.8733,0.959,0.78,0.9667,0.8603,0.9336,117,33,145,5,7,0
+new_test_all,old_2class,tidied,probe only,300,0.8333,0.8333,0.9717,0.6867,0.98,0.8047,0.9081,103,47,147,3,,
+new_test_all,old_2class,tidied,probe + prompt 50/50,300,0.8533,0.8533,0.9732,0.7267,0.98,0.8321,0.934,109,41,147,3,6,0
+new_test_all,control,tidied,probe only,300,0.9067,0.9067,0.9236,0.8867,0.9267,0.9048,0.9505,133,17,139,11,,
+new_test_all,control,tidied,probe + prompt 50/50,300,0.9133,0.9133,0.9133,0.9133,0.9133,0.9133,0.9428,137,13,137,13,4,2
+new_test_all,multisource,tidied,probe only,300,0.8967,0.8967,0.9103,0.88,0.9133,0.8949,0.953,132,18,137,13,,
+new_test_all,multisource,tidied,probe + prompt 50/50,300,0.8933,0.8933,0.8882,0.9,0.8867,0.894,0.944,135,15,133,17,4,5
+new_test_all,guangzhou_350,tidied,probe only,300,0.9033,0.9033,0.8903,0.92,0.8867,0.9049,0.9412,138,12,133,17,,
+new_test_all,guangzhou_350,tidied,probe + prompt 50/50,300,0.9167,0.9167,0.9032,0.9333,0.9,0.918,0.9417,140,10,135,15,4,0
+new_test_all,nih_350,tidied,probe only,300,0.8533,0.8533,0.8897,0.8067,0.9,0.8462,0.9203,121,29,135,15,,
+new_test_all,nih_350,tidied,probe + prompt 50/50,300,0.86,0.86,0.86,0.86,0.86,0.86,0.927,129,21,129,21,8,6
+new_test_guangzhou,prompt_only,tidied,prompt only,150,0.8,0.8,0.7143,1.0,0.6,0.8333,0.9728,75,0,45,30,,
+new_test_guangzhou,old_2class,original,probe only,150,0.98,0.98,0.9737,0.9867,0.9733,0.9801,0.9977,74,1,73,2,,
+new_test_guangzhou,old_2class,original,probe + prompt 50/50,150,0.9867,0.9867,0.974,1.0,0.9733,0.9868,0.9989,75,0,73,2,1,0
+new_test_guangzhou,old_2class,tidied,probe only,150,0.94,0.94,1.0,0.88,1.0,0.9362,0.9961,66,9,75,0,,
+new_test_guangzhou,old_2class,tidied,probe + prompt 50/50,150,0.9533,0.9533,1.0,0.9067,1.0,0.951,0.9931,68,7,75,0,2,0
+new_test_guangzhou,control,tidied,probe only,150,0.9667,0.9667,0.9605,0.9733,0.96,0.9669,0.9961,73,2,72,3,,
+new_test_guangzhou,control,tidied,probe + prompt 50/50,150,0.9733,0.9733,0.9494,1.0,0.9467,0.974,0.9968,75,0,71,4,2,1
+new_test_guangzhou,multisource,tidied,probe only,150,0.96,0.96,0.9726,0.9467,0.9733,0.9595,0.9973,71,4,73,2,,
+new_test_guangzhou,multisource,tidied,probe + prompt 50/50,150,0.9533,0.9533,0.9359,0.9733,0.9333,0.9542,0.9961,73,2,70,5,2,3
+new_test_guangzhou,guangzhou_350,tidied,probe only,150,0.9533,0.9533,0.9359,0.9733,0.9333,0.9542,0.9936,73,2,70,5,,
+new_test_guangzhou,guangzhou_350,tidied,probe + prompt 50/50,150,0.9667,0.9667,0.9375,1.0,0.9333,0.9677,0.9956,75,0,70,5,2,0
+new_test_guangzhou,nih_350,tidied,probe only,150,0.86,0.86,0.9091,0.8,0.92,0.8511,0.9463,60,15,69,6,,
+new_test_guangzhou,nih_350,tidied,probe + prompt 50/50,150,0.8733,0.8733,0.859,0.8933,0.8533,0.8758,0.9621,67,8,64,11,7,5
+new_test_nih,prompt_only,tidied,prompt only,150,0.84,0.84,0.8493,0.8267,0.8533,0.8378,0.9225,62,13,64,11,,
+new_test_nih,old_2class,original,probe only,150,0.72,0.72,0.9231,0.48,0.96,0.6316,0.8841,36,39,72,3,,
+new_test_nih,old_2class,original,probe + prompt 50/50,150,0.76,0.76,0.9333,0.56,0.96,0.7,0.9195,42,33,72,3,6,0
+new_test_nih,old_2class,tidied,probe only,150,0.7267,0.7267,0.925,0.4933,0.96,0.6435,0.8814,37,38,72,3,,
+new_test_nih,old_2class,tidied,probe + prompt 50/50,150,0.7533,0.7533,0.9318,0.5467,0.96,0.6891,0.9195,41,34,72,3,4,0
+new_test_nih,control,tidied,probe only,150,0.8467,0.8467,0.8824,0.8,0.8933,0.8392,0.9106,60,15,67,8,,
+new_test_nih,control,tidied,probe + prompt 50/50,150,0.8533,0.8533,0.8732,0.8267,0.88,0.8493,0.9253,62,13,66,9,2,1
+new_test_nih,multisource,tidied,probe only,150,0.8333,0.8333,0.8472,0.8133,0.8533,0.8299,0.8999,61,14,64,11,,
+new_test_nih,multisource,tidied,probe + prompt 50/50,150,0.8333,0.8333,0.8378,0.8267,0.84,0.8322,0.9159,62,13,63,12,2,2
+new_test_nih,guangzhou_350,tidied,probe only,150,0.8533,0.8533,0.8442,0.8667,0.84,0.8553,0.8853,65,10,63,12,,
+new_test_nih,guangzhou_350,tidied,probe + prompt 50/50,150,0.8667,0.8667,0.8667,0.8667,0.8667,0.8667,0.9188,65,10,65,10,2,0
+new_test_nih,nih_350,tidied,probe only,150,0.8467,0.8467,0.8714,0.8133,0.88,0.8414,0.9227,61,14,66,9,,
+new_test_nih,nih_350,tidied,probe + prompt 50/50,150,0.8467,0.8467,0.8611,0.8267,0.8667,0.8435,0.9284,62,13,65,10,1,1
+indiana_80,prompt_only,tidied,prompt only,80,0.8625,0.8625,0.9677,0.75,0.975,0.8451,0.94,30,10,39,1,,
+indiana_80,old_2class,original,probe only,80,0.65,0.65,1.0,0.3,1.0,0.4615,0.8981,12,28,40,0,,
+indiana_80,old_2class,original,probe + prompt 50/50,80,0.7375,0.7375,1.0,0.475,1.0,0.6441,0.9419,19,21,40,0,7,0
+indiana_80,old_2class,tidied,probe only,80,0.6375,0.6375,1.0,0.275,1.0,0.4314,0.9031,11,29,40,0,,
+indiana_80,old_2class,tidied,probe + prompt 50/50,80,0.65,0.65,1.0,0.3,1.0,0.4615,0.9413,12,28,40,0,1,0
+indiana_80,control,tidied,probe only,80,0.875,0.875,0.9688,0.775,0.975,0.8611,0.9225,31,9,39,1,,
+indiana_80,control,tidied,probe + prompt 50/50,80,0.8875,0.8875,0.9697,0.8,0.975,0.8767,0.9425,32,8,39,1,2,1
+indiana_80,multisource,tidied,probe only,80,0.8875,0.8875,0.9429,0.825,0.95,0.88,0.93,33,7,38,2,,
+indiana_80,multisource,tidied,probe + prompt 50/50,80,0.875,0.875,0.9412,0.8,0.95,0.8649,0.9356,32,8,38,2,1,2
+indiana_80,guangzhou_350,tidied,probe only,80,0.9,0.9,0.9706,0.825,0.975,0.8919,0.9344,33,7,39,1,,
+indiana_80,guangzhou_350,tidied,probe + prompt 50/50,80,0.8875,0.8875,0.9697,0.8,0.975,0.8767,0.9437,32,8,39,1,0,1
+indiana_80,nih_350,tidied,probe only,80,0.825,0.825,1.0,0.65,1.0,0.7879,0.9056,26,14,40,0,,
+indiana_80,nih_350,tidied,probe + prompt 50/50,80,0.8625,0.8625,1.0,0.725,1.0,0.8406,0.9331,29,11,40,0,3,0
+indiana_40,prompt_only,tidied,prompt only,40,0.85,0.85,0.9375,0.75,0.95,0.8333,0.9525,15,5,19,1,,
+indiana_40,old_2class,original,probe only,40,0.6,0.6,1.0,0.2,1.0,0.3333,0.89,4,16,20,0,,
+indiana_40,old_2class,original,probe + prompt 50/50,40,0.7,0.7,1.0,0.4,1.0,0.5714,0.955,8,12,20,0,4,0
+indiana_40,old_2class,tidied,probe only,40,0.575,0.575,1.0,0.15,1.0,0.2609,0.8925,3,17,20,0,,
+indiana_40,old_2class,tidied,probe + prompt 50/50,40,0.6,0.6,1.0,0.2,1.0,0.3333,0.955,4,16,20,0,1,0
+indiana_40,control,tidied,probe only,40,0.9,0.9,1.0,0.8,1.0,0.8889,0.925,16,4,20,0,,
+indiana_40,control,tidied,probe + prompt 50/50,40,0.9,0.9,1.0,0.8,1.0,0.8889,0.9575,16,4,20,0,1,1
+indiana_40,multisource,tidied,probe only,40,0.9,0.9,0.9444,0.85,0.95,0.8947,0.9375,17,3,19,1,,
+indiana_40,multisource,tidied,probe + prompt 50/50,40,0.875,0.875,0.9412,0.8,0.95,0.8649,0.94,16,4,19,1,1,2
+indiana_40,guangzhou_350,tidied,probe only,40,0.925,0.925,1.0,0.85,1.0,0.9189,0.9475,17,3,20,0,,
+indiana_40,guangzhou_350,tidied,probe + prompt 50/50,40,0.9,0.9,1.0,0.8,1.0,0.8889,0.965,16,4,20,0,0,1
+indiana_40,nih_350,tidied,probe only,40,0.85,0.85,1.0,0.7,1.0,0.8235,0.94,14,6,20,0,,
+indiana_40,nih_350,tidied,probe + prompt 50/50,40,0.875,0.875,1.0,0.75,1.0,0.8571,0.95,15,5,20,0,1,0
+nih_existing_eval,prompt_only,tidied,prompt only,600,0.6917,0.6917,0.7032,0.6633,0.72,0.6827,0.7408,199,101,216,84,,
+nih_existing_eval,old_2class,original,probe only,600,0.625,0.625,0.7953,0.3367,0.9133,0.4731,0.7189,101,199,274,26,,
+nih_existing_eval,old_2class,original,probe + prompt 50/50,600,0.64,0.64,0.7838,0.3867,0.8933,0.5179,0.7396,116,184,268,32,16,7
+nih_existing_eval,old_2class,tidied,probe only,600,0.6167,0.6167,0.7917,0.3167,0.9167,0.4524,0.7202,95,205,275,25,,
+nih_existing_eval,old_2class,tidied,probe + prompt 50/50,600,0.6333,0.6333,0.7778,0.3733,0.8933,0.5045,0.7394,112,188,268,32,17,7
+nih_existing_eval,control,tidied,probe only,600,0.6717,0.6717,0.6929,0.6167,0.7267,0.6526,0.7225,185,115,218,82,,
+nih_existing_eval,control,tidied,probe + prompt 50/50,600,0.6783,0.6783,0.696,0.6333,0.7233,0.6632,0.7362,190,110,217,83,6,2
+nih_existing_eval,multisource,tidied,probe only,600,0.6767,0.6767,0.7087,0.6,0.7533,0.6498,0.7244,180,120,226,74,,
+nih_existing_eval,multisource,tidied,probe + prompt 50/50,600,0.6933,0.6933,0.7197,0.6333,0.7533,0.6738,0.739,190,110,226,74,22,12
+nih_existing_eval,guangzhou_350,tidied,probe only,600,0.67,0.67,0.6711,0.6667,0.6733,0.6689,0.7094,200,100,202,98,,
+nih_existing_eval,guangzhou_350,tidied,probe + prompt 50/50,600,0.675,0.675,0.678,0.6667,0.6833,0.6723,0.7306,200,100,205,95,7,4
+nih_existing_eval,nih_350,tidied,probe only,600,0.6783,0.6783,0.7066,0.61,0.7467,0.6547,0.7421,183,117,224,76,,
+nih_existing_eval,nih_350,tidied,probe + prompt 50/50,600,0.6883,0.6883,0.7116,0.6333,0.7433,0.6702,0.7408,190,110,223,77,11,5

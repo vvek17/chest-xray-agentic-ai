@@ -1,0 +1,61 @@
+{
+  "gate_a_original_files": {
+    "balanced_accuracy": 0.71,
+    "ci95_low_group_bootstrap": 0.658,
+    "ci95_high_group_bootstrap": 0.7627,
+    "n_train": 1400,
+    "n_val": 300,
+    "confusion": [
+      [
+        105,
+        45
+      ],
+      [
+        42,
+        108
+      ]
+    ],
+    "feature_importance": {
+      "width": 0.072,
+      "height": 0.0798,
+      "ratio": 0.0336,
+      "pixels": 0.0602,
+      "file_size": 0.3909,
+      "size_per_pixel": 0.3467,
+      "is_jpeg": 0.017
+    }
+  },
+  "gate_b_after_tidying": {
+    "balanced_accuracy": 0.57,
+    "ci95_low_group_bootstrap": 0.5115,
+    "ci95_high_group_bootstrap": 0.6267,
+    "n_train": 1400,
+    "n_val": 300,
+    "confusion": [
+      [
+        84,
+        66
+      ],
+      [
+        63,
+        87
+      ]
+    ],
+    "feature_importance": {
+      "width": 0.0,
+      "height": 0.0,
+      "ratio": 0.0,
+      "pixels": 0.0,
+      "file_size": 0.4956,
+      "size_per_pixel": 0.5044,
+      "is_jpeg": 0.0
+    }
+  },
+  "gate_c_balance_and_duplicates": {
+    "passed": true,
+    "unbalanced": [],
+    "duplicate_images_after_processing": 0,
+    "guess_from_source_alone": 0.5
+  },
+  "note": "Gates A and B are diagnostics. Gate C must pass. Confidence ranges come from resampling patient groups, not single pictures."
+}

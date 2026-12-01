@@ -1,0 +1,7 @@
+trained_on,tested_on,same_hospital,n,accuracy,balanced_accuracy,precision,pneumonia_recall,normal_specificity,f1,roc_auc,tp,fn,tn,fp
+Guangzhou,Guangzhou,yes,150,0.9533,0.9533,0.9359,0.9733,0.9333,0.9542,0.9936,73,2,70,5
+Guangzhou,NIH,no,150,0.8533,0.8533,0.8442,0.8667,0.84,0.8553,0.8853,65,10,63,12
+Guangzhou,Indiana (80),no,80,0.9,0.9,0.9706,0.825,0.975,0.8919,0.9344,33,7,39,1
+NIH,Guangzhou,no,150,0.86,0.86,0.9091,0.8,0.92,0.8511,0.9463,60,15,69,6
+NIH,NIH,yes,150,0.8467,0.8467,0.8714,0.8133,0.88,0.8414,0.9227,61,14,66,9
+NIH,Indiana (80),no,80,0.825,0.825,1.0,0.65,1.0,0.7879,0.9056,26,14,40,0

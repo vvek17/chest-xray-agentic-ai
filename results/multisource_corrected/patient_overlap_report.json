@@ -1,0 +1,14 @@
+{
+  "guangzhou_patients_banned_because_in_original_test": {
+    "Normal": 152,
+    "Pneumonia": 460
+  },
+  "nih_patients_banned_because_already_used_for_testing": 600,
+  "nih_patients_in_both_classes_removed_from_normal": 589,
+  "exact_duplicate_pictures_skipped": 3,
+  "pictures_chosen": 2700,
+  "patients_in_more_than_one_split": 0,
+  "patients_in_more_than_one_class": 0,
+  "pictures_from_original_testing_folder": 0,
+  "duplicate_picture_paths": 0
+}
