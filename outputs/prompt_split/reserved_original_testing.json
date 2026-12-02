@@ -1,0 +1,1308 @@
+{
+  "dev": [
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-388.png",
+      "true": "Normal",
+      "sha256": "4dc75d8fcc7d024141209c41e3554d97a61d9b4cffffa9f0a6640a04d3c243b8"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-1288-0001.jpeg",
+      "true": "Normal",
+      "sha256": "52ae8be4ba0336186eb642242329137cb00526f5dfda62e93411b5ee2563660e"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-563.png",
+      "true": "Normal",
+      "sha256": "38a2f2475658465fd98f259dc578d2224e1b5fae3f2e65364726807559bb6b2b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-859.png",
+      "true": "Normal",
+      "sha256": "ef31494cd478f0950231d1758ff15207df03ae0574ce00bfc16001b0e07b980a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0416-0001.jpeg",
+      "true": "Normal",
+      "sha256": "3c4e7eb4ec56f960596b6b273a12904deaddb3f3a7885b8931cb639a894853e7"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-798.png",
+      "true": "Normal",
+      "sha256": "f7f0e812218a18c6b20ebdf67448d130e91f71baa0d9d392ea9f94baf5451c3c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0313-0001.jpeg",
+      "true": "Normal",
+      "sha256": "ed111227fc363b2717d298723594874430947004b86d31f419ae7530d3c774e3"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-614.png",
+      "true": "Normal",
+      "sha256": "e938e59dd34df0401b0cb77997e429c1c6bc74bbcf00559a2c0e8fc12d1195d6"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-1102-0001-0002.jpeg",
+      "true": "Normal",
+      "sha256": "10b1b0eaff8979afb79bb0fa152532777813122d475fcd1ce3a9175e099f1c34"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0066_0.png",
+      "true": "Normal",
+      "sha256": "5cdcc05b6667e152c291a85cb83f9ce3c3dc233f1c93c24b4314f5c62c2872c4"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-872.png",
+      "true": "Normal",
+      "sha256": "6e455698c7a284a2b4a4d10c009a45aa570a4e6512b5415a4daf55029d3faa6d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0308_0.png",
+      "true": "Normal",
+      "sha256": "0de0538a9ed19affba8d4c487766317341362fc78fbd3b58d937d688c27802e5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-750.png",
+      "true": "Normal",
+      "sha256": "6794fcf516b6c58082f665d2a8d33f82928a701619802be03171d58e76c7326d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0029_0.png",
+      "true": "Normal",
+      "sha256": "1291d429e2a0f6224759be411ec5fff8e4339f892a29d14b14fcbdf24b39b767"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-1214-0001.jpeg",
+      "true": "Normal",
+      "sha256": "7f2889ba5d29387c8457134c947ff6edc2220ae0f03bfe3893f2ed1b6048491f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-1026.png",
+      "true": "Normal",
+      "sha256": "f9271327940da8defdb3ee47eb01ffc47a08a2c85c8f6d65f9b38da685b49fb4"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0793-0001.jpeg",
+      "true": "Normal",
+      "sha256": "f97d6320248284d70fde639232ef33714148a1632a6a0fd3e4d9382cfc15148b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-934.png",
+      "true": "Normal",
+      "sha256": "581f616187bf0f6051eb4e29e672552aefcd37b163a914ca18cb9a6ab33fcc81"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-482.png",
+      "true": "Normal",
+      "sha256": "04de8f2349344762c8e606cfc21a972c0f3c0aa41dbe0df9344eee273249edee"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-757.png",
+      "true": "Normal",
+      "sha256": "e164d804195bfbd66243687e790bce358c51aaccee01e499073c560372c784d3"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person878_bacteria_2801.jpeg",
+      "true": "Pneumonia",
+      "sha256": "ae95648d5d27116e0d1507c0ae39df64f91672311765c6c78c0602c7384b57c7"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person298_bacteria_1412.jpeg",
+      "true": "Pneumonia",
+      "sha256": "da57def5d52e35f5bde29e41615039430b55c86a20193556f069cb5b3b780500"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1567_virus_2722.jpeg",
+      "true": "Pneumonia",
+      "sha256": "6242f2ef200267d6407877e7a1bec6c1dd95ddfe230c1697f18459e0750577eb"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person376_bacteria_1715.jpeg",
+      "true": "Pneumonia",
+      "sha256": "1b40a6a648f8c61990cb4c9bd496420d3245fa474f5fb2c89af08d50475aa94f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person965_virus_1638.jpeg",
+      "true": "Pneumonia",
+      "sha256": "923252964595153bd325ad792cf1d98c693a2f3a97688781deb9e5f625568746"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1046_bacteria_2980.jpeg",
+      "true": "Pneumonia",
+      "sha256": "a12f27850d89d99ce399eb6b9da8a140ca424367afc7aa7a0a8df123ef8bc109"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person556_bacteria_2326.jpeg",
+      "true": "Pneumonia",
+      "sha256": "73a660e9de2c9c834db0eabfe7564dd4e39a67140be5e689e5804851909848fc"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1555_bacteria_4059.jpeg",
+      "true": "Pneumonia",
+      "sha256": "05fb115ab8602f7ea8971dba7e6439b41e6f36f443443aca9871fe63a19066e6"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1581_bacteria_4135.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e53ad53d7873e15fde38e3dd447a9543c43de56052b10ccea98a357cd7b2e3bc"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1468_virus_2545.jpeg",
+      "true": "Pneumonia",
+      "sha256": "5cf377c3e3547f7a80e84f963a309aa43421b6c6da2f1a8fe5fb25e1a87a5125"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person16_bacteria_53.jpeg",
+      "true": "Pneumonia",
+      "sha256": "8cfd451363357bc8b69ee930e351dfa59cc3760d7062a2efb1a4336b722da05c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1597_bacteria_4191.jpeg",
+      "true": "Pneumonia",
+      "sha256": "6136605a933ebd340abd4bfc5c089eb09f505a051b02f6d33b3aa4ede00016ee"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1494_bacteria_3901.jpeg",
+      "true": "Pneumonia",
+      "sha256": "fc082fd17c5e6b3b0934a397464a01b16cc127aa48fd7b8d6fcd94feb92bbf6f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1598_bacteria_4197.jpeg",
+      "true": "Pneumonia",
+      "sha256": "d0efc8589279d94f79cd72d8f21ce112d7076fce581dd522c78596bc9cdda062"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1451_virus_2479.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e967719a90e7bb9f1e84456b3e4aa0c2636a2a713bba1da4d4ffa73e5ca1e6ae"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person493_bacteria_2087.jpeg",
+      "true": "Pneumonia",
+      "sha256": "1d7909d2fb91edf922612b6b0407429c55dcc133cba198bf9ec80e11bfefbe34"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1472_bacteria_3834.jpeg",
+      "true": "Pneumonia",
+      "sha256": "74ad67aea48c70e0e7b2c449d5bf96ac98a11cf112b34d40468f79ab070c451f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1152_virus_1930.jpeg",
+      "true": "Pneumonia",
+      "sha256": "1006596953f3107e71916b8dd82cd301f4e23704b8dea0af29eafb7a2f8eee0b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1614_bacteria_4248.jpeg",
+      "true": "Pneumonia",
+      "sha256": "d3db178dbebd563aad6d0d4fb6619ab4bec9df469b7e5c48d33ec609eb6e87a8"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1493_bacteria_3899.jpeg",
+      "true": "Pneumonia",
+      "sha256": "600081c39530d10827cf6c51216e11e061b3d7fff9853eb38ccfb823a3d7a878"
+    }
+  ],
+  "val": [
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-539.png",
+      "true": "Normal",
+      "sha256": "6627b1f359c48f34556f47e7918255011b4e982ea924616b4ac5572d726e2619"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-700.png",
+      "true": "Normal",
+      "sha256": "5e56c490ebc01055494c70b11ecb5cd4c07e6b34840b0d5c23b8b3f7a012665f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0084-0001.jpeg",
+      "true": "Normal",
+      "sha256": "1266232157dbef06850fc27a1d70b24bf7a690d382e6036ce93b068dd2733fc6"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-652.png",
+      "true": "Normal",
+      "sha256": "a8fac9e4f0b77a24daa100de159125eeda46a2295d087d18504928ff3952fbe2"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-552.png",
+      "true": "Normal",
+      "sha256": "4405ee4b1ec2b11680e3dfd81edf0983bf3e8ab6b92cf45c8c7e54e59771d0d9"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-63.png",
+      "true": "Normal",
+      "sha256": "761e30206318e83f89226cdb271664c064b1d6a6926e26202ae75ce0bab45474"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-589.png",
+      "true": "Normal",
+      "sha256": "56fc88fbc671effd5e1c8f5eddf33ae0a8bc0ccfad24e30882ce22ae7dd6e2cb"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-882.png",
+      "true": "Normal",
+      "sha256": "b1f7c9dd76cf18df5cd8641be87ffd5c513722b570667026f0883e0240ea6d9d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-794.png",
+      "true": "Normal",
+      "sha256": "a8f0e2c29a66ee912cd4195b69b16c5030ccc70722c42e4d2a6902e53a5ec9e0"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-605.png",
+      "true": "Normal",
+      "sha256": "4071cba847f857ac9dc2e957261ebd2dda6331b6bf647ef33069184335499539"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-820.png",
+      "true": "Normal",
+      "sha256": "c73b914edcd7c571458e5c76ffc7af2976ff367a4073d3b12c29925b01cbf0c8"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0188_0.png",
+      "true": "Normal",
+      "sha256": "6b580784fbeb8deb9f0e11bf50b05b73bca2c3bea76aa64b4ac0db4ecc140af3"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-871.png",
+      "true": "Normal",
+      "sha256": "f464376a360009ccf385ba9a336805af4cf8f2837316e737897b577ae652fcbc"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-492.png",
+      "true": "Normal",
+      "sha256": "bfc516113cbe7de9d3c6c3863124394ef520597680271b1c05a736ac5cd3ed20"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-773.png",
+      "true": "Normal",
+      "sha256": "acd39ff8b3f6a2ff977c967be5b534490687b231ad44013b8ba42cb1143166f6"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/MCUCXR_0099_0.png",
+      "true": "Normal",
+      "sha256": "6a67109cfff83eb267716da8ee64db494278bddd3080c99d5010b37c5f7f40d0"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0596-0001.jpeg",
+      "true": "Normal",
+      "sha256": "ecf43abac2d6fb7e83a9f400ab8e4a2510930e70dfbc9d3bd97312bbb28d044f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-608.png",
+      "true": "Normal",
+      "sha256": "ea230995f531f511767d8fb1aae9fdc00a09b20ec7b6b1034ce186677bd49f3a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-825.png",
+      "true": "Normal",
+      "sha256": "085f9e074a87a6d4c7bfbeb4779e231c97458975f32362ae54fb6c9b62466769"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-815.png",
+      "true": "Normal",
+      "sha256": "66dfe16d566a17ff2ac93f15f98bb0ff2e15d586235a0c2fdff772038f673e93"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-648.png",
+      "true": "Normal",
+      "sha256": "8a1638bd56c477a6cf503e4de306380950c1a3d5aa30318c1d5a3201aa961681"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-627.png",
+      "true": "Normal",
+      "sha256": "f0b1c75d2b5edde3491567797f13307f19931e9989329c10123363c0f4e43013"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-1116-0001-0002.jpeg",
+      "true": "Normal",
+      "sha256": "cee059822cbba7f71ef9decc98899a300745d155ef0d757ba1622d4d628e54c0"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-761.png",
+      "true": "Normal",
+      "sha256": "f71a06578542df40c6803ef4731d09fed16442e650aeb39c51f885cb13e25f15"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-199.png",
+      "true": "Normal",
+      "sha256": "837c6c55806840b02b9e4ee2539453982c8a723e5942c7099ebc05284549b744"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0265_0.png",
+      "true": "Normal",
+      "sha256": "94954bc99bc445e2f5bf5151ead432d53d6b4ac26f79cee9c593f2cb9a80a2a1"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-540.png",
+      "true": "Normal",
+      "sha256": "3a97c3e97ff75537ae250b3285189e6fede4477b1f9601ee4e0072b6b4486e18"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/MCUCXR_0063_0.png",
+      "true": "Normal",
+      "sha256": "9b547c3e88a962e059dce918f01716293c77c8d1362dac9a3dcf0202a243bc74"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0176_0.png",
+      "true": "Normal",
+      "sha256": "e94878891ff8f0d743bb7743ae06709a2af35abe9bc9c731a69873476e05120f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-686.png",
+      "true": "Normal",
+      "sha256": "287b455720936a2382c35026491c9f2abff523b61e98378fa5ca49f5d3456acf"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-556.png",
+      "true": "Normal",
+      "sha256": "89abefcab96aa79cb05190a401a15e85448789dce734c6a1f87895724834e09f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-805.png",
+      "true": "Normal",
+      "sha256": "44947c54d3b8c3361fd22e814793b03c2d257ab2f65ca174701f39bbf55b1710"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-538.png",
+      "true": "Normal",
+      "sha256": "460dbbc20e1268e3ca6c0f678b2496c04478efd5702821f122edbbca93964d74"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-508.png",
+      "true": "Normal",
+      "sha256": "d45d8ced56be240a2213bd4674b6fcc61811bcdf10e56f990e793b6ae31072fd"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-832.png",
+      "true": "Normal",
+      "sha256": "d7f4951d3d4fabe135e7a5b0e1547bbdc8773a39c58704bcb738846bcb0394b3"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0116_0.png",
+      "true": "Normal",
+      "sha256": "5f124a9d69dcd8287c97db8deb0ba4fd572da76740fd213584da54e12fd39e9c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-104.png",
+      "true": "Normal",
+      "sha256": "4b197762080cb439eec3daaaba5f78b226cd406c0a04083472b771373def4377"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0540-0001.jpeg",
+      "true": "Normal",
+      "sha256": "63fbe14b1eba285c642de6153b197d65a562bd035c18aee6f16a69d1954fa59a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-730.png",
+      "true": "Normal",
+      "sha256": "b3662e66bc107cb7ce48a0d2b5644afe5b3185d3be3c403d096e8936e390ef12"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-809.png",
+      "true": "Normal",
+      "sha256": "a7137d723c70fde8a3e29fb4b94cf738ec154d4321caed4ad95a8e3f9a6b53e1"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person569_bacteria_2363.jpeg",
+      "true": "Pneumonia",
+      "sha256": "aef1915c0e767868b21dca2a357cc9e450368f6f39fef74d6f566e2340b9a206"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1473_bacteria_3836.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e1f657f9bc68112e52d830018bf83a604b9eeb8a5de32f1591a4027977cc9855"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person500_bacteria_2109.jpeg",
+      "true": "Pneumonia",
+      "sha256": "188bc97c5d2135f9b7252fefbb4f5aaf39b0407a5eb93362b78596fc14f2e0f2"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1530_virus_2664.jpeg",
+      "true": "Pneumonia",
+      "sha256": "8e2e6d663bde49b4ee707e89d4e676939c5c897c7557e2db0c04a5d3c438207c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person457_virus_944.jpeg",
+      "true": "Pneumonia",
+      "sha256": "2160d9ae01f718fbda61abe242c1c53e235419e056b14a78a75337761e6126f8"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person46_bacteria_225.jpeg",
+      "true": "Pneumonia",
+      "sha256": "d7b45e7029f65eb8e8ae32b69ad7a520af0895cae1fd274fa8234451ec5b9a56"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1453_bacteria_3772.jpeg",
+      "true": "Pneumonia",
+      "sha256": "9e281a0beb9cd57f1cd10e197547930b80d916cdd07dd2f03d5c0b4163fcac87"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1592_virus_2766.jpeg",
+      "true": "Pneumonia",
+      "sha256": "9bc74c7ad05017c39e10fbd324d9a8ffae026414938e38c7856522c323037787"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1481_bacteria_3863.jpeg",
+      "true": "Pneumonia",
+      "sha256": "d53c4dc3d0719f305dc7c5ab83a2cc746869d1cb78c5ad0088f0202e5129ae8d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1097_bacteria_3038.jpeg",
+      "true": "Pneumonia",
+      "sha256": "53bf6b682ff1a56a63d4caeb49016ad8edb68bf519dc2b0901339ba3fa836c77"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1527_bacteria_3988.jpeg",
+      "true": "Pneumonia",
+      "sha256": "d5db402ea520ebb6a089327ee5baf3e4ee729030a3efa5ac6cecfc8a58557c92"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person456_virus_943.jpeg",
+      "true": "Pneumonia",
+      "sha256": "0e36bc3ae60045124d1e484fb7b45622955e41aab7625befc24bd6ee60d10044"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1425_virus_2438.jpeg",
+      "true": "Pneumonia",
+      "sha256": "414d9ef06073abc3ad9bb0705ed8131186900bce34f83134b0801f8c0f863f18"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person382_bacteria_1738.jpeg",
+      "true": "Pneumonia",
+      "sha256": "53ab270a52f53b0a879c99ec291a665afc3214fe66a9679dfbd864df1d9b3432"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person441_bacteria_1900.jpeg",
+      "true": "Pneumonia",
+      "sha256": "50d94d0c0e33b7d626863745dda1228e7423870109c30f99cae4b9883caf3ead"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1562_bacteria_4089.jpeg",
+      "true": "Pneumonia",
+      "sha256": "7e958a13ee4968457564779fc579ba36a09ea08a35523d581e6e7c9864dab4bf"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1454_bacteria_3778.jpeg",
+      "true": "Pneumonia",
+      "sha256": "0d9aaae98117afe2cd0d3fe8ad7ba131674d2cc2d39760fcaca4331317e59d13"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1503_virus_2613.jpeg",
+      "true": "Pneumonia",
+      "sha256": "ec6c68b213d66bdde2c1c1788943c49a545af2e2f5ef9a6284482e52fa78ec99"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1422_bacteria_3649.jpeg",
+      "true": "Pneumonia",
+      "sha256": "747575dbef02db085d65587045e50b48f560feac4d1aedd605774bdc91642508"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person465_virus_957.jpeg",
+      "true": "Pneumonia",
+      "sha256": "c2ffc5b60c0d72ca18f5dc080d6a80b9e6b17bc413dd96e4997a381ba2c4ce65"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person534_bacteria_2251.jpeg",
+      "true": "Pneumonia",
+      "sha256": "4a9b64f0c2976889b8b6e0e5982557558312911b39cbdd036733da9910e9027a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1158_virus_1942.jpeg",
+      "true": "Pneumonia",
+      "sha256": "6f58c0860e461ab5602e74338fd5069f1a0eec03c74cc6912bd3f336b285bacd"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1495_virus_2603.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e52330d9f7ad469d24a760089968a2e1f510bb3692be7b6eeeadcb34cbf0e2cc"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person101_virus_188.jpeg",
+      "true": "Pneumonia",
+      "sha256": "b6d03c9f33297eb549f6a1ecc8c29854bc5e851425e0b7d0915a8a24858228bc"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person392_bacteria_1783.jpeg",
+      "true": "Pneumonia",
+      "sha256": "32e3c3cdeb0f8cb163ee955ad34aba33763af1d40983dcd8c8e3a6bf8fc6fd26"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1551_bacteria_4054.jpeg",
+      "true": "Pneumonia",
+      "sha256": "f9967e55ba089f3df939ce3e7a7ec2a7d74bb44b25b5ffad2f7320753c73f474"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person754_virus_1379.jpeg",
+      "true": "Pneumonia",
+      "sha256": "a62f4620af46ba86a7a49b2ba2604760afdc20f2c469e3965a961515d328546e"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1492_bacteria_3894.jpeg",
+      "true": "Pneumonia",
+      "sha256": "860e92ab852e2306be31a71ae4fa45aa32d28500ac9e2ebd32c1dd9a4981403d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1545_bacteria_4042.jpeg",
+      "true": "Pneumonia",
+      "sha256": "c5ff30ab4b8ffb7255adecfd66de7e2cc25437e6a81ba5aaf1b2db5048021451"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person97_bacteria_468.jpeg",
+      "true": "Pneumonia",
+      "sha256": "678f13f9bdabd6c132751185a5d5ab7553f9f400ff306743c6f9fcd2b09669ec"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1607_bacteria_4232.jpeg",
+      "true": "Pneumonia",
+      "sha256": "b1a12714587fffe328aa1513b626d0953c5e9b526bcaa0978af059ee4af7c9ea"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1481_bacteria_3864.jpeg",
+      "true": "Pneumonia",
+      "sha256": "93d9851b858e539bee80dac11449566db6c4b027ca84ae04ebbc0e2cdc19cd40"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1453_bacteria_3771.jpeg",
+      "true": "Pneumonia",
+      "sha256": "f0d1eb7d5ed5d84160da95cf368ab3a5fe6fca8803676d20b896aee35b55a57b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1588_virus_2762.jpeg",
+      "true": "Pneumonia",
+      "sha256": "7eaf3c62ea59136d4decb1b249d01afc8ad3374d673924d879e9529b0c915d49"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person409_bacteria_1824.jpeg",
+      "true": "Pneumonia",
+      "sha256": "1ff0a1bb09fc39172aa15fe608fa0f19bd48cfca82e6b61a9c5dbc27c030698d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person281_bacteria_1329.jpeg",
+      "true": "Pneumonia",
+      "sha256": "302de567c6b0e18f94268ebdc2596cf509b62730bedd573061bc19e17031f6d9"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1235_virus_2095.jpeg",
+      "true": "Pneumonia",
+      "sha256": "581f84a6944de864b40db76bf10e3110ddd6e88aa71ea8d6455402189f5690a5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1615_bacteria_4249.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e5a0cc67439a45db051fd7ebc1e2e0fab3410b9a608695466c8033d830ebc6fd"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person477_bacteria_2030.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e87c98048fdb79a9a8d725439f8f51c53100469c31aaa035472c27e12493e2f7"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person363_virus_742.jpeg",
+      "true": "Pneumonia",
+      "sha256": "459f66b721bc4cf1907f4b6748f92e638146b253a4b7624c44d385874b92ed67"
+    }
+  ],
+  "test": [
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-738.png",
+      "true": "Normal",
+      "sha256": "e500ee3085e397c12b4baa1b6f915a16b34aafec9dc83217bc54119c96c05fe6"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0897-0001.jpeg",
+      "true": "Normal",
+      "sha256": "784108970953028547243022d7f85e29f3aa943d23abd49242e2b6083909de2a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-1084.png",
+      "true": "Normal",
+      "sha256": "ccb754ff701842eb3007c38c7d633372b00cd9172e4e7edd48f50c86e110a1a2"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0095-0001.jpeg",
+      "true": "Normal",
+      "sha256": "0923b42edc04fba6a7f1532024106b6c67cb293a8144ae7bdb06a68e79434f79"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-616.png",
+      "true": "Normal",
+      "sha256": "9e4d372be9a3806e5271558053220c925a16015233c57296343804aec03929f5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0641-0001.jpeg",
+      "true": "Normal",
+      "sha256": "4e69a9b606930a6c278cc7559403b29f553e772096ced7e386e37cb14aa8f0fe"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-823.png",
+      "true": "Normal",
+      "sha256": "6bae9b10161c2b26030f750aa66ec149fb00c6d1de51b5c6760a1d10d107adf1"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-691.png",
+      "true": "Normal",
+      "sha256": "ba471b5406f424d593927bb43cc8b62a07baecd10bc0713654bb87d160f83e96"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-583.png",
+      "true": "Normal",
+      "sha256": "9eb0430ba92f0e8058460c0130ff2fa4ef716c44e0efc28b885461a03767cf04"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-916.png",
+      "true": "Normal",
+      "sha256": "ded5fb97ed5a93edb64bbc56e234ef91109a1f5c870a98fdfa27b808dd411827"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-741.png",
+      "true": "Normal",
+      "sha256": "5469f14259f644d4bae92e45970ef2d0314b9ba87b1c21ff7faec462bd031454"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-658.png",
+      "true": "Normal",
+      "sha256": "b04f45ad96d05f316449e554ca615682d6d57f7fc84a22d66a072153d6acd818"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0537-0001.jpeg",
+      "true": "Normal",
+      "sha256": "2814e26997772b0d9aa78eca1dd93fa399d046a8c361a484a84063e3c2f8f393"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-724.png",
+      "true": "Normal",
+      "sha256": "d4c2ff445f9810000f0460369cd87b389497ac7bcba3f7507ad1a378a31ca733"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-493.png",
+      "true": "Normal",
+      "sha256": "48d508c4db2f759948e2abdc840a5fd92890a676bfb2ae5bf23586a65263b0ef"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0341-0001.jpeg",
+      "true": "Normal",
+      "sha256": "498037a5e2f59017205d95701a84c450b7d5435ce54ddce3e1d0f26523e4f05f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0007-0001.jpeg",
+      "true": "Normal",
+      "sha256": "b3527ee86d19cdb6dc6a36d7cea49c769b4ae4506d13c5914d617827708b931a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-544.png",
+      "true": "Normal",
+      "sha256": "77a945b300e319bb5e8894a0d842590fccb83a648931772adc898291078dcdd3"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-818.png",
+      "true": "Normal",
+      "sha256": "6c5b64567ba314fd0f38bd265432567e8a6d9faeca4d9c0d5b5a896dad928ab1"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-876.png",
+      "true": "Normal",
+      "sha256": "0adeffeca3ff63e0f7bf149e549d4ebcb64a29e1772b08e8d1a68f5895f1e8a5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-651.png",
+      "true": "Normal",
+      "sha256": "e30db25ea114c8519fbac78b01c14fd3c1bf771c28b0a682b1fd49468d1121d9"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-771.png",
+      "true": "Normal",
+      "sha256": "2dd1e7c469c71ad2ff7a6726554baa41ba4e832f5abeeb02944ff902e15e2e25"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-709.png",
+      "true": "Normal",
+      "sha256": "7b1a3048b378dae7caf2b6c30c872822331c5da60e36cae3a2dcfbc4bf1134e3"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0677-0001.jpeg",
+      "true": "Normal",
+      "sha256": "0f50a50fafa6bdd0484978ef80487f0e165e66904d9f15bc136eaca5fcc9e6ea"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0596-0001.jpeg",
+      "true": "Normal",
+      "sha256": "b7bde2f3372d15932aa9c5c847c577ce3c41e4bbcdea32844d16065a47124705"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-495.png",
+      "true": "Normal",
+      "sha256": "2fd528154deda8a20eaffe1b96fd40ec3bd9be96bab1074b74e827bce4216097"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0724-0001.jpeg",
+      "true": "Normal",
+      "sha256": "78949e0e75503c3cbc7dabbc50182078fb9a8431d0d959fecfc674b88c69e17b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0085-0001.jpeg",
+      "true": "Normal",
+      "sha256": "4cebf7eed9aea1c2f47e6d96cd2696082601b2cd4b086939198a5bb274963602"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-1307-0001.jpeg",
+      "true": "Normal",
+      "sha256": "68dfcd16102766b82dadada3e5507c64adb9cb18e54aa26b45e5515c597c1f9d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-595.png",
+      "true": "Normal",
+      "sha256": "06cb2facdbf22647c5716f51c9107900907f2e4a259365d38f17ff7547dadfb7"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0818-0001.jpeg",
+      "true": "Normal",
+      "sha256": "d709c6a7acd73de0ceb25c11bfb74dba9edafcebaef5d93b9f8a8424d86d923a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-1349-0001.jpeg",
+      "true": "Normal",
+      "sha256": "62b34d931e4b0522f4a0ccffad7587ed4810e79d590c77c809640a82c046be08"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-570.png",
+      "true": "Normal",
+      "sha256": "7378d83eefbaa5a682c5f0b8922963a7ec8929a18cd4b6ed1c00f4b96eb5b1de"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-1009.png",
+      "true": "Normal",
+      "sha256": "e2465fa24d5f3e77942b9713ec715b25572fe086fa238373a5719e8381396f80"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0331-0001.jpeg",
+      "true": "Normal",
+      "sha256": "434fd6665bca2b1d28c43da2a86ceb197fdaaa358f8583bc921fb7e3bd5e9925"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0192_0.png",
+      "true": "Normal",
+      "sha256": "7213eebd670ec88845b6e5bd367bd123beff19ce35d39dcd2002368450531641"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-705.png",
+      "true": "Normal",
+      "sha256": "f4a49a96a05028f772be930fcd50b9f35fc8fdd9e39c7d0e8fe688e26857d254"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-807.png",
+      "true": "Normal",
+      "sha256": "8116b02efdd18222035eb54fabb7fc86c814e22feba5b66d8d3b55ba686001b7"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-777.png",
+      "true": "Normal",
+      "sha256": "2983ab4adf359293524aa7db4cbb95c525c502755a0dd3054f9c1cc456cf065f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0667-0001.jpeg",
+      "true": "Normal",
+      "sha256": "0cf4c0683ebadbe39d0d3f70824fe442cc427043416d240fe0ef670eb3124607"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-554.png",
+      "true": "Normal",
+      "sha256": "f8e55ba867f816b945271a3d6f9da43da60089614af202547329f5f174655c83"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-881.png",
+      "true": "Normal",
+      "sha256": "86ee7f0cdc3e92c6499e60ab7c84c9a8e46801d466f014cae311ee3d28c58902"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-594.png",
+      "true": "Normal",
+      "sha256": "aa2569ee19bdc77d40b0b92945b1b7bd96b593d3bae3b69615810bdd33457769"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-1115.png",
+      "true": "Normal",
+      "sha256": "c7b92a25ab3215d858f2da58b9f002c6196f7d55fd561f331a1c859f743c7531"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-536.png",
+      "true": "Normal",
+      "sha256": "7b653fb14c2fb1bd84f6e39b5bffa626a9ac180d2aede416b9194c5d2f34ff6b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0306-0001.jpeg",
+      "true": "Normal",
+      "sha256": "d21d04b3203628c5f005b15f6bf15a3b080cb5a1e5bb6390e143367b10cd4491"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-940.png",
+      "true": "Normal",
+      "sha256": "0da472693b006b5ae91a5460ec81756b9c89ff7156f7d36bc244162e674fa66d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-535.png",
+      "true": "Normal",
+      "sha256": "41e8fd9cbbb56cae3c5db04bc9ccaf878ddb3fb69add40a1ff5a6b73820fc457"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-549.png",
+      "true": "Normal",
+      "sha256": "4fb02343647150950145fc939c95cd0e1c4548108646706aeb8239868808fb7c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-1127.png",
+      "true": "Normal",
+      "sha256": "d29e9a62e943a6ec76875ba25e48a90f911bb64df1e9f0423388b0e423466ac5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-341.png",
+      "true": "Normal",
+      "sha256": "820b9907216d5bef374cfee4367bc1cdc92f7a924a7c7bbb0d1b12415f4f552d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-610.png",
+      "true": "Normal",
+      "sha256": "2e6047a6552181b8328cd3571d88e32fc8812f0fb4dc2b2d0c1a26450d7fd17c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-915.png",
+      "true": "Normal",
+      "sha256": "a9ad70e41cdabd4c99498a4f3960fd210a1d073009239f1c3dda777c00a9a976"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-543.png",
+      "true": "Normal",
+      "sha256": "ee82a53fa269d5001d4f4cd3e32b364382c86ada8fedd50cabaa455af6530f8a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0045-0001.jpeg",
+      "true": "Normal",
+      "sha256": "f6349cca75a3e7317176139fa81448850a58824b07833eacf885cc19a59be81e"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-483.png",
+      "true": "Normal",
+      "sha256": "d8852dd1c83619b8556fd639c8ce7721de63c4773be1008d440b60e3f616ad84"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-521.png",
+      "true": "Normal",
+      "sha256": "fbd8664bc38d0ad8627e3438b895eef3fdc2fb86904994e2c0689b7b1189adac"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/NORMAL2-IM-0967-0001.jpeg",
+      "true": "Normal",
+      "sha256": "69bfb3d3a45f70061fd9505692c9c7776b0efcd89ce0b0594e76f09ea88eb7d8"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/IM-0414-0001.jpeg",
+      "true": "Normal",
+      "sha256": "80ba854c927d22ff8392d0d45133641cc5a3502306a4e8f9041b19d6219e77b5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-1138.png",
+      "true": "Normal",
+      "sha256": "08f6db20011648b7b0de64e2eda783f8fe870c0fe27cbfa43dc954fc893fbdff"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-481.png",
+      "true": "Normal",
+      "sha256": "7dc64d166cd1396cfd5fc94094ebffc1b9ab71e53afb4b3a9e3ec675c48ea109"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-579.png",
+      "true": "Normal",
+      "sha256": "ae16127a3c4a19e356a285a33406580901c88765d654267ef01fea1fafdab8b1"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-929.png",
+      "true": "Normal",
+      "sha256": "caf2a22af3a200668bfba44d8537b26bb6ce66693e5c5f768105391143c0775e"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-789.png",
+      "true": "Normal",
+      "sha256": "1a78ece6e4e26d244e8eddd12796ebbb547cb0b26be3a140201122cafeead6a8"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-795.png",
+      "true": "Normal",
+      "sha256": "8f7ee8d44dc43fc199e664167f513dae5ade352f77257dd57f1a3f2e687f0336"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/CHNCXR_0257_0.png",
+      "true": "Normal",
+      "sha256": "30c18537a598bb519adeb77c97cfb13a444705b205406f9f45641e34f8ce60a1"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-669.png",
+      "true": "Normal",
+      "sha256": "21bf27a7691ce1643c387cbdac87fce0b72714c3593dfa1263799af92d8b4668"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-769.png",
+      "true": "Normal",
+      "sha256": "fb3234c4ad0c44ea9b6ff696e26b303c5c2d1ec908b5cd641c3c9047e3cfa7dd"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-748.png",
+      "true": "Normal",
+      "sha256": "627d5800980c775636a26341c530110155af66aa47eb284982835c78c5f959fe"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Normal/Normal-629.png",
+      "true": "Normal",
+      "sha256": "e230a19514747ec614f877440e5d0c74a01a808b733cf3318ec39b18c869016e"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person798_virus_1430.jpeg",
+      "true": "Pneumonia",
+      "sha256": "3c5a86386a0e4b5e18f642036cc9e9d5848de5f4a623a392c42fb0fb924bd3c3"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1363_bacteria_3484.jpeg",
+      "true": "Pneumonia",
+      "sha256": "cc044656160e8681c049d90e555293da5a8c5e774ff8447b813cb55fbeae8e7d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person678_bacteria_2572.jpeg",
+      "true": "Pneumonia",
+      "sha256": "18b0d251ffb580e03c50223d963816a6b0a62c43e7697a927f9547e1ec1d695c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1527_virus_2661.jpeg",
+      "true": "Pneumonia",
+      "sha256": "5ab832996c24def6630a1b72991e8a6df67981f6d9ddc9d8f8165d683c1cba41"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person547_bacteria_2292.jpeg",
+      "true": "Pneumonia",
+      "sha256": "38aae966862ceb19d0794a7e0e18e56741c88b1f0d35101c772e7e1f9ff1301c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1500_bacteria_3916.jpeg",
+      "true": "Pneumonia",
+      "sha256": "9f1f58c121c31ec70fdf110d222739b5d471344da41da0ef175841907eb90299"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person405_virus_805.jpeg",
+      "true": "Pneumonia",
+      "sha256": "c47418f27f22531a81749683977fb33c95078583285d032076b626515b4b8ef5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1471_bacteria_3831.jpeg",
+      "true": "Pneumonia",
+      "sha256": "3613f668ad66879c1b9b6f3f4f6f78982de6297a7e3d5b2e9d1d37479c7aad40"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1613_virus_2799.jpeg",
+      "true": "Pneumonia",
+      "sha256": "c5af9ec0a7d1255584656cdf8b07470be8a0c9d0ea7349278226c8bb0622e803"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person448_bacteria_1937.jpeg",
+      "true": "Pneumonia",
+      "sha256": "2242071b3737f863a2b22fe3b8b8e9045b89dc1372a7c4645464a147c09ae3d8"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1472_bacteria_3833.jpeg",
+      "true": "Pneumonia",
+      "sha256": "5228d2794478a63538a72186d682990019e8cad4d4278c0032589b6bdf0aa8e7"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1459_virus_2506.jpeg",
+      "true": "Pneumonia",
+      "sha256": "0a0dd3c2feef24de95b46fb76cb13e1a40f33f20fc4abde517e19d03d6924fdb"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1597_bacteria_4193.jpeg",
+      "true": "Pneumonia",
+      "sha256": "26faefc4a2c8e6130a4314605b45359aa875206eb214b5d7fb6ef0d7e68ff506"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1114_bacteria_3055.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e1f26df14a7742be087eb0698d2d6b6df3de7c932e0d9a2ed1849597d3e5875a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1549_virus_2690.jpeg",
+      "true": "Pneumonia",
+      "sha256": "5647f92d270f8a9b589d78c07a83572581b2f62a18aaef92f08212152fbbc781"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person57_bacteria_271.jpeg",
+      "true": "Pneumonia",
+      "sha256": "221dd351a89e03535c7784b3eec1533d0bee6693dde8626eb35cef01ad58bbee"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1451_virus_2480.jpeg",
+      "true": "Pneumonia",
+      "sha256": "a9ffa9cde326c98b32e8b9dffe0a9f2b09b0c244139e273e0cdbb10ff8a58c64"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person614_bacteria_2481.jpeg",
+      "true": "Pneumonia",
+      "sha256": "3e56b15effe2f25016400b26575671a0227051aea474f1bd147f97101e6f649d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1018_bacteria_2949.jpeg",
+      "true": "Pneumonia",
+      "sha256": "4504267bf2c66960dc867496e249e69838af9687512db58fcfd350ada6824563"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person992_virus_1670.jpeg",
+      "true": "Pneumonia",
+      "sha256": "53d25718958041ee8a45e1ae41bc3aa96d135b3ef503d740422e4fee164b4689"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1599_virus_2776.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e2f11dbdb74f3205d25bbd1a9797a37db874a84f735e9d8aea2e45c6ab8d20f5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1555_bacteria_4060.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e848d328c3bf0b047189411ff5ce4892ff0941259bfb5aad1b39fd26f628cbfd"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1496_bacteria_3909.jpeg",
+      "true": "Pneumonia",
+      "sha256": "4e4df8461fc3412959b5c34abb54977332738400aeab75689b2c33ef00e27f99"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person71_virus_132.jpeg",
+      "true": "Pneumonia",
+      "sha256": "aaa9af4070e91e37166836aedefff9714baf2e4af32b54d7177657c1bbcb4ca9"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1489_bacteria_3889.jpeg",
+      "true": "Pneumonia",
+      "sha256": "7505e5806eafaac3b18913bc1cbd5b5b31625eb032b7b6c774edf0a0afffe44d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1460_bacteria_3801.jpeg",
+      "true": "Pneumonia",
+      "sha256": "63ec2edefe46e2d46ae62daa4580a94908fc3b911490f75a47a1ba82e59b3c94"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1581_virus_2741.jpeg",
+      "true": "Pneumonia",
+      "sha256": "53f2dc623159de8b634e732236302866c4a8e80f7f5d3cb910e726a7ec680369"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1454_bacteria_3774.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e435aafc96ccbef70e238acb21d04c71020f0d567b73834d8d7b91eedb419081"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1551_virus_2692.jpeg",
+      "true": "Pneumonia",
+      "sha256": "c01def8886de396ca34215c381ea3d3c90af75b37cc4b9e7cd2b3eb0d7427daa"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1465_virus_2537.jpeg",
+      "true": "Pneumonia",
+      "sha256": "725c93cabf95cc03f9003d6ed9e072260e0bef99b68456282d916ce70da275c0"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1306_bacteria_3276.jpeg",
+      "true": "Pneumonia",
+      "sha256": "0b6f2bf2ceddb239f92d9742031a521fdee6ad53e5927a1dbc6539c23e8db600"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1455_virus_2489.jpeg",
+      "true": "Pneumonia",
+      "sha256": "5dab10af4ca804da4b02bd941e3b2759cc79acd7726cebb55e7074941252b71a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person343_bacteria_1583.jpeg",
+      "true": "Pneumonia",
+      "sha256": "d1ef5cb2e01f0101673ba9f91c36e29562af9ee9a56520b8a1253efd62f9a725"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1469_bacteria_3827.jpeg",
+      "true": "Pneumonia",
+      "sha256": "b9087e6c63ac18e9a4269801eaca123b432ff887b738f6786dcc9e1965d1f126"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1502_bacteria_3923.jpeg",
+      "true": "Pneumonia",
+      "sha256": "ce150b5470136fe4bd61f7da40045b05d4590cdbfb10009cd0442eb19bff38aa"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person559_virus_1099.jpeg",
+      "true": "Pneumonia",
+      "sha256": "937fed279d53ef49d412787f688a87a3b3ac2f680db2f4a86865df2059a2475b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1310_bacteria_3302.jpeg",
+      "true": "Pneumonia",
+      "sha256": "0fc7d48608c6c1efbe65da597ef1efd67a226c36cfdaaaec6b04a2e86ad64a4f"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person45_virus_95.jpeg",
+      "true": "Pneumonia",
+      "sha256": "6489e481f7bb8af244900902772dd664de55659cea3e007be795673b7fcff65d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1455_bacteria_3784.jpeg",
+      "true": "Pneumonia",
+      "sha256": "b86c52c4143e8ef2c0b384e097e44541f6d4ab6118e8f5cb6c7b74e6415079c4"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1493_bacteria_3896.jpeg",
+      "true": "Pneumonia",
+      "sha256": "192da05228b47a6ae8ae133e790840559aaf5f127f9b6de5ec21c251593b1a24"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1540_bacteria_4023.jpeg",
+      "true": "Pneumonia",
+      "sha256": "a47d8f54f276ad0e346cd858ec4af853088ab916c53c16b82538ac16747bfd49"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person99_bacteria_473.jpeg",
+      "true": "Pneumonia",
+      "sha256": "3d65a120bdd72cf9ba02c24c11d3e59a50e00e08a4795d11004b1c6d34df9f12"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1369_virus_2355.jpeg",
+      "true": "Pneumonia",
+      "sha256": "3faf43a3a4fe64ce501d52d9eaf8647d1b768b92a36a37257a90eedb038a2b23"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1537_bacteria_4020.jpeg",
+      "true": "Pneumonia",
+      "sha256": "b45cd10f5ea961cc819a081b38f0b43df274df2037cfce9b141a902cbdceb1b6"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1571_bacteria_4110.jpeg",
+      "true": "Pneumonia",
+      "sha256": "10867fbfd3a52e119675ec7adfa18d8fc2837fca0e353c789274410bc6157e1a"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1576_virus_2734.jpeg",
+      "true": "Pneumonia",
+      "sha256": "9f3cb0fb8374b85c429e0bc566bd77cc698ab895462a9765c17f5cab9a0c9e9c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1502_bacteria_3929.jpeg",
+      "true": "Pneumonia",
+      "sha256": "11419ac3e229d1bf9a17fdef198ef3bb3cf7a312619d9b817d9f3737c0f23908"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person979_virus_1654.jpeg",
+      "true": "Pneumonia",
+      "sha256": "51508916340352da67462b2931a163950d97fac96ab300fb295ae5055dc14bb2"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1600_bacteria_4202.jpeg",
+      "true": "Pneumonia",
+      "sha256": "e29667ca15a908764abdea3905ee2857a8ea59abebae268b5420cf0f197689f2"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1535_bacteria_4017.jpeg",
+      "true": "Pneumonia",
+      "sha256": "4e1f497b7723ab86605aa4b423a86e7bf49f5ef2f7df1195601c3a5cb077fa82"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1459_bacteria_3796.jpeg",
+      "true": "Pneumonia",
+      "sha256": "6d96ec1d5ab07440bc593163ac1210dd42ec982ee60ba8eec758f1f682cb9201"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1454_bacteria_3782.jpeg",
+      "true": "Pneumonia",
+      "sha256": "d92d5ef39f590b88014bd6c92dfbd12aa2929e3a02a92a33997f80ba548a5d2c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person578_virus_1122.jpeg",
+      "true": "Pneumonia",
+      "sha256": "23b008f706b264b61e07968df84ab3059714519b9f404a40eb0056423e047f06"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person509_virus_1024.jpeg",
+      "true": "Pneumonia",
+      "sha256": "c2175cf9721fed1838a675e1a213cf0b04fbf8728c615160598c4ec08fcc4534"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1602_bacteria_4218.jpeg",
+      "true": "Pneumonia",
+      "sha256": "f9d5247182412c3910b23ae86c29d1af491144e498d65432dd07d2f0df8b8fba"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1502_bacteria_3922.jpeg",
+      "true": "Pneumonia",
+      "sha256": "a9c23afaf7c77cef1c907d54271ee59d4e8b3cfb3abf37d633ba31dfad309999"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1525_virus_2659.jpeg",
+      "true": "Pneumonia",
+      "sha256": "18bcd5095540611108af0a107d28591d3033394a3dbd9c5469012a4606396e35"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person470_bacteria_1996.jpeg",
+      "true": "Pneumonia",
+      "sha256": "ed731fc021bd3f7b2567dad76003dec6667054eac4f5476d1c4ae5eaf68192fb"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1158_virus_1941.jpeg",
+      "true": "Pneumonia",
+      "sha256": "49b008fb5f9f83e38cc6dbb9d79e847ef9ecb4cb5072039cdc66a8376a1392b4"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1405_bacteria_3571.jpeg",
+      "true": "Pneumonia",
+      "sha256": "c33ecb1652aebd310822b842bfd5069d7288b4d9b557049f589ea323929b13a2"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1458_virus_2501.jpeg",
+      "true": "Pneumonia",
+      "sha256": "81198617f28fbb40590bfbb1ceb95fd3c0ee3d3d37684e83cdcac3f901d1cb08"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person102_virus_189.jpeg",
+      "true": "Pneumonia",
+      "sha256": "f614964bc03fb0b4328c31c42acb119107615705b7f2ea62b71b4a5ef7634afe"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1445_bacteria_3735.jpeg",
+      "true": "Pneumonia",
+      "sha256": "68fa2402e5e5ee576c343b8f53c4fc6bba7b137f5b75dfe9f5d32bc9cd3ed87b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1102_virus_1822.jpeg",
+      "true": "Pneumonia",
+      "sha256": "8cb8cdcd498ab827ad7af54da3c1c1d42857b72ecb5ecf37357617974832f74e"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person402_virus_799.jpeg",
+      "true": "Pneumonia",
+      "sha256": "68736aefacc72a6aaa3871a7007ad407cbddc5dde97e0af17bd38a6032f6d68c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1475_virus_2558.jpeg",
+      "true": "Pneumonia",
+      "sha256": "f6a08939b08a54d27a72897e4a631b393f87c5482c914bc7402e3d6ea0cbf652"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person23_bacteria_97.jpeg",
+      "true": "Pneumonia",
+      "sha256": "463df2bd8cbe3cfbe5bdb2eb104f1716abbde400ee9a1c52767f3c9c7eea0c27"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1268_bacteria_3228.jpeg",
+      "true": "Pneumonia",
+      "sha256": "84afb39657814e76849cd2f089fcdd28eaff18c334f45010e744d87f1f9604d5"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person139_virus_283.jpeg",
+      "true": "Pneumonia",
+      "sha256": "16fcfde41fb4d9faf2d7785f1904c2605043ff1d41fa68a12b8271e40cf9b8b4"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1522_bacteria_3977.jpeg",
+      "true": "Pneumonia",
+      "sha256": "6b731bf3d7b0b66f3cc71cd5dfbda926ecdc7423f4197a99f4916f464d834359"
+    }
+  ]
+}

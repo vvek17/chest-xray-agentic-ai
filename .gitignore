@@ -8,8 +8,18 @@ venv/
 # Data and generated artifacts (large files)
 data/raw/*
 data/processed/*
-models/*
+# The trained linear heads are 21 to 30 KB each and the app cannot start without them,
+# so they are kept. Only add a rule here if a real multi-gigabyte model is ever saved.
+models/*.bin
+models/*.safetensors
+
+# Feature caches are large and can be rebuilt from the images. The saved result
+# folders under outputs/ are kept, because nothing else holds those numbers.
 outputs/*
+!outputs/new_distribution_audit/
+!outputs/prompt_split/
+!outputs/iu_pipeline_test/
+!outputs/iu_independent_test/
 data/external/
 data/new_distribution/*
 !data/new_distribution/README.md
