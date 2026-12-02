@@ -42,13 +42,13 @@ the Python API.
 
 ## Results
 
-The four-class probe reaches 95.63% on 2,791 held-out internal test images. On external NIH data it
-reaches 57% accuracy, 92% sensitivity and 22% specificity, AUC 0.7554, on 200 images.
+The four-class probe reaches 95.63% on held-out internal test images. On 200 external NIH images it
+reaches 6.50%, answering Covid-19 for 179 of them. The binary probe falls from 98.35% to 67.00% on
+the same images.
 
 That gap is the main finding, not a footnote: the internal classes came from different sources, so
-the probe learned acquisition and population differences alongside disease. The
-[results guide](metrics_results/README.md) gives per-class numbers, the external protocol and two
-documented failure cases.
+the probe learned acquisition and population differences alongside disease. Full numbers, the
+external protocol and the honest limits are in [RESULTS.md](RESULTS.md).
 
 ## Scope
 
