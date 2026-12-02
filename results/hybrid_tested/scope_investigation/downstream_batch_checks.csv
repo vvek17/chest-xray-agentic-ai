@@ -1,0 +1,172 @@
+filename,reference,shared_label,legacy_label,legacy_score,saved_hybrid_policy_check,remaining_rules_diagnostic
+Normal_0946.png,Normal,Pneumonia,Pneumonia,0.9979293346405029,accepted_agreement,would pass remaining gates
+Normal_0865.png,Normal,Pneumonia,Normal,0.9989431500434875,accepted_agreement,legacy binary label disagrees
+Normal_0854.png,Normal,Pneumonia,Normal,0.945709228515625,accepted_agreement,legacy binary label disagrees
+Normal_0964.png,Normal,Pneumonia,Normal,0.8874132037162781,accepted_agreement,legacy binary label disagrees
+Normal_0887.png,Normal,Normal,Normal,0.9928823709487915,accepted_agreement,would pass remaining gates
+Normal_0883.png,Normal,Pneumonia,Pneumonia,0.9926249384880066,accepted_agreement,would pass remaining gates
+Normal_0879.png,Normal,Normal,Normal,0.9364601969718933,accepted_agreement,would pass remaining gates
+Normal_0868.png,Normal,Pneumonia,Normal,0.8453906178474426,accepted_agreement,legacy binary label disagrees
+Normal_0993.png,Normal,Pneumonia,Pneumonia,0.7507236003875732,accepted_agreement,legacy binary score below cutoff
+Normal_0864.png,Normal,Pneumonia,Normal,0.791918933391571,accepted_agreement,legacy binary score below cutoff
+Normal_0951.png,Normal,Pneumonia,Pneumonia,0.997420072555542,accepted_agreement,would pass remaining gates
+Normal_0985.png,Normal,Pneumonia,Normal,0.7570224404335022,accepted_agreement,legacy binary score below cutoff
+Normal_0929.png,Normal,Normal,Normal,0.9999979734420776,accepted_agreement,would pass remaining gates
+Normal_0862.png,Normal,Pneumonia,Pneumonia,0.9721921682357788,accepted_agreement,would pass remaining gates
+Normal_0908.png,Normal,Pneumonia,Normal,0.9576793909072876,accepted_agreement,legacy binary label disagrees
+Normal_0855.png,Normal,Pneumonia,Normal,0.988100528717041,accepted_agreement,legacy binary label disagrees
+Normal_0967.png,Normal,Pneumonia,Pneumonia,0.997912585735321,accepted_agreement,would pass remaining gates
+Normal_0878.png,Normal,Normal,Normal,0.999735414981842,accepted_agreement,would pass remaining gates
+Normal_0880.png,Normal,Pneumonia,Pneumonia,0.9694433808326721,accepted_agreement,would pass remaining gates
+Normal_0919.png,Normal,Pneumonia,Pneumonia,0.9414004683494568,accepted_agreement,would pass remaining gates
+Normal_0941.png,Normal,Pneumonia,Pneumonia,0.9791383147239685,accepted_agreement,would pass remaining gates
+Normal_0960.png,Normal,Normal,Normal,0.9664007425308228,below_agreement_or_disagreement_threshold,saved hybrid reliability blocks
+Normal_0931.png,Normal,Pneumonia,Pneumonia,0.9982012510299683,accepted_agreement,would pass remaining gates
+Normal_0876.png,Normal,Normal,Normal,0.9639556407928467,accepted_agreement,would pass remaining gates
+Normal_0948.png,Normal,Pneumonia,Normal,0.9933645725250244,accepted_agreement,legacy binary label disagrees
+Normal_0974.png,Normal,Normal,Normal,0.999995231628418,accepted_agreement,would pass remaining gates
+Normal_0911.png,Normal,Pneumonia,Normal,0.9990869760513306,accepted_agreement,legacy binary label disagrees
+Normal_0965.png,Normal,Pneumonia,Normal,0.8063250184059143,accepted_agreement,legacy binary label disagrees
+Normal_0992.png,Normal,Pneumonia,Pneumonia,0.8172878623008728,accepted_agreement,would pass remaining gates
+Normal_0851.png,Normal,Pneumonia,Normal,0.9999679327011108,accepted_agreement,legacy binary label disagrees
+Normal_0871.png,Normal,Normal,Normal,0.9980230331420898,accepted_agreement,would pass remaining gates
+Normal_0975.png,Normal,Pneumonia,Pneumonia,0.9988883137702942,accepted_agreement,would pass remaining gates
+Normal_0896.png,Normal,Pneumonia,Normal,0.9837499260902405,accepted_agreement,legacy binary label disagrees
+Normal_0952.png,Normal,Pneumonia,Pneumonia,0.9508649110794067,accepted_agreement,would pass remaining gates
+Normal_0870.png,Normal,Pneumonia,Normal,0.7279483079910278,accepted_agreement,legacy binary score below cutoff
+Normal_0956.png,Normal,Pneumonia,Pneumonia,0.9987737536430359,accepted_agreement,would pass remaining gates
+Normal_0933.png,Normal,Pneumonia,Pneumonia,0.8693920373916626,accepted_agreement,would pass remaining gates
+Normal_0981.png,Normal,Pneumonia,Normal,0.7490407824516296,accepted_agreement,legacy binary score below cutoff
+Normal_0959.png,Normal,Pneumonia,Pneumonia,0.9841296672821045,accepted_agreement,would pass remaining gates
+Normal_0901.png,Normal,Pneumonia,Pneumonia,0.8480785489082336,accepted_agreement,would pass remaining gates
+Normal_0863.png,Normal,Pneumonia,Normal,0.9612668752670288,accepted_agreement,legacy binary label disagrees
+Normal_0898.png,Normal,Pneumonia,Normal,0.9914180040359497,accepted_agreement,legacy binary label disagrees
+Normal_0897.png,Normal,Normal,Normal,0.9415999054908752,combined_score_conflicts_with_agreement,saved hybrid reliability blocks
+Normal_0867.png,Normal,Pneumonia,Normal,0.8516865372657776,accepted_agreement,legacy binary label disagrees
+Normal_0904.png,Normal,Pneumonia,Pneumonia,0.4764489531517029,accepted_agreement,legacy binary score below cutoff
+Normal_0853.png,Normal,Pneumonia,Pneumonia,0.9978370070457458,accepted_agreement,would pass remaining gates
+Normal_0954.png,Normal,Normal,Normal,0.9866183400154114,below_agreement_or_disagreement_threshold,saved hybrid reliability blocks
+Normal_0858.png,Normal,Pneumonia,Pneumonia,0.5508894324302673,accepted_agreement,legacy binary score below cutoff
+Normal_0875.png,Normal,Normal,Normal,0.9993667006492615,accepted_agreement,would pass remaining gates
+Normal_0856.png,Normal,Pneumonia,Pneumonia,0.999552309513092,accepted_agreement,would pass remaining gates
+Normal_0932.png,Normal,Pneumonia,Pneumonia,0.9223637580871582,accepted_agreement,would pass remaining gates
+Normal_0869.png,Normal,Pneumonia,Normal,0.9382337331771851,accepted_agreement,legacy binary label disagrees
+Normal_0874.png,Normal,Normal,Normal,0.9999583959579468,accepted_agreement,would pass remaining gates
+Normal_0953.png,Normal,Pneumonia,Pneumonia,0.9816821813583374,accepted_agreement,would pass remaining gates
+Normal_0913.png,Normal,Pneumonia,Pneumonia,0.8947647213935852,accepted_agreement,would pass remaining gates
+Normal_0895.png,Normal,Pneumonia,Pneumonia,0.9660806655883789,accepted_agreement,would pass remaining gates
+Normal_0996.png,Normal,Pneumonia,Pneumonia,0.6041892170906067,accepted_agreement,legacy binary score below cutoff
+Normal_0997.png,Normal,Pneumonia,Normal,0.6403694152832031,accepted_agreement,legacy binary score below cutoff
+Normal_0894.png,Normal,Pneumonia,Pneumonia,0.9381498694419861,accepted_agreement,would pass remaining gates
+Normal_0857.png,Normal,Pneumonia,Normal,0.7866696119308472,accepted_agreement,legacy binary score below cutoff
+Normal_0934.png,Normal,Normal,Normal,0.996127188205719,combined_score_conflicts_with_agreement,saved hybrid reliability blocks
+Normal_0921.png,Normal,Pneumonia,Pneumonia,0.5327054262161255,accepted_agreement,legacy binary score below cutoff
+Normal_0861.png,Normal,Pneumonia,Pneumonia,0.994491696357727,accepted_agreement,would pass remaining gates
+Normal_0885.png,Normal,Normal,Normal,0.9866530299186707,accepted_agreement,would pass remaining gates
+Normal_0922.png,Normal,Pneumonia,Pneumonia,0.9999173879623413,accepted_agreement,would pass remaining gates
+Normal_0872.png,Normal,Pneumonia,Pneumonia,0.9191737771034241,accepted_agreement,would pass remaining gates
+Normal_0859.png,Normal,Pneumonia,Pneumonia,0.9924161434173584,accepted_agreement,would pass remaining gates
+Normal_0873.png,Normal,Normal,Normal,0.998759388923645,accepted_agreement,would pass remaining gates
+Normal_0945.png,Normal,Pneumonia,Normal,0.681351363658905,accepted_agreement,legacy binary score below cutoff
+Normal_0943.png,Normal,Normal,Normal,0.9999933242797852,accepted_agreement,would pass remaining gates
+Normal_0950.png,Normal,Pneumonia,Pneumonia,0.6755278706550598,accepted_agreement,legacy binary score below cutoff
+Normal_0900.png,Normal,Pneumonia,Normal,0.9859046339988708,accepted_agreement,legacy binary label disagrees
+Normal_0902.png,Normal,Pneumonia,Pneumonia,0.5193315744400024,accepted_agreement,legacy binary score below cutoff
+Normal_0906.png,Normal,Pneumonia,Normal,0.9997811913490295,accepted_agreement,legacy binary label disagrees
+Normal_0909.png,Normal,Pneumonia,Normal,0.9883956909179688,accepted_agreement,legacy binary label disagrees
+Normal_0949.png,Normal,Pneumonia,Pneumonia,0.9972516894340515,accepted_agreement,would pass remaining gates
+Normal_0917.png,Normal,Pneumonia,Normal,0.957633376121521,accepted_agreement,legacy binary label disagrees
+Normal_0912.png,Normal,Pneumonia,Normal,0.9368135333061218,accepted_agreement,legacy binary label disagrees
+Normal_0884.png,Normal,Pneumonia,Normal,0.8866764307022095,accepted_agreement,legacy binary label disagrees
+Normal_0978.png,Normal,Pneumonia,Normal,0.9874510765075684,accepted_agreement,legacy binary label disagrees
+Pneumonia_0934.png,Pneumonia,Pneumonia,Normal,0.7670904994010925,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0865.png,Pneumonia,Pneumonia,Normal,0.5379089713096619,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0859.png,Pneumonia,Pneumonia,Pneumonia,0.6972156763076782,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0931.png,Pneumonia,Pneumonia,Pneumonia,0.997253954410553,accepted_agreement,would pass remaining gates
+Pneumonia_0953.png,Pneumonia,Pneumonia,Normal,0.6394149661064148,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0867.png,Pneumonia,Pneumonia,Pneumonia,0.9995378255844116,accepted_agreement,would pass remaining gates
+Pneumonia_0905.png,Pneumonia,Pneumonia,Pneumonia,0.9999533891677856,accepted_agreement,would pass remaining gates
+Pneumonia_0996.png,Pneumonia,Pneumonia,Pneumonia,0.9969509840011597,accepted_agreement,would pass remaining gates
+Pneumonia_0992.png,Pneumonia,Pneumonia,Pneumonia,0.9039636254310608,accepted_agreement,would pass remaining gates
+Pneumonia_0978.png,Pneumonia,Pneumonia,Pneumonia,0.9259123802185059,accepted_agreement,would pass remaining gates
+Pneumonia_0887.png,Pneumonia,Pneumonia,Pneumonia,0.9954843521118164,accepted_agreement,would pass remaining gates
+Pneumonia_0918.png,Pneumonia,Pneumonia,Pneumonia,0.9778677225112915,accepted_agreement,would pass remaining gates
+Pneumonia_0886.png,Pneumonia,Pneumonia,Pneumonia,0.7426697611808777,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0914.png,Pneumonia,Pneumonia,Pneumonia,0.9201240539550781,accepted_agreement,would pass remaining gates
+Pneumonia_0985.png,Pneumonia,Pneumonia,Normal,0.7028185725212097,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0960.png,Pneumonia,Pneumonia,Pneumonia,0.8669084310531616,accepted_agreement,would pass remaining gates
+Pneumonia_0995.png,Pneumonia,Pneumonia,Pneumonia,0.9949694275856018,accepted_agreement,would pass remaining gates
+Pneumonia_0943.png,Pneumonia,Pneumonia,Normal,0.9343349933624268,accepted_agreement,legacy binary label disagrees
+Pneumonia_0907.png,Pneumonia,Pneumonia,Pneumonia,0.9994122982025146,accepted_agreement,would pass remaining gates
+Pneumonia_0868.png,Pneumonia,Pneumonia,Normal,0.99611496925354,accepted_agreement,legacy binary label disagrees
+Pneumonia_0916.png,Pneumonia,Pneumonia,Pneumonia,0.7992459535598755,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0983.png,Pneumonia,Pneumonia,Pneumonia,0.7457633018493652,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0862.png,Pneumonia,Pneumonia,Normal,0.8944071531295776,accepted_agreement,legacy binary label disagrees
+Pneumonia_0947.png,Pneumonia,Pneumonia,Pneumonia,0.9641838669776917,accepted_agreement,would pass remaining gates
+Pneumonia_0857.png,Pneumonia,Pneumonia,Pneumonia,0.9944724440574646,accepted_agreement,would pass remaining gates
+Pneumonia_0961.png,Pneumonia,Pneumonia,Pneumonia,0.9996284246444702,accepted_agreement,would pass remaining gates
+Pneumonia_0999.png,Pneumonia,Pneumonia,Normal,0.6939074993133545,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0870.png,Pneumonia,Pneumonia,Normal,0.9189848899841309,accepted_agreement,legacy binary label disagrees
+Pneumonia_0991.png,Pneumonia,Pneumonia,Pneumonia,0.9790047407150269,accepted_agreement,would pass remaining gates
+Pneumonia_0871.png,Pneumonia,Pneumonia,Normal,0.6033931374549866,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0988.png,Pneumonia,Pneumonia,Pneumonia,0.9999618530273438,accepted_agreement,would pass remaining gates
+Pneumonia_0938.png,Pneumonia,Pneumonia,Normal,0.828099250793457,accepted_agreement,legacy binary label disagrees
+Pneumonia_0990.png,Pneumonia,Pneumonia,Pneumonia,0.9990403056144714,accepted_agreement,would pass remaining gates
+Pneumonia_0927.png,Pneumonia,Pneumonia,Pneumonia,0.999648928642273,accepted_agreement,would pass remaining gates
+Pneumonia_0997.png,Pneumonia,Pneumonia,Pneumonia,0.5329789519309998,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0900.png,Pneumonia,Pneumonia,Pneumonia,0.7999060153961182,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0899.png,Pneumonia,Pneumonia,Normal,0.4101186692714691,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0963.png,Pneumonia,Pneumonia,Pneumonia,0.9999810457229614,accepted_agreement,would pass remaining gates
+Pneumonia_0910.png,Pneumonia,Pneumonia,Pneumonia,0.5356696248054504,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0982.png,Pneumonia,Pneumonia,Pneumonia,0.9809076189994812,accepted_agreement,would pass remaining gates
+Pneumonia_0883.png,Pneumonia,Pneumonia,Pneumonia,0.5946484208106995,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0921.png,Pneumonia,Pneumonia,Pneumonia,0.5695760846138,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0965.png,Pneumonia,Pneumonia,Pneumonia,0.9948703050613403,accepted_agreement,would pass remaining gates
+Pneumonia_0979.png,Pneumonia,Pneumonia,Normal,0.6113405823707581,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0970.png,Pneumonia,Pneumonia,Pneumonia,0.9757609367370605,accepted_agreement,would pass remaining gates
+Pneumonia_0980.png,Pneumonia,Pneumonia,Pneumonia,0.43475228548049927,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0994.png,Pneumonia,Pneumonia,Normal,0.9434428811073303,accepted_agreement,legacy binary label disagrees
+Pneumonia_0885.png,Pneumonia,Pneumonia,Normal,0.6453008651733398,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0933.png,Pneumonia,Pneumonia,Pneumonia,0.986574113368988,accepted_agreement,would pass remaining gates
+Pneumonia_0951.png,Pneumonia,Pneumonia,Pneumonia,0.9957088232040405,accepted_agreement,would pass remaining gates
+Pneumonia_0888.png,Pneumonia,Pneumonia,Pneumonia,0.8900033235549927,accepted_agreement,would pass remaining gates
+Pneumonia_0906.png,Pneumonia,Pneumonia,Pneumonia,0.8315305113792419,accepted_agreement,would pass remaining gates
+Pneumonia_0967.png,Pneumonia,Normal,Normal,0.9997805953025818,below_agreement_or_disagreement_threshold,saved hybrid reliability blocks
+Pneumonia_0998.png,Pneumonia,Pneumonia,Pneumonia,0.9550170302391052,accepted_agreement,would pass remaining gates
+Pneumonia_0851.png,Pneumonia,Pneumonia,Normal,0.625978946685791,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0884.png,Pneumonia,Pneumonia,Pneumonia,0.983773946762085,accepted_agreement,would pass remaining gates
+Pneumonia_0915.png,Pneumonia,Pneumonia,Normal,0.7341846823692322,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0873.png,Pneumonia,Pneumonia,Pneumonia,0.9999737739562988,accepted_agreement,would pass remaining gates
+Pneumonia_0937.png,Pneumonia,Pneumonia,Pneumonia,0.9961141347885132,accepted_agreement,would pass remaining gates
+Pneumonia_0864.png,Pneumonia,Pneumonia,Pneumonia,0.8114903569221497,accepted_agreement,would pass remaining gates
+Pneumonia_0987.png,Pneumonia,Pneumonia,Pneumonia,0.7271913290023804,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0889.png,Pneumonia,Pneumonia,Pneumonia,0.9981623291969299,accepted_agreement,would pass remaining gates
+Pneumonia_0928.png,Pneumonia,Pneumonia,Pneumonia,0.947470486164093,accepted_agreement,would pass remaining gates
+Pneumonia_0876.png,Pneumonia,Pneumonia,Normal,0.6651960611343384,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0969.png,Pneumonia,Pneumonia,Pneumonia,0.9999909400939941,accepted_agreement,would pass remaining gates
+Pneumonia_0941.png,Pneumonia,Pneumonia,Pneumonia,0.9817749261856079,accepted_agreement,would pass remaining gates
+Pneumonia_0920.png,Pneumonia,Pneumonia,Pneumonia,0.999681830406189,accepted_agreement,would pass remaining gates
+Pneumonia_0957.png,Pneumonia,Pneumonia,Pneumonia,0.6643060445785522,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0939.png,Pneumonia,Pneumonia,Normal,0.9692720770835876,accepted_agreement,legacy binary label disagrees
+Pneumonia_0892.png,Pneumonia,Pneumonia,Pneumonia,0.904285192489624,accepted_agreement,would pass remaining gates
+Pneumonia_0913.png,Pneumonia,Pneumonia,Pneumonia,0.9997629523277283,accepted_agreement,would pass remaining gates
+Pneumonia_0853.png,Pneumonia,Pneumonia,Normal,0.9531989097595215,accepted_agreement,legacy binary label disagrees
+Pneumonia_0944.png,Pneumonia,Pneumonia,Pneumonia,0.9999721050262451,accepted_agreement,would pass remaining gates
+Pneumonia_0897.png,Pneumonia,Pneumonia,Pneumonia,0.9719073176383972,accepted_agreement,would pass remaining gates
+Pneumonia_0890.png,Pneumonia,Pneumonia,Pneumonia,0.9999738931655884,accepted_agreement,would pass remaining gates
+Pneumonia_0881.png,Pneumonia,Pneumonia,Pneumonia,0.9088609218597412,accepted_agreement,would pass remaining gates
+Pneumonia_0858.png,Pneumonia,Pneumonia,Pneumonia,0.9832747578620911,accepted_agreement,would pass remaining gates
+Pneumonia_0976.png,Pneumonia,Pneumonia,Pneumonia,0.6354473829269409,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0989.png,Pneumonia,Pneumonia,Pneumonia,0.9990973472595215,accepted_agreement,would pass remaining gates
+Pneumonia_0986.png,Pneumonia,Pneumonia,Pneumonia,0.6237722039222717,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0911.png,Pneumonia,Pneumonia,Pneumonia,0.7640957236289978,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0856.png,Pneumonia,Pneumonia,Pneumonia,0.9868031144142151,accepted_agreement,would pass remaining gates
+Pneumonia_0958.png,Pneumonia,Pneumonia,Pneumonia,0.99704509973526,accepted_agreement,would pass remaining gates
+Pneumonia_0924.png,Pneumonia,Pneumonia,Pneumonia,0.8594179153442383,accepted_agreement,would pass remaining gates
+Pneumonia_0882.png,Pneumonia,Pneumonia,Pneumonia,0.9988090991973877,accepted_agreement,would pass remaining gates
+Pneumonia_0903.png,Pneumonia,Pneumonia,Pneumonia,0.999836802482605,accepted_agreement,would pass remaining gates
+Pneumonia_0855.png,Pneumonia,Pneumonia,Pneumonia,0.9944409728050232,accepted_agreement,would pass remaining gates
+Pneumonia_0981.png,Pneumonia,Pneumonia,Normal,0.7331646680831909,accepted_agreement,legacy binary score below cutoff
+Pneumonia_0948.png,Pneumonia,Pneumonia,Pneumonia,0.9773101806640625,accepted_agreement,would pass remaining gates
+Pneumonia_0971.png,Pneumonia,Pneumonia,Pneumonia,0.99425208568573,accepted_agreement,would pass remaining gates
+Pneumonia_0962.png,Pneumonia,Pneumonia,Pneumonia,0.9966859221458435,accepted_agreement,would pass remaining gates

@@ -1,0 +1,523 @@
+{
+  "native_image_statistics": {
+    "Chest_X-ray": {
+      "median_native_width": 1240.0,
+      "median_native_height": 839.5,
+      "median_native_long_edge": 1240.0,
+      "median_width_over_height": 1.428524670648883,
+      "mean_native_brightness_0_to_1": 0.48463916778564453,
+      "mean_native_contrast_0_to_1": 0.23529402613639833,
+      "known_individual_ages": 0
+    },
+    "IU_Indiana": {
+      "median_native_width": 512.0,
+      "median_native_height": 512.0,
+      "median_native_long_edge": 512.0,
+      "median_width_over_height": 1.0,
+      "mean_native_brightness_0_to_1": 0.5051522687077522,
+      "mean_native_contrast_0_to_1": 0.22228290066123008,
+      "known_individual_ages": 0
+    }
+  },
+  "IU_reference": {
+    "documented_location_eligible_for_region_pair": 17,
+    "lobe_counts_in_localized_cases": {
+      "upper lobe": 7,
+      "lower lobe": 10
+    },
+    "side_counts_in_localized_cases": {
+      "right": 11,
+      "left": 6
+    },
+    "appearance_counts": {
+      "opacity": 10,
+      "consolidation": 6,
+      "airspace_disease": 6,
+      "patchy": 5,
+      "focal": 6
+    },
+    "explicit_severity_count": 1,
+    "reports_emphasizing_lateral_view": [
+      "CXR1699_IM-0459-2001.png",
+      "CXR2111_IM-0741-1001.png"
+    ]
+  },
+  "MedSigLIP": {
+    "baseline": {
+      "Chest_X-ray": {
+        "pneumonia_top": 19,
+        "top_labels": {
+          "Pneumonia": 19,
+          "Normal": 1
+        },
+        "pneumonia_score": 0.5937881954014301,
+        "pneumonia_probe_score": 0.9398225486278534,
+        "pneumonia_prompt_score": 0.24775383919477462,
+        "probe_pneumonia_minus_normal_logit": 9.15104320049286
+      },
+      "IU_Indiana": {
+        "pneumonia_top": 1,
+        "top_labels": {
+          "Covid-19": 7,
+          "Normal": 3,
+          "Tuberculosis": 9,
+          "Pneumonia": 1
+        },
+        "pneumonia_score": 0.18304268270730972,
+        "pneumonia_probe_score": 0.0677796692629272,
+        "pneumonia_prompt_score": 0.2983056951314211,
+        "probe_pneumonia_minus_normal_logit": -1.3895320832729339
+      }
+    },
+    "component_score_gaps_IU_minus_original": {
+      "pneumonia_probe_score": {
+        "mean": -0.8720428793649262,
+        "low": -0.9603155828612853,
+        "high": -0.7505910511265665
+      },
+      "pneumonia_prompt_score": {
+        "mean": 0.05055185593664646,
+        "low": -0.0033013214915990838,
+        "high": 0.1021759621612727
+      }
+    },
+    "baseline_IU_minus_original": {
+      "mean": -0.4107455126941204,
+      "low": -0.46295270959846674,
+      "high": -0.34539746220223605
+    },
+    "gap_after_same_intervention": {
+      "resolution_cap_512": -0.4041035309433937,
+      "crop_alternate": -0.41574832517653704,
+      "brightness_match": -0.4245478028431535,
+      "contrast_match": -0.41319473963230846,
+      "edge_blur": -0.4234516164287925,
+      "neighbor_blur": -0.4482566431164742
+    },
+    "paired_interventions": {
+      "resolution_cap_512": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.007513189315795898,
+          "low": -0.02284851610660553,
+          "high": 0.003999380841851227
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 6,
+          "mean": -0.0008712075650691986,
+          "low": -0.0027012968994677066,
+          "high": 0.00019397329539060592
+        }
+      },
+      "crop_alternate": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 3,
+          "mean": 0.0047872960567474365,
+          "low": -1.4781951904296875e-06,
+          "high": 0.01223422884941101
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 6,
+          "mean": -0.00021551642566919327,
+          "low": -0.0008874135371297597,
+          "high": 0.00037476059515029187
+        }
+      },
+      "brightness_match": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": 0.00862874612212181,
+          "low": 0.0009630218148231507,
+          "high": 0.018155900128185746
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.005173544026911258,
+          "low": -0.008953019469045103,
+          "high": -0.0018673701863735916
+        }
+      },
+      "contrast_match": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": 0.0028549544513225555,
+          "low": -5.212724208831787e-05,
+          "high": 0.007164805885404348
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": 0.0004057275131344795,
+          "low": -0.008972190767526627,
+          "high": 0.009421605542302121
+        }
+      },
+      "edge_blur": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.024678350239992142,
+          "low": -0.047798649221658704,
+          "high": -0.0069920110888779235
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.03738445397466421,
+          "low": -0.07922985253389925,
+          "high": -0.011312549081631007
+        }
+      },
+      "neighbor_blur": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.006580671668052674,
+          "low": -0.025267260298132897,
+          "high": 0.010281812995672218
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.04409180209040642,
+          "low": -0.0811633809749037,
+          "high": -0.01730737398378552
+        }
+      },
+      "report_side_blur": {
+        "IU_Indiana": {
+          "images": 17,
+          "changed_pixels": 17,
+          "mean": -0.06100944298155168,
+          "low": -0.11471868718919509,
+          "high": -0.024449504681808117
+        }
+      },
+      "mirror_side_blur": {
+        "IU_Indiana": {
+          "images": 17,
+          "changed_pixels": 17,
+          "mean": -0.039283401825848746,
+          "low": -0.08511072098113158,
+          "high": -0.009489564827698126
+        }
+      }
+    },
+    "report_minus_mirror_IU": {
+      "count": 17,
+      "mean": -0.021726041155702928,
+      "low": -0.03446179863394183,
+      "high": -0.009286318582427858
+    },
+    "report_minus_mirror_IU_excluding_lateral_notes": {
+      "count": 15,
+      "mean": -0.02338684399922689,
+      "low": -0.03776331438993415,
+      "high": -0.009096926984687661
+    },
+    "descriptive_IU_report_groups": {
+      "opacity_tag": {
+        "count": 10,
+        "mean_pneumonia_score": 0.22489649951457977
+      },
+      "consolidation_tag": {
+        "count": 6,
+        "mean_pneumonia_score": 0.22458250696460405
+      },
+      "upper_lobe_tag": {
+        "count": 7,
+        "mean_pneumonia_score": 0.16408589801618031
+      },
+      "lower_lobe_tag": {
+        "count": 10,
+        "mean_pneumonia_score": 0.18908087983727456
+      }
+    },
+    "edge_minus_neighbor": {
+      "Chest_X-ray": {
+        "count": 20,
+        "mean": -0.018097678571939467,
+        "low": -0.05358617449179291,
+        "high": 0.012941675502806876
+      },
+      "IU_Indiana": {
+        "count": 20,
+        "mean": 0.006707348115742207,
+        "low": -0.004569887490943074,
+        "high": 0.01769423747435212
+      }
+    },
+    "embedding_shift": {
+      "dimensions": 1152,
+      "unit_embedding_centroid_distance": 0.5170300602912903,
+      "label_permutation_p": 0.0001999600079984003,
+      "leave_one_out_nearest_dataset_centroid_correct": 40,
+      "total": 40
+    },
+    "fixed_head_projection": {
+      "observed_mean_probe_logit_gap_IU_minus_original": -10.540575283765794,
+      "embedding_centroid_shift_projected_onto_fixed_head": -10.540574073791504,
+      "classifier_bias_delta": 0
+    },
+    "mean_clipped_fraction": {
+      "Chest_X-ray": {
+        "brightness_clipped_fraction": 0.03201032366059735,
+        "contrast_clipped_fraction": 0.02296815243025776
+      },
+      "IU_Indiana": {
+        "brightness_clipped_fraction": 0.028248315869495853,
+        "contrast_clipped_fraction": 0.027323321998119356
+      }
+    }
+  },
+  "MedGemma": {
+    "baseline": {
+      "Chest_X-ray": {
+        "pneumonia_top": 19,
+        "top_labels": {
+          "Pneumonia": 19,
+          "Normal": 1
+        },
+        "pneumonia_score": 0.5054021462798118,
+        "pneumonia_probe_score": 0.5054021462798118,
+        "probe_pneumonia_minus_normal_logit": 0.02161049391143024
+      },
+      "IU_Indiana": {
+        "pneumonia_top": 2,
+        "top_labels": {
+          "Normal": 18,
+          "Pneumonia": 2
+        },
+        "pneumonia_score": 0.4950109302997589,
+        "pneumonia_probe_score": 0.4950109302997589,
+        "probe_pneumonia_minus_normal_logit": -0.019958015956217424
+      }
+    },
+    "component_score_gaps_IU_minus_original": {
+      "pneumonia_probe_score": {
+        "mean": -0.010391215980052937,
+        "low": -0.01258522544056175,
+        "high": -0.008072709031403032
+      }
+    },
+    "baseline_IU_minus_original": {
+      "mean": -0.010391215980052937,
+      "low": -0.012567195110023065,
+      "high": -0.008191677927970853
+    },
+    "gap_after_same_intervention": {
+      "resolution_cap_512": -0.00967070907354355,
+      "crop_alternate": -0.010456977784633647,
+      "grayscale_only": -0.010391215980052937,
+      "brightness_match": -0.010343897342681863,
+      "contrast_match": -0.010473595559597005,
+      "edge_blur": -0.008677819371223462,
+      "neighbor_blur": -0.007720232009887673
+    },
+    "paired_interventions": {
+      "resolution_cap_512": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.0008091732859611511,
+          "low": -0.0012153530120849608,
+          "high": -0.0004205533862113954
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 6,
+          "mean": -8.866637945175171e-05,
+          "low": -0.00018186431378126142,
+          "high": -1.9800662994384765e-05
+        }
+      },
+      "crop_alternate": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 3,
+          "mean": 8.443892002105713e-05,
+          "low": 0.0,
+          "high": 0.00020992159843444825
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 6,
+          "mean": 1.8677115440368654e-05,
+          "low": -4.8648752272129056e-05,
+          "high": 0.00012115687131881714
+        }
+      },
+      "grayscale_only": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 0,
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 0,
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "brightness_match": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -1.3324618339538575e-05,
+          "low": -0.00046658456325531005,
+          "high": 0.00044141314923763254
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": 3.399401903152466e-05,
+          "low": -5.757145583629608e-05,
+          "high": 0.0001177981123328208
+        }
+      },
+      "contrast_match": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -8.902102708816529e-05,
+          "low": -0.0003753712400794029,
+          "high": 0.00022768303751945495
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.00017140060663223267,
+          "low": -0.00029106505215168,
+          "high": -5.043197423219695e-05
+        }
+      },
+      "edge_blur": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.0024031355977058412,
+          "low": -0.0028661765530705453,
+          "high": -0.001953828893601895
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.0006897389888763428,
+          "low": -0.0009427390992641449,
+          "high": -0.0004634257778525356
+        }
+      },
+      "neighbor_blur": {
+        "Chest_X-ray": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": -0.0016305357217788695,
+          "low": -0.0022486133873462675,
+          "high": -0.0010176675766706467
+        },
+        "IU_Indiana": {
+          "images": 20,
+          "changed_pixels": 20,
+          "mean": 0.001040448248386383,
+          "low": 0.0003724201023578644,
+          "high": 0.0016861882805824279
+        }
+      },
+      "report_side_blur": {
+        "IU_Indiana": {
+          "images": 17,
+          "changed_pixels": 17,
+          "mean": 0.0013112408273360308,
+          "low": 0.0007261727662647472,
+          "high": 0.002022938956232632
+        }
+      },
+      "mirror_side_blur": {
+        "IU_Indiana": {
+          "images": 17,
+          "changed_pixels": 17,
+          "mean": 0.0017809008850770839,
+          "low": 0.0010193625355468079,
+          "high": 0.0025528235470547393
+        }
+      }
+    },
+    "report_minus_mirror_IU": {
+      "count": 17,
+      "mean": -0.000469660057741053,
+      "low": -0.001190975308418274,
+      "high": 0.00018923729658126796
+    },
+    "report_minus_mirror_IU_excluding_lateral_notes": {
+      "count": 15,
+      "mean": -0.0006919384002685546,
+      "low": -0.0013689650595188141,
+      "high": -1.5318741401036722e-05
+    },
+    "descriptive_IU_report_groups": {
+      "opacity_tag": {
+        "count": 10,
+        "mean_pneumonia_score": 0.49478658437728884
+      },
+      "consolidation_tag": {
+        "count": 6,
+        "mean_pneumonia_score": 0.4959620088338852
+      },
+      "upper_lobe_tag": {
+        "count": 7,
+        "mean_pneumonia_score": 0.49325025507381987
+      },
+      "lower_lobe_tag": {
+        "count": 10,
+        "mean_pneumonia_score": 0.49544872939586637
+      }
+    },
+    "edge_minus_neighbor": {
+      "Chest_X-ray": {
+        "count": 20,
+        "mean": -0.0007725998759269715,
+        "low": -0.0012430064007639885,
+        "high": -0.0002482662722468379
+      },
+      "IU_Indiana": {
+        "count": 20,
+        "mean": -0.0017301872372627257,
+        "low": -0.0023075883463025094,
+        "high": -0.0011393477022647862
+      }
+    },
+    "embedding_shift": {
+      "dimensions": 1152,
+      "unit_embedding_centroid_distance": 0.06603053957223892,
+      "label_permutation_p": 0.0001999600079984003,
+      "leave_one_out_nearest_dataset_centroid_correct": 40,
+      "total": 40
+    },
+    "fixed_head_projection": {
+      "observed_mean_probe_logit_gap_IU_minus_original": -0.041568509867647666,
+      "embedding_centroid_shift_projected_onto_fixed_head": -0.041568510234355927,
+      "classifier_bias_delta": 0
+    },
+    "mean_clipped_fraction": {
+      "Chest_X-ray": {
+        "brightness_clipped_fraction": 0.032210992657201135,
+        "contrast_clipped_fraction": 0.023703874630155043
+      },
+      "IU_Indiana": {
+        "brightness_clipped_fraction": 0.03304916673223488,
+        "contrast_clipped_fraction": 0.029567422717809676
+      }
+    }
+  }
+}

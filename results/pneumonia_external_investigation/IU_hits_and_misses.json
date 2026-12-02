@@ -1,0 +1,989 @@
+{
+  "original_20_IU": [
+    {
+      "image": "CXR1777_IM-0509-1001.png",
+      "view": "front",
+      "report_terms": "Technical Quality of Image Unsatisfactory; Lucency/heart ventricles/left; Opacity/lung/upper lobe/patchy; Opacity/lung/hilum/right/patchy; Kyphosis/thoracic vertebrae/severe; Pneumonia/upper lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.5816766023635864,
+          "Normal": 0.05481088161468506,
+          "Pneumonia": 0.17661212384700775,
+          "Tuberculosis": 0.18690045177936554
+        },
+        "top_label": "Covid-19",
+        "strongest_alternative": "Covid-19",
+        "pneumonia_lead": -0.4050644785165787,
+        "trained_classifier_scores": {
+          "Covid-19": 0.8342094421386719,
+          "Normal": 0.057107605040073395,
+          "Pneumonia": 0.001554178656078875,
+          "Tuberculosis": 0.10712885856628418
+        },
+        "prompt_scores": {
+          "Covid-19": 0.3291437327861786,
+          "Normal": 0.05251415818929672,
+          "Pneumonia": 0.3516700565814972,
+          "Tuberculosis": 0.2666720449924469
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5087324976921082,
+          "Pneumonia": 0.49126750230789185
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.01746499538421631
+      }
+    },
+    {
+      "image": "CXR1226_IM-0150-1001.png",
+      "view": "front",
+      "report_terms": "Consolidation/lung/lower lobe/right/posterior/focal; Pneumonia/lower lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.09011277556419373,
+          "Normal": 0.7126176357269287,
+          "Pneumonia": 0.1000097393989563,
+          "Tuberculosis": 0.09725981950759888
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.6126078963279724,
+        "trained_classifier_scores": {
+          "Covid-19": 0.02118530124425888,
+          "Normal": 0.9263526797294617,
+          "Pneumonia": 0.03260338306427002,
+          "Tuberculosis": 0.01985861547291279
+        },
+        "prompt_scores": {
+          "Covid-19": 0.15904024243354797,
+          "Normal": 0.4988826513290405,
+          "Pneumonia": 0.16741609573364258,
+          "Tuberculosis": 0.17466102540493011
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5111701786518097,
+          "Pneumonia": 0.4888298213481903
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.022340357303619385
+      }
+    },
+    {
+      "image": "CXR2859_IM-1266-1001.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/upper lobe/left/round; Density/lung/upper lobe/left/round; Pneumonia/upper lobe/left/round",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.27502506971359253,
+          "Normal": 0.3931644856929779,
+          "Pneumonia": 0.24360552430152893,
+          "Tuberculosis": 0.08820494264364243
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.14955896139144897,
+        "trained_classifier_scores": {
+          "Covid-19": 0.29251328110694885,
+          "Normal": 0.6453276872634888,
+          "Pneumonia": 0.049482837319374084,
+          "Tuberculosis": 0.012676214799284935
+        },
+        "prompt_scores": {
+          "Covid-19": 0.2575368583202362,
+          "Normal": 0.14100128412246704,
+          "Pneumonia": 0.43772822618484497,
+          "Tuberculosis": 0.16373367607593536
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5068044364452362,
+          "Pneumonia": 0.4931955635547638
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.013608872890472412
+      }
+    },
+    {
+      "image": "CXR268_IM-1153-1001.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/upper lobe/right; Pneumonia/upper lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.1484001874923706,
+          "Normal": 0.2907753884792328,
+          "Pneumonia": 0.1644793301820755,
+          "Tuberculosis": 0.3963450491428375
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.23186571896076202,
+        "trained_classifier_scores": {
+          "Covid-19": 0.011212206445634365,
+          "Normal": 0.45446640253067017,
+          "Pneumonia": 0.0010358322178944945,
+          "Tuberculosis": 0.5332854986190796
+        },
+        "prompt_scores": {
+          "Covid-19": 0.28558817505836487,
+          "Normal": 0.12708435952663422,
+          "Pneumonia": 0.3279228210449219,
+          "Tuberculosis": 0.25940459966659546
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5085580348968506,
+          "Pneumonia": 0.4914419651031494
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.017116069793701172
+      }
+    },
+    {
+      "image": "CXR2547_IM-1055-4004.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/lower lobe/right/mild; Consolidation/lung/lower lobe/right; Pneumonia/lower lobe/right/mild; Airspace Disease/lung/lower lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.15891437232494354,
+          "Normal": 0.0837775468826294,
+          "Pneumonia": 0.5184717178344727,
+          "Tuberculosis": 0.2388363778591156
+        },
+        "top_label": "Pneumonia",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": 0.27963533997535706,
+        "trained_classifier_scores": {
+          "Covid-19": 0.0013153954641893506,
+          "Normal": 0.012065984308719635,
+          "Pneumonia": 0.7295532822608948,
+          "Tuberculosis": 0.2570653557777405
+        },
+        "prompt_scores": {
+          "Covid-19": 0.3165133595466614,
+          "Normal": 0.15548910200595856,
+          "Pneumonia": 0.30739012360572815,
+          "Tuberculosis": 0.22060739994049072
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5002748668193817,
+          "Pneumonia": 0.4997251331806183
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.0005497336387634277
+      }
+    },
+    {
+      "image": "CXR2111_IM-0741-1001.png",
+      "view": "side",
+      "report_terms": "Airspace Disease/lung/lower lobe/right/patchy; Pulmonary Emphysema/severe; Calcinosis/aorta; Spondylosis; Pneumonia/lower lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.3107469081878662,
+          "Normal": 0.09076204150915146,
+          "Pneumonia": 0.14341886341571808,
+          "Tuberculosis": 0.4550721049308777
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.3116532415151596,
+        "trained_classifier_scores": {
+          "Covid-19": 0.3502175211906433,
+          "Normal": 0.040103260427713394,
+          "Pneumonia": 0.012486493214964867,
+          "Tuberculosis": 0.5971927046775818
+        },
+        "prompt_scores": {
+          "Covid-19": 0.2712763249874115,
+          "Normal": 0.14142082631587982,
+          "Pneumonia": 0.27435123920440674,
+          "Tuberculosis": 0.31295153498649597
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5027008950710297,
+          "Pneumonia": 0.49729910492897034
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.005401790142059326
+      }
+    },
+    {
+      "image": "CXR1728_IM-0479-1001.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/upper lobe/right/focal; Pneumonia/upper lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.08345289528369904,
+          "Normal": 0.26472634077072144,
+          "Pneumonia": 0.05401863902807236,
+          "Tuberculosis": 0.5978021621704102
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.5437835231423378,
+        "trained_classifier_scores": {
+          "Covid-19": 0.025192532688379288,
+          "Normal": 0.020769082009792328,
+          "Pneumonia": 0.0014988144394010305,
+          "Tuberculosis": 0.9525396227836609
+        },
+        "prompt_scores": {
+          "Covid-19": 0.14171326160430908,
+          "Normal": 0.5086836218833923,
+          "Pneumonia": 0.10653846710920334,
+          "Tuberculosis": 0.24306465685367584
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5049285590648651,
+          "Pneumonia": 0.4950714409351349
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.009857118129730225
+      }
+    },
+    {
+      "image": "CXR1699_IM-0459-2001.png",
+      "view": "side",
+      "report_terms": "Consolidation/lung/lower lobe/left/focal; Pneumonia/lower lobe/left; Pleural Effusion/left/small; Aorta, Thoracic/tortuous; Implanted Medical Device",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.545339822769165,
+          "Normal": 0.09918774664402008,
+          "Pneumonia": 0.1582847237586975,
+          "Tuberculosis": 0.19718770682811737
+        },
+        "top_label": "Covid-19",
+        "strongest_alternative": "Covid-19",
+        "pneumonia_lead": -0.38705509901046753,
+        "trained_classifier_scores": {
+          "Covid-19": 0.784103274345398,
+          "Normal": 0.051166459918022156,
+          "Pneumonia": 0.009355993941426277,
+          "Tuberculosis": 0.15537431836128235
+        },
+        "prompt_scores": {
+          "Covid-19": 0.3065764307975769,
+          "Normal": 0.147209033370018,
+          "Pneumonia": 0.3072134554386139,
+          "Tuberculosis": 0.2390010952949524
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5003338754177094,
+          "Pneumonia": 0.49966612458229065
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.0006677508354187012
+      }
+    },
+    {
+      "image": "CXR3740_IM-1868-1001.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/lower lobe/right/diffuse; Pneumonia/lower lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.629063606262207,
+          "Normal": 0.03175482153892517,
+          "Pneumonia": 0.23754866421222687,
+          "Tuberculosis": 0.10163293778896332
+        },
+        "top_label": "Covid-19",
+        "strongest_alternative": "Covid-19",
+        "pneumonia_lead": -0.39151494204998016,
+        "trained_classifier_scores": {
+          "Covid-19": 0.9816252589225769,
+          "Normal": 0.008711941540241241,
+          "Pneumonia": 0.00011390449799364433,
+          "Tuberculosis": 0.009549020789563656
+        },
+        "prompt_scores": {
+          "Covid-19": 0.27650192379951477,
+          "Normal": 0.0547976978123188,
+          "Pneumonia": 0.47498342394828796,
+          "Tuberculosis": 0.1937168538570404
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.506419837474823,
+          "Pneumonia": 0.493580162525177
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.012839674949645996
+      }
+    },
+    {
+      "image": "CXR818_IM-2349-1001.png",
+      "view": "front",
+      "report_terms": "Consolidation/lung/upper lobe/right/focal; Pneumonia/upper lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.6466498374938965,
+          "Normal": 0.016231853514909744,
+          "Pneumonia": 0.21617154777050018,
+          "Tuberculosis": 0.1209467202425003
+        },
+        "top_label": "Covid-19",
+        "strongest_alternative": "Covid-19",
+        "pneumonia_lead": -0.4304782897233963,
+        "trained_classifier_scores": {
+          "Covid-19": 0.9654918909072876,
+          "Normal": 0.002774325432255864,
+          "Pneumonia": 4.898406768916175e-05,
+          "Tuberculosis": 0.031684760004282
+        },
+        "prompt_scores": {
+          "Covid-19": 0.32780781388282776,
+          "Normal": 0.029689380899071693,
+          "Pneumonia": 0.432294100522995,
+          "Tuberculosis": 0.2102086842060089
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5041636824607849,
+          "Pneumonia": 0.4958363175392151
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.008327364921569824
+      }
+    },
+    {
+      "image": "CXR1157_IM-0106-1001.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/upper lobe/hilum/left; Pneumonia/upper lobe/left",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.3959594964981079,
+          "Normal": 0.24157679080963135,
+          "Pneumonia": 0.19564704596996307,
+          "Tuberculosis": 0.1668165922164917
+        },
+        "top_label": "Covid-19",
+        "strongest_alternative": "Covid-19",
+        "pneumonia_lead": -0.20031245052814484,
+        "trained_classifier_scores": {
+          "Covid-19": 0.4879932701587677,
+          "Normal": 0.37246236205101013,
+          "Pneumonia": 0.005711675621569157,
+          "Tuberculosis": 0.1338326781988144
+        },
+        "prompt_scores": {
+          "Covid-19": 0.3039257526397705,
+          "Normal": 0.11069120466709137,
+          "Pneumonia": 0.38558241724967957,
+          "Tuberculosis": 0.199800506234169
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5068120956420898,
+          "Pneumonia": 0.49318790435791016
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.013624191284179688
+      }
+    },
+    {
+      "image": "CXR1353_IM-0230-1001.png",
+      "view": "front",
+      "report_terms": "Airspace Disease/lung/right/diffuse; Consolidation/lung/base/right; Catheters, Indwelling/right; Pneumonia/right/focal/multiple",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.48242929577827454,
+          "Normal": 0.031490691006183624,
+          "Pneumonia": 0.2078736424446106,
+          "Tuberculosis": 0.27820637822151184
+        },
+        "top_label": "Covid-19",
+        "strongest_alternative": "Covid-19",
+        "pneumonia_lead": -0.27455565333366394,
+        "trained_classifier_scores": {
+          "Covid-19": 0.6499623656272888,
+          "Normal": 0.004633329343050718,
+          "Pneumonia": 0.00032410339917987585,
+          "Tuberculosis": 0.34508025646209717
+        },
+        "prompt_scores": {
+          "Covid-19": 0.31489622592926025,
+          "Normal": 0.05834805592894554,
+          "Pneumonia": 0.415423184633255,
+          "Tuberculosis": 0.2113325148820877
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5033370554447174,
+          "Pneumonia": 0.4966629445552826
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.0066741108894348145
+      }
+    },
+    {
+      "image": "CXR3968_IM-2029-1001.png",
+      "view": "front",
+      "report_terms": "Pneumonia/lower lobe/left",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.06014947220683098,
+          "Normal": 0.4304039776325226,
+          "Pneumonia": 0.050089575350284576,
+          "Tuberculosis": 0.45935696363449097
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.4092673882842064,
+        "trained_classifier_scores": {
+          "Covid-19": 0.009100525639951229,
+          "Normal": 0.1881379932165146,
+          "Pneumonia": 0.00596269778907299,
+          "Tuberculosis": 0.7967987656593323
+        },
+        "prompt_scores": {
+          "Covid-19": 0.11119841784238815,
+          "Normal": 0.6726699471473694,
+          "Pneumonia": 0.09421645104885101,
+          "Tuberculosis": 0.12191517651081085
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5065156817436218,
+          "Pneumonia": 0.4934843182563782
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.013031363487243652
+      }
+    },
+    {
+      "image": "CXR945_IM-2440-1001.png",
+      "view": "front",
+      "report_terms": "Consolidation/lung/upper lobe/left; Opacity/anterior; Pulmonary Atelectasis/focal; Pneumonia",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.1570664644241333,
+          "Normal": 0.05409425124526024,
+          "Pneumonia": 0.1466836929321289,
+          "Tuberculosis": 0.6421555280685425
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.4954718351364136,
+        "trained_classifier_scores": {
+          "Covid-19": 0.001450263080187142,
+          "Normal": 0.00016479878104291856,
+          "Pneumonia": 0.00028138692141510546,
+          "Tuberculosis": 0.9981034994125366
+        },
+        "prompt_scores": {
+          "Covid-19": 0.3126826584339142,
+          "Normal": 0.10802370309829712,
+          "Pneumonia": 0.2930859923362732,
+          "Tuberculosis": 0.2862076163291931
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5049482882022858,
+          "Pneumonia": 0.49505171179771423
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.009896576404571533
+      }
+    },
+    {
+      "image": "CXR2812_IM-1239-1001.png",
+      "view": "side",
+      "report_terms": "Lung/hypoinflation; Infiltrate/lung/lower lobe/right/patchy; Pneumonia/lower lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.15492457151412964,
+          "Normal": 0.10310027003288269,
+          "Pneumonia": 0.13742980360984802,
+          "Tuberculosis": 0.6045453548431396
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.4671155512332916,
+        "trained_classifier_scores": {
+          "Covid-19": 0.024222785606980324,
+          "Normal": 0.003268130589276552,
+          "Pneumonia": 0.006056484766304493,
+          "Tuberculosis": 0.9664525389671326
+        },
+        "prompt_scores": {
+          "Covid-19": 0.2856263518333435,
+          "Normal": 0.20293240249156952,
+          "Pneumonia": 0.26880311965942383,
+          "Tuberculosis": 0.24263818562030792
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5004540383815765,
+          "Pneumonia": 0.49954596161842346
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.0009080767631530762
+      }
+    },
+    {
+      "image": "CXR3064_IM-1428-1001.png",
+      "view": "front",
+      "report_terms": "Airspace Disease/lung/lower lobe/right/patchy; Pneumonia/lower lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.14089041948318481,
+          "Normal": 0.5664469599723816,
+          "Pneumonia": 0.12849751114845276,
+          "Tuberculosis": 0.16416510939598083
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.43794944882392883,
+        "trained_classifier_scores": {
+          "Covid-19": 0.0896858498454094,
+          "Normal": 0.7800854444503784,
+          "Pneumonia": 0.05141184478998184,
+          "Tuberculosis": 0.07881687581539154
+        },
+        "prompt_scores": {
+          "Covid-19": 0.19209498167037964,
+          "Normal": 0.35280850529670715,
+          "Pneumonia": 0.20558318495750427,
+          "Tuberculosis": 0.24951334297657013
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.511967658996582,
+          "Pneumonia": 0.48803234100341797
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.023935317993164062
+      }
+    },
+    {
+      "image": "CXR3824_IM-1931-1001.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/base/bilateral/patchy; Pneumonia/base/bilateral/patchy; Lung/hypoinflation",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.3900597095489502,
+          "Normal": 0.021939603611826897,
+          "Pneumonia": 0.2668861150741577,
+          "Tuberculosis": 0.32111456990242004
+        },
+        "top_label": "Covid-19",
+        "strongest_alternative": "Covid-19",
+        "pneumonia_lead": -0.12317359447479248,
+        "trained_classifier_scores": {
+          "Covid-19": 0.4574373662471771,
+          "Normal": 0.01122442539781332,
+          "Pneumonia": 0.10635915398597717,
+          "Tuberculosis": 0.4249790608882904
+        },
+        "prompt_scores": {
+          "Covid-19": 0.3226820230484009,
+          "Normal": 0.0326547808945179,
+          "Pneumonia": 0.42741307616233826,
+          "Tuberculosis": 0.21725009381771088
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.49873512983322144,
+          "Pneumonia": 0.5012648701667786
+        },
+        "top_label": "Pneumonia",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": 0.002529740333557129
+      }
+    },
+    {
+      "image": "CXR808_IM-2341-1001.png",
+      "view": "side",
+      "report_terms": "Lung/hypoinflation; Cicatrix/lung/base/right/mild; Pulmonary Atelectasis/base/right; Pneumonia/lower lobe/left; Airspace Disease/lung/lower lobe/left; Spine/degenerative",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.3201633095741272,
+          "Normal": 0.05826553329825401,
+          "Pneumonia": 0.17204603552818298,
+          "Tuberculosis": 0.4495251178741455
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.2774790823459625,
+        "trained_classifier_scores": {
+          "Covid-19": 0.2950420677661896,
+          "Normal": 0.00034939785837195814,
+          "Pneumonia": 0.09812920540571213,
+          "Tuberculosis": 0.6064793467521667
+        },
+        "prompt_scores": {
+          "Covid-19": 0.34528452157974243,
+          "Normal": 0.11618167161941528,
+          "Pneumonia": 0.24596287310123444,
+          "Tuberculosis": 0.29257091879844666
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.49975526332855225,
+          "Pneumonia": 0.5002447366714478
+        },
+        "top_label": "Pneumonia",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": 0.0004894733428955078
+      }
+    },
+    {
+      "image": "CXR3895_IM-1977-1001.png",
+      "view": "front",
+      "report_terms": "Opacity/lung/lower lobe/left/scattered/multiple; Lung/hilum/bilateral/prominent; Pulmonary Artery/bilateral/enlarged; Pneumonia/lower lobe/left",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.2358291745185852,
+          "Normal": 0.23474657535552979,
+          "Pneumonia": 0.24501164257526398,
+          "Tuberculosis": 0.2844126224517822
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.03940097987651825,
+        "trained_classifier_scores": {
+          "Covid-19": 0.2505766451358795,
+          "Normal": 0.14620499312877655,
+          "Pneumonia": 0.23939311504364014,
+          "Tuberculosis": 0.3638252317905426
+        },
+        "prompt_scores": {
+          "Covid-19": 0.2210817039012909,
+          "Normal": 0.3232881426811218,
+          "Pneumonia": 0.2506301701068878,
+          "Tuberculosis": 0.20499999821186066
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.50592041015625,
+          "Pneumonia": 0.49407958984375
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.0118408203125
+      }
+    },
+    {
+      "image": "CXR3069_IM-1432-1001.png",
+      "view": "front",
+      "report_terms": "Airspace Disease/lung/upper lobe/right; Pneumonia/upper lobe/right",
+      "MedSigLIP": {
+        "scores": {
+          "Covid-19": 0.11097314208745956,
+          "Normal": 0.16012005507946014,
+          "Pneumonia": 0.09806708991527557,
+          "Tuberculosis": 0.6308397054672241
+        },
+        "top_label": "Tuberculosis",
+        "strongest_alternative": "Tuberculosis",
+        "pneumonia_lead": -0.5327726155519485,
+        "trained_classifier_scores": {
+          "Covid-19": 0.008711794391274452,
+          "Normal": 0.0014713110867887735,
+          "Pneumonia": 0.004228986334055662,
+          "Tuberculosis": 0.9855878353118896
+        },
+        "prompt_scores": {
+          "Covid-19": 0.21323448419570923,
+          "Normal": 0.31876879930496216,
+          "Pneumonia": 0.1919052004814148,
+          "Tuberculosis": 0.2760915160179138
+        }
+      },
+      "MedGemma": {
+        "scores": {
+          "Normal": 0.5072489082813263,
+          "Pneumonia": 0.4927510917186737
+        },
+        "top_label": "Normal",
+        "strongest_alternative": "Normal",
+        "pneumonia_lead": -0.014497816562652588
+      }
+    }
+  ],
+  "same_study_pairs": [
+    {
+      "study": "CXR2111",
+      "side": "CXR2111_IM-0741-1001.png",
+      "front": "CXR2111_IM-0741-2001.png",
+      "MedSigLIP": {
+        "side": {
+          "image": "CXR2111_IM-0741-1001.png",
+          "sha256": "95fc2ccdfb678f832a28751de340a27c5007244323d9fd4975aadca0827db646",
+          "scores": {
+            "Covid-19": 0.3107471764087677,
+            "Normal": 0.09076202660799026,
+            "Pneumonia": 0.14341884851455688,
+            "Tuberculosis": 0.45507195591926575
+          },
+          "top_label": "Tuberculosis",
+          "strongest_alternative": "Tuberculosis",
+          "pneumonia_lead": -0.31165310740470886,
+          "trained_classifier_scores": {
+            "Covid-19": 0.3502179682254791,
+            "Normal": 0.040103211998939514,
+            "Pneumonia": 0.01248649787157774,
+            "Tuberculosis": 0.5971923470497131
+          },
+          "prompt_scores": {
+            "Covid-19": 0.2712763845920563,
+            "Normal": 0.14142084121704102,
+            "Pneumonia": 0.27435120940208435,
+            "Tuberculosis": 0.31295156478881836
+          }
+        },
+        "front": {
+          "image": "CXR2111_IM-0741-2001.png",
+          "sha256": "05e6b632c85f0633f256c10a7e0047f1432dd42a0ea265a2d1abd6f00a1b5a21",
+          "scores": {
+            "Covid-19": 0.5890012383460999,
+            "Normal": 0.05149189382791519,
+            "Pneumonia": 0.16551358997821808,
+            "Tuberculosis": 0.1939932405948639
+          },
+          "top_label": "Covid-19",
+          "strongest_alternative": "Covid-19",
+          "pneumonia_lead": -0.4234876483678818,
+          "trained_classifier_scores": {
+            "Covid-19": 0.8780999183654785,
+            "Normal": 0.05513680726289749,
+            "Pneumonia": 0.004942332394421101,
+            "Tuberculosis": 0.061820849776268005
+          },
+          "prompt_scores": {
+            "Covid-19": 0.2999025583267212,
+            "Normal": 0.04784697666764259,
+            "Pneumonia": 0.32608485221862793,
+            "Tuberculosis": 0.3261656165122986
+          }
+        }
+      },
+      "MedGemma": {
+        "side": {
+          "image": "CXR2111_IM-0741-1001.png",
+          "sha256": "95fc2ccdfb678f832a28751de340a27c5007244323d9fd4975aadca0827db646",
+          "scores": {
+            "Normal": 0.5027008056640625,
+            "Pneumonia": 0.49729910492897034
+          },
+          "top_label": "Normal",
+          "strongest_alternative": "Normal",
+          "pneumonia_lead": -0.005401700735092163
+        },
+        "front": {
+          "image": "CXR2111_IM-0741-2001.png",
+          "sha256": "05e6b632c85f0633f256c10a7e0047f1432dd42a0ea265a2d1abd6f00a1b5a21",
+          "scores": {
+            "Normal": 0.5067687034606934,
+            "Pneumonia": 0.49323132634162903
+          },
+          "top_label": "Normal",
+          "strongest_alternative": "Normal",
+          "pneumonia_lead": -0.013537377119064331
+        }
+      }
+    },
+    {
+      "study": "CXR808",
+      "side": "CXR808_IM-2341-1001.png",
+      "front": "CXR808_IM-2341-2001.png",
+      "MedSigLIP": {
+        "side": {
+          "image": "CXR808_IM-2341-1001.png",
+          "sha256": "e53debc3e7a6cd577b6576600ec662176e8fb145de6479e129d311165205efb7",
+          "scores": {
+            "Covid-19": 0.32016342878341675,
+            "Normal": 0.05826554447412491,
+            "Pneumonia": 0.17204619944095612,
+            "Tuberculosis": 0.44952481985092163
+          },
+          "top_label": "Tuberculosis",
+          "strongest_alternative": "Tuberculosis",
+          "pneumonia_lead": -0.2774786204099655,
+          "trained_classifier_scores": {
+            "Covid-19": 0.2950423061847687,
+            "Normal": 0.0003493980329949409,
+            "Pneumonia": 0.09812948852777481,
+            "Tuberculosis": 0.606478750705719
+          },
+          "prompt_scores": {
+            "Covid-19": 0.3452845513820648,
+            "Normal": 0.11618169397115707,
+            "Pneumonia": 0.24596291780471802,
+            "Tuberculosis": 0.29257091879844666
+          }
+        },
+        "front": {
+          "image": "CXR808_IM-2341-2001.png",
+          "sha256": "f7e86218539926567d95a90e02c3bde28886e549bfed25c41075187fc85f966c",
+          "scores": {
+            "Covid-19": 0.6790869832038879,
+            "Normal": 0.031175045296549797,
+            "Pneumonia": 0.20518968999385834,
+            "Tuberculosis": 0.08454826474189758
+          },
+          "top_label": "Covid-19",
+          "strongest_alternative": "Covid-19",
+          "pneumonia_lead": -0.4738972932100296,
+          "trained_classifier_scores": {
+            "Covid-19": 0.998891294002533,
+            "Normal": 0.00014843772805761546,
+            "Pneumonia": 0.0005242597544565797,
+            "Tuberculosis": 0.0004359333834145218
+          },
+          "prompt_scores": {
+            "Covid-19": 0.35928264260292053,
+            "Normal": 0.06220165267586708,
+            "Pneumonia": 0.4098551273345947,
+            "Tuberculosis": 0.16866059601306915
+          }
+        }
+      },
+      "MedGemma": {
+        "side": {
+          "image": "CXR808_IM-2341-1001.png",
+          "sha256": "e53debc3e7a6cd577b6576600ec662176e8fb145de6479e129d311165205efb7",
+          "scores": {
+            "Normal": 0.49975523352622986,
+            "Pneumonia": 0.5002447366714478
+          },
+          "top_label": "Pneumonia",
+          "strongest_alternative": "Normal",
+          "pneumonia_lead": 0.0004895031452178955
+        },
+        "front": {
+          "image": "CXR808_IM-2341-2001.png",
+          "sha256": "f7e86218539926567d95a90e02c3bde28886e549bfed25c41075187fc85f966c",
+          "scores": {
+            "Normal": 0.49945008754730225,
+            "Pneumonia": 0.5005499124526978
+          },
+          "top_label": "Pneumonia",
+          "strongest_alternative": "Normal",
+          "pneumonia_lead": 0.0010998249053955078
+        }
+      }
+    },
+    {
+      "study": "CXR2812",
+      "side": "CXR2812_IM-1239-1001.png",
+      "front": "CXR2812_IM-1239-2001.png",
+      "MedSigLIP": {
+        "side": {
+          "image": "CXR2812_IM-1239-1001.png",
+          "sha256": "eb9f31a0880bf7e77967916cd9fdaad3a40813115725d30cbe1879ec9043e125",
+          "scores": {
+            "Covid-19": 0.15492457151412964,
+            "Normal": 0.10310027003288269,
+            "Pneumonia": 0.13742980360984802,
+            "Tuberculosis": 0.6045453548431396
+          },
+          "top_label": "Tuberculosis",
+          "strongest_alternative": "Tuberculosis",
+          "pneumonia_lead": -0.4671155512332916,
+          "trained_classifier_scores": {
+            "Covid-19": 0.024222785606980324,
+            "Normal": 0.003268130589276552,
+            "Pneumonia": 0.006056476384401321,
+            "Tuberculosis": 0.9664525389671326
+          },
+          "prompt_scores": {
+            "Covid-19": 0.2856263518333435,
+            "Normal": 0.20293240249156952,
+            "Pneumonia": 0.26880311965942383,
+            "Tuberculosis": 0.24263818562030792
+          }
+        },
+        "front": {
+          "image": "CXR2812_IM-1239-2001.png",
+          "sha256": "3bbcd334ac4e56f07efa9edec7d6ee35e64ed6e0980ecfcddcd5656a0e390b3a",
+          "scores": {
+            "Covid-19": 0.20802778005599976,
+            "Normal": 0.09498724341392517,
+            "Pneumonia": 0.49653953313827515,
+            "Tuberculosis": 0.20044541358947754
+          },
+          "top_label": "Pneumonia",
+          "strongest_alternative": "Covid-19",
+          "pneumonia_lead": 0.2885117530822754,
+          "trained_classifier_scores": {
+            "Covid-19": 0.08419182896614075,
+            "Normal": 0.03772835433483124,
+            "Pneumonia": 0.6572183966636658,
+            "Tuberculosis": 0.22086142003536224
+          },
+          "prompt_scores": {
+            "Covid-19": 0.33186373114585876,
+            "Normal": 0.1522461324930191,
+            "Pneumonia": 0.3358606696128845,
+            "Tuberculosis": 0.18002939224243164
+          }
+        }
+      },
+      "MedGemma": {
+        "side": {
+          "image": "CXR2812_IM-1239-1001.png",
+          "sha256": "eb9f31a0880bf7e77967916cd9fdaad3a40813115725d30cbe1879ec9043e125",
+          "scores": {
+            "Normal": 0.5004540085792542,
+            "Pneumonia": 0.49954596161842346
+          },
+          "top_label": "Normal",
+          "strongest_alternative": "Normal",
+          "pneumonia_lead": -0.0009080469608306885
+        },
+        "front": {
+          "image": "CXR2812_IM-1239-2001.png",
+          "sha256": "3bbcd334ac4e56f07efa9edec7d6ee35e64ed6e0980ecfcddcd5656a0e390b3a",
+          "scores": {
+            "Normal": 0.5008711218833923,
+            "Pneumonia": 0.4991288483142853
+          },
+          "top_label": "Normal",
+          "strongest_alternative": "Normal",
+          "pneumonia_lead": -0.0017422735691070557
+        }
+      }
+    }
+  ]
+}

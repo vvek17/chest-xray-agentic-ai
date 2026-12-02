@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "counts": {
+    "validation/Normal": 50,
+    "validation/Pneumonia": 50,
+    "holdout/Normal": 50,
+    "holdout/Pneumonia": 50
+  },
+  "archive_sha256": "8bfb0cf4071ffbfd442237532bac975beb061b929fa65a6015332bae02459132",
+  "publisher_splits_used_as_holdouts": {
+    "validation": "Validation",
+    "holdout": "Training"
+  },
+  "prior_distinct_file_hashes_screened": 19996,
+  "prior_unreadable": [],
+  "overlap_candidates_skipped": 0,
+  "prior_bangladesh_test_groups_excluded": 200
+}

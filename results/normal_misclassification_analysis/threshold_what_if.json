@@ -1,0 +1,45 @@
+{
+  "note": "What WOULD happen at other deciding lines. Nothing was changed. Choosing a line using this test set would be cheating; it must be chosen on separate data.",
+  "rows": [
+    {
+      "line": 0.5,
+      "healthy_kept": 30,
+      "false_alarms": 20,
+      "pneumonia_found": 45,
+      "pneumonia_missed": 5,
+      "balanced_accuracy": 0.75
+    },
+    {
+      "line": 0.6,
+      "healthy_kept": 36,
+      "false_alarms": 14,
+      "pneumonia_found": 41,
+      "pneumonia_missed": 9,
+      "balanced_accuracy": 0.77
+    },
+    {
+      "line": 0.7,
+      "healthy_kept": 41,
+      "false_alarms": 9,
+      "pneumonia_found": 41,
+      "pneumonia_missed": 9,
+      "balanced_accuracy": 0.82
+    },
+    {
+      "line": 0.8,
+      "healthy_kept": 45,
+      "false_alarms": 5,
+      "pneumonia_found": 34,
+      "pneumonia_missed": 16,
+      "balanced_accuracy": 0.79
+    },
+    {
+      "line": 0.9,
+      "healthy_kept": 47,
+      "false_alarms": 3,
+      "pneumonia_found": 29,
+      "pneumonia_missed": 21,
+      "balanced_accuracy": 0.76
+    }
+  ]
+}

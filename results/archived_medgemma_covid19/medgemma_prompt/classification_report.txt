@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+      Normal       0.65      0.94      0.77        70
+    COVID-19       0.89      0.49      0.63        70
+
+    accuracy                           0.71       140
+   macro avg       0.77      0.71      0.70       140
+weighted avg       0.77      0.71      0.70       140

@@ -117,13 +117,13 @@ def make_averages():
 def load_checker():
     """Load MedSigLIP once, plus both probes and the training averages."""
     four = load_classifier(PROBE_4_CLASSES)        # loads MedSigLIP + the 4-class probe
-    two_saved = torch.load(PROBE_2_CLASSES)        # the 2-class probe uses the same MedSigLIP
+    two_saved = torch.load(PROBE_2_CLASSES, map_location="cpu")        # the 2-class probe uses the same MedSigLIP
     two = torch.nn.Linear(1152, len(two_saved["classes"]))
     two.load_state_dict(two_saved["weights"])
     two.eval()
 
     if AVERAGES_PATH.exists():
-        averages = torch.load(AVERAGES_PATH)["averages"]
+        averages = torch.load(AVERAGES_PATH, map_location="cpu")["averages"]
     else:
         averages = make_averages()
 
@@ -191,23 +191,6 @@ def analyze_upload(checker, uploaded_file):
     cleaned = clean_xray(original)
     return check_xray(checker, cleaned), cleaned
 
-
-def medgemma_label(answer):
-    """
-    Read MedGemma's answer. Return "Normal" or "Pneumonia" only if the answer clearly
-    says exactly one of them; otherwise None (the answer is then not shown).
-    """
-    text = answer.lower()
-    if "answer:" in text:
-        text = text.split("answer:")[-1]
-
-    found = []
-    for label in config.SUPPORTED_LABELS:
-        if label.lower() in text:
-            found.append(label)
-    if len(found) == 1:
-        return found[0]
-    return None
 
 
 if __name__ == "__main__":

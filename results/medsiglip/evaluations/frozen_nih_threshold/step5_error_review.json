@@ -1,0 +1,12 @@
+{
+  "stage": 5,
+  "split": "validation",
+  "winner": "MedSigLIP",
+  "false_alarms": 39,
+  "missed_pneumonia": 25,
+  "thresholds_sha256": "4518eb91bb02fa7d84a6aaad13cd00c74115619e6dc1920ece0d2105bf1bf387",
+  "validation_predictions_sha256": "9724ac42367f63b27fe3e54e52413ab11432f9f412226d90b4e1681fa1b1cf63",
+  "model_inference": false,
+  "thresholds_changed": false,
+  "final_test_inference": false
+}

@@ -1,0 +1,22 @@
+{
+  "stage": 3,
+  "positive_class": "Pneumonia",
+  "prediction_rule": "score >= threshold",
+  "minimum_dev_sensitivity": 0.8,
+  "threshold_selection": "Maximum specificity subject to sensitivity >=0.80; ties use highest threshold",
+  "dev_scores_sha256": "10f713e68827ca5fe43c8254e5855cd0628f1a7438887ba56a93adc962643881",
+  "step2_sha256": "aace3868eb3073d465e67e1c29b99ab79717898e0fb7aa891f136e9bad0031aa",
+  "methods": {
+    "MedSigLIP": {
+      "threshold": -0.1631323341280222,
+      "dev_counts": {
+        "TP": 80,
+        "FN": 20,
+        "TN": 57,
+        "FP": 43
+      },
+      "dev_sensitivity": 0.8,
+      "dev_specificity": 0.57
+    }
+  }
+}

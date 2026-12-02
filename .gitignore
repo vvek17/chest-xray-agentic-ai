@@ -23,3 +23,19 @@ data/new_distribution/*
 
 # OS / editor
 .DS_Store
+
+# Node packages for the presentation decks (reinstall with npm install)
+node_modules/
+
+# Local copy of the Bangladesh test images. The dataset is not ours to redistribute.
+Hybrid_Tested_Dataset_Bangladesh/
+
+# Regenerable caches inside experiment folders.
+# The trained heads (*.pth and linear_probe.pt) are NOT ignored and do get committed.
+*.npz
+**/embeddings/
+**/normal_recognition/images/
+
+# Run locks left behind by the experiment scripts
+.run.lock
+.bangladesh.lock

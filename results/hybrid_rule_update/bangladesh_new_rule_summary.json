@@ -1,0 +1,117 @@
+{
+  "what_this_is": "The 200 audited Bangladesh X-rays re-decided with the updated hybrid rules. The model numbers and the extra-analysis text are the saved ones from the first run.",
+  "decision_code_changed_since_first_run": true,
+  "first_run": {
+    "answered": 0,
+    "sent_to_human_review": 200,
+    "note": "The first run also ran the old four-class scope gate, which rejected 171 of the 200 images on its own. That gate is not part of the updated rules."
+  },
+  "new_rules_all_200": {
+    "images": 200,
+    "answered": 175,
+    "sent_to_human_review": 25,
+    "coverage": 0.875,
+    "correct_among_answered": 108,
+    "incorrect_among_answered": 67,
+    "accuracy_among_answered": 0.6171428571428571,
+    "correct_out_of_all_200": 0.54,
+    "pneumonia_found_among_answered": 0.989247311827957,
+    "normal_kept_among_answered": 0.1951219512195122,
+    "answered_normal_images": 82,
+    "answered_pneumonia_images": 93
+  },
+  "new_rules_when_models_agreed": {
+    "images": 171,
+    "answered": 171,
+    "sent_to_human_review": 0,
+    "coverage": 1.0,
+    "correct_among_answered": 106,
+    "incorrect_among_answered": 65,
+    "accuracy_among_answered": 0.6198830409356725,
+    "correct_out_of_all_200": 0.6198830409356725,
+    "pneumonia_found_among_answered": 0.989010989010989,
+    "normal_kept_among_answered": 0.2,
+    "answered_normal_images": 80,
+    "answered_pneumonia_images": 91
+  },
+  "new_rules_when_models_disagreed": {
+    "images": 29,
+    "answered": 4,
+    "sent_to_human_review": 25,
+    "coverage": 0.13793103448275862,
+    "correct_among_answered": 2,
+    "incorrect_among_answered": 2,
+    "accuracy_among_answered": 0.5,
+    "correct_out_of_all_200": 0.06896551724137931,
+    "pneumonia_found_among_answered": 1.0,
+    "normal_kept_among_answered": 0.0,
+    "answered_normal_images": 2,
+    "answered_pneumonia_images": 2
+  },
+  "route_counts": {
+    "models_agreed_accepted_at_once": 171,
+    "models_disagreed_extra_analysis_ran": 29,
+    "disagreements_resolved_above_70": 4,
+    "disagreements_still_human_review": 25
+  },
+  "disagreement_detail": {
+    "below_or_at_70_percent": 25,
+    "above_70_percent": 4,
+    "above_70_but_text_opposed": 0,
+    "text_stated_a_class": 0,
+    "text_stated_nothing": 29
+  },
+  "compared_with_one_model_alone": {
+    "note": "The hybrid answers 175 of 200. The two single-model columns are shown twice: on all 200, and on only the 175 the hybrid answered.",
+    "all_200": {
+      "medsiglip_alone": {
+        "images": 200,
+        "correct": 116,
+        "accuracy": 0.58,
+        "pneumonia_found": "93/100",
+        "normal_kept": "23/100"
+      },
+      "medgemma_alone": {
+        "images": 200,
+        "correct": 125,
+        "accuracy": 0.625,
+        "pneumonia_found": "96/100",
+        "normal_kept": "29/100"
+      },
+      "updated_hybrid": {
+        "images": 200,
+        "correct": 108,
+        "accuracy": 0.54,
+        "note": "25 images have no answer, so they count as not correct here."
+      }
+    },
+    "only_the_175_the_hybrid_answered": {
+      "medsiglip_alone": {
+        "images": 175,
+        "correct": 108,
+        "accuracy": 0.6171428571428571,
+        "pneumonia_found": "91/93",
+        "normal_kept": "17/82"
+      },
+      "medgemma_alone": {
+        "images": 175,
+        "correct": 108,
+        "accuracy": 0.6171428571428571,
+        "pneumonia_found": "91/93",
+        "normal_kept": "17/82"
+      },
+      "updated_hybrid": {
+        "images": 175,
+        "correct": 108,
+        "accuracy": 0.6171428571428571
+      }
+    }
+  },
+  "answered_confusion_matrix": {
+    "truth_Normal_called_Normal": 16,
+    "truth_Normal_called_Pneumonia": 66,
+    "truth_Pneumonia_called_Normal": 1,
+    "truth_Pneumonia_called_Pneumonia": 92
+  },
+  "caveat": "These are model scores on one external hospital. They are not clinically validated probabilities and this is not a diagnosis."
+}

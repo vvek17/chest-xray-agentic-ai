@@ -1,0 +1,15 @@
+{
+  "correct": 43,
+  "total": 80,
+  "accuracy": 0.5375,
+  "counts_by_actual_label": {
+    "Normal": {
+      "Normal": 40
+    },
+    "Pneumonia": {
+      "Normal": 37,
+      "Pneumonia": 3
+    }
+  },
+  "prompt_switch_verified_unchanged": 80
+}

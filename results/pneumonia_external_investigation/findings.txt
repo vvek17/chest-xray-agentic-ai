@@ -1,0 +1,139 @@
+Pneumonia on external chest X-rays
+
+Both models missed most of the 20 IU Indiana Pneumonia images. Two things
+happened. MedSigLIP's trained classifier score fell sharply. MedGemma's score
+moved a little, but that was enough to cross its 50% decision boundary.
+
+What we tested
+
+We selected 20 original Testing images and 20 IU study images using seed 42,
+before seeing predictions. All 40 had distinct image hashes. The 20 original
+filename IDs did not occur in the original Pneumonia Training or Validation
+folders. The 20 IU studies had different study IDs. Repeat patients across IU
+studies cannot be checked. The original images had folder labels, while the IU
+labels came from coded radiologist reports.
+
+We used the standalone Streamlit model paths with the default MedSigLIP
+guidance. Each baseline score was checked against the app's classifier code.
+MedSigLIP averages its four-class trained classifier and prompt match scores.
+MedGemma uses its saved two-class linear classifier. This study measured the
+models before any separate safety decision. No images, prompts, thresholds,
+training code, or model weights were changed.
+
+What each model predicted
+
+                           Original                   IU Indiana
+MedSigLIP  Pneumonia top    19 / 20                    1 / 20
+           Mean score       59.38%                     18.30%
+MedGemma   Pneumonia top    19 / 20                    2 / 20
+           Mean score       50.54%                     49.50%
+
+MedSigLIP picked Tuberculosis on 9 IU images, Covid-19 on 7, and Normal on 3.
+MedGemma picked Normal on 18. These are model outputs. Only Pneumonia images
+were sampled, so the counts measure how many of these positives were detected.
+The scores are model outputs on a 0-to-100 scale, with no calibration test here.
+
+Which image changes mattered
+
+The original images had a median long edge of 1,240 px and a median frame
+width-to-height ratio of 1.43. IU had 512 px and 1.00. On a 0-to-1 scale, the
+original and IU mean brightness values were 0.485 and 0.505. Mean contrast,
+measured as the spread of pixel brightness, was 0.235 and 0.222. These describe
+image frames. The data have no measurements of lung shape or size.
+
+We changed one setting at a time and ran the same image again. The table
+shows the mean change in Pneumonia score on IU images, in percentage points.
+
+Change                        MedSigLIP     MedGemma
+Cap long edge at 512 px          -0.09         -0.009
+Toggle existing border crop      -0.02         +0.002
+Match original brightness        -0.52         +0.003
+Match original contrast          +0.04         -0.017
+Use grayscale                      —           0.000
+
+The grayscale toggle produced identical MedGemma inputs on all 40 images.
+The resolution and crop toggles changed pixels on six IU images each. Brightness
+matching slightly lowered MedSigLIP's IU score, and contrast matching slightly
+lowered MedGemma's. When both sets were capped at 512 px, the score gap went
+from 41.07 to 40.41 points for MedSigLIP and from 1.04 to 0.97 for MedGemma.
+These controls explain little of the gap. Downsampling the originals can test
+the effect of discarding detail. Recovering detail missing from IU would
+require access to the higher-resolution source images.
+
+What changed inside the models
+
+We saved one 1,152-number image embedding per model per image. For either
+model, a simple closest-average comparison identified the source for 40 of
+40 images. Each image was left out when computing the source averages. The
+embeddings therefore separated by dataset even though all 40 had the same
+target label. Differences in age, disease appearance, imaging technique, or
+other features could all contribute to that separation.
+
+For MedSigLIP, the trained classifier's mean Pneumonia score fell from 93.98%
+to 6.78%. Its prompt matching score averaged 24.78% on the original images
+and 29.83% on IU. The trained classifier is where the average drop occurred.
+
+For both classifiers, multiplying the difference in average embeddings by
+the fixed Pneumonia-versus-Normal weights reproduced the entire change in
+their raw score gap, to within rounding. The gap fell by 10.5406 raw score
+units for the MedSigLIP classifier and 0.04157 for MedGemma. MedGemma's
+average class gap flipped sign. This identifies where the drop comes from
+in the calculation. The experiment cannot assign a separate share of fault
+to the encoder and the classifier or identify a single feature they used.
+
+Report findings and image regions
+
+IU report codes recorded opacity in 10 images, consolidation in 6, and
+airspace disease in 6. These counts overlap. Seventeen reports coded one
+side and one lobe, with 10 lower-lobe and 7 upper-lobe cases. Only one had an
+explicit severity code for these findings. The original set has no comparable
+per-image findings, severity labels, or lesion locations for this sample.
+
+For the 17 cases, we blurred a broad area near the report location, then
+blurred an equally sized mirror area on the other side as a control. This
+assumes a standard frontal view. The reports describe the study, which may
+also include a lateral view. We also checked the result after excluding two
+reports that emphasized what was visible on the lateral image.
+
+MedSigLIP's Pneumonia score was 2.17 points lower, on average, with the
+report area blurred than with the mirror area blurred. The approximate
+95% interval was -3.45 to -0.93 points. With the two cases excluded, the
+difference was -2.34 points. MedGemma's corresponding difference was
+-0.05 points, with an interval of -0.12 to +0.02. The smaller follow-up
+subset gave -0.07 points. The masks showed sensitivity to broad locations.
+They cannot isolate individual opacities or prove a model recognized them.
+
+For IU images, blurring edge strips compared with neighboring strips gave
++0.67 points for MedSigLIP (interval -0.46 to +1.77) and -0.17 points for
+MedGemma (interval -0.23 to -0.11). The MedGemma result shows sensitivity
+to those edge strips. The strips can contain anatomy as well as non-lung
+pixels, so the result leaves the exact feature unresolved.
+
+What remains unresolved
+
+The original Pneumonia filenames match the pediatric source series. Individual
+ages were missing in the original sample and redacted in IU. The width and
+height differences show how the images are framed, so we cannot use them to
+measure pediatric versus adult anatomy. Differences in anatomy, disease
+appearance, acquisition, and non-disease features remain possible causes of
+the embedding shift. The report-area and edge tests tell us which areas
+affected the scores under blur. They do not separate these possible causes.
+
+How to check the work
+
+cohort.csv lists the 40 images and hashes. The two *_conditions.csv files
+contain the scores for each image and change. iu_reference_annotations.csv
+records the report codes. summary.json contains the numerical comparisons,
+with approximate 95% intervals from resampling images. These intervals
+describe this sample and can be optimistic if any patients are repeated.
+paired_effects.png shows the controlled changes. embedding_comparison.png
+shows the first two axes of the saved vectors. The full 1,152-number vectors
+are in the *_embeddings.npz files.
+
+From the chest-xray-pneumonia directory, use the project environment.
+  PYTHONPATH=. ../.venv/bin/python -B results/pneumonia_external_investigation/reproduce.py
+  ../.venv/bin/python -B results/pneumonia_external_investigation/summarize.py
+
+Dataset references
+  https://www.sciencedirect.com/science/article/pii/S0092867418301545
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC5009925/

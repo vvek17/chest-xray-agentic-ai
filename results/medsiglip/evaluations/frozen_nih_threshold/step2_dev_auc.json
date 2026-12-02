@@ -1,0 +1,27 @@
+{
+  "stage": "Step 2 checkpoint",
+  "split": "dev",
+  "n": 200,
+  "class_counts": {
+    "Normal": 100,
+    "Pneumonia": 100
+  },
+  "positive_class": "Pneumonia",
+  "seed": 42,
+  "bootstrap_resamples": 2000,
+  "bootstrap": "Class-stratified percentile 95% CI",
+  "methods": {
+    "MedSigLIP": {
+      "auc": 0.769,
+      "ci95": [
+        0.702095,
+        0.8311025000000001
+      ],
+      "ci_includes_0_5": false
+    }
+  },
+  "dev_scores_sha256": "10f713e68827ca5fe43c8254e5855cd0628f1a7438887ba56a93adc962643881",
+  "thresholds_selected": false,
+  "validation_performance_evaluated": false,
+  "final_test_inference": false
+}

@@ -1,0 +1,21 @@
+group,experiment,output_folder,model_or_arm,task,split,n,accuracy,macro_f1,sensitivity_pneumonia,specificity_pneumonia,mcc,auc,invalid_answers,status,notes
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (softmax),4class,val,1994,0.9619,0.962,,,,0.9973,6,complete,best_epoch=7 loss=0.1065
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (softmax),4class,test,2791,0.9563,0.9564,,,,0.9961,10,complete,best_epoch=7 loss=0.1223
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (sigmoid),4class,val,1994,0.9534,0.9533,,,,0.9913,20,complete,best_epoch=7 loss=0.1464
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (sigmoid),4class,test,2791,0.9452,0.9455,,,,0.9931,32,complete,best_epoch=7 loss=0.1264
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (softmax),2class,val,994,0.994,0.994,,,,0.9999,0,complete,best_epoch=9 loss=0.0178
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (softmax),2class,test,1393,0.9835,0.9835,,,,0.9993,0,complete,best_epoch=9 loss=0.0342
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (sigmoid),2class,val,994,0.9899,0.9899,,,,0.9998,1,complete,best_epoch=7 loss=0.0299
+A_individual_internal,softmax_vs_sigmoid,outputs/softmax_vs_sigmoid_metrics.csv,MedSigLIP+probe (sigmoid),2class,test,1393,0.9849,0.9849,,,,0.9992,1,complete,best_epoch=7 loss=0.0418
+A_individual_internal,feature_use_comparison,README.md,MedSigLIP+probe,4class,test,2791,0.9563,,,,,,,complete,README summary table
+A_individual_internal,feature_use_comparison,README.md,MedSigLIP zero-shot,4class,test,2791,0.486,,,,,,,complete,README summary table
+A_individual_internal,feature_use_comparison,README.md,MedSigLIP k-NN,4class,test,2791,0.849,,,,,,,complete,README summary table
+C_standalone_reference,internal_reference,outputs/medsiglip_saved_scores/internal_text_matching_metrics.json,MedSigLIP+probe alone (same cases),2class,dev,20,0.95,0.9499,,,,,,complete,Reference scores for the same cases
+C_standalone_reference,internal_reference,outputs/medsiglip_saved_scores/internal_text_matching_metrics.json,MedSigLIP+probe alone (same cases),2class,validation,40,0.95,0.9499,,,,,,complete,Reference scores for the same cases
+D_external_nih,nih_text_matching_40,outputs/medsiglip_saved_scores/nih_40_metrics.json,medsiglip_only,2class,nih_external,40,0.625,0.6132,,,,,,complete,Standalone text matching on 40 NIH images
+D_external_nih,frozen_nih_threshold,outputs/frozen_nih_threshold,MedSigLIP,2class,nih_dev,200,,,,,,0.769,,complete,Frozen development threshold protocol
+D_external_nih,frozen_nih_threshold,outputs/frozen_nih_threshold,MedSigLIP,2class,nih_val,200,0.68,,0.75,0.61,,0.7386,,complete,Frozen development threshold protocol
+D_external_nih,frozen_nih_threshold,outputs/frozen_nih_threshold,MedSigLIP,2class,nih_test,200,0.57,,0.92,0.22,,0.7554,,complete,Frozen development threshold protocol
+D_external_nih,nih_external_scoring,outputs/nih_external_metrics.csv,page_4class,4class,nih_external,200,0.065,,,,,,,complete,13/200
+D_external_nih,nih_external_scoring,outputs/nih_external_metrics.csv,probe_2class,2class,nih_external,200,0.67,,,,,,,complete,134/200
+C_standalone_reference,upload_check_trace,outputs/medsiglip_saved_scores/upload_checks.json,MedSigLIP four-class probe restricted to Normal and Pneumonia,2class,trace_training_10img,6,1.0,,,,,,,complete,6/6 correct from the four-class probe restricted to Normal vs Pneumonia

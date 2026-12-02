@@ -18,18 +18,7 @@ MODEL_DIR = PROJECT_ROOT / "models"
 FIGURES_DIR = PROJECT_ROOT / "outputs" / "figures"
 LOGS_DIR = PROJECT_ROOT / "outputs" / "logs"
 
-# Which pretrained model to use: "resnet18" or "densenet121"
-MODEL_NAME = "densenet121"
-
-# Each model is saved in its own file, e.g. models/best_densenet121.pth
-BEST_MODEL_PATH = MODEL_DIR / f"best_{MODEL_NAME}.pth"
-
-# Frozen pretrained model (no fine-tuning), used by training/train_probe.py
-#   "facebook/dinov2-base"  = DINOv2, learned from normal photos
-#   "microsoft/rad-dino"    = RAD-DINO, a DINOv2 that learned from chest X-rays
-#   "google/medsiglip-448"  = MedSigLIP, learned from medical images AND text
-#                             (it can also do zero-shot; needs Hugging Face login)
-DINOV2_NAME = "google/medsiglip-448"            # downloaded from Hugging Face
+MEDSIGLIP_NAME = "google/medsiglip-448"
 
 # ============================================================
 # Upload safety rules (used by backend/xray_check.py, the web page and the tests)
@@ -53,13 +42,13 @@ OUT_OF_SCOPE_LIMIT = 0.20
 CONFIDENCE_LIMIT = 0.80
 
 # Zero-shot (MedSigLIP only): the sentence used for each disease
-ZERO_SHOT_PROMPTS = {
+CLASS_DESCRIPTIONS = {
     "Covid-19": "a chest x-ray showing covid-19 pneumonia",
     "Normal": "a normal chest x-ray",
     "Pneumonia": "a chest x-ray showing pneumonia",
     "Tuberculosis": "a chest x-ray showing tuberculosis",
 }
-FEATURES_DIR = PROJECT_ROOT / "outputs" / "features"   # saved DINOv2 embeddings
+FEATURES_DIR = PROJECT_ROOT / "outputs" / "features"   # saved MedSigLIP embeddings
 
 # The 4 diseases (folder names, in A-B-C order)
 CLASS_NAMES = ["Covid-19", "Normal", "Pneumonia", "Tuberculosis"]

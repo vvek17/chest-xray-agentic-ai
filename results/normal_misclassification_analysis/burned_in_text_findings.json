@@ -1,0 +1,24 @@
+{
+  "method": "text read by eye from cropped top strips of all 50 images; no OCR available",
+  "tests": [
+    {
+      "feature": "text contains PORT",
+      "wrong": "5/20",
+      "right": "5/30",
+      "p_value": 0.494,
+      "significant": false
+    },
+    {
+      "feature": "any bedside wording",
+      "wrong": "8/20",
+      "right": "6/30",
+      "p_value": 0.1981,
+      "significant": false
+    }
+  ],
+  "port_images_score_higher_among_errors": {
+    "with_port_mean": 0.8412,
+    "without_mean": 0.6505
+  },
+  "conclusion": "Portable films are NOT over-represented among errors overall. They ARE concentrated among the most confident errors."
+}

@@ -1,0 +1,49 @@
+{
+  "n": 100,
+  "accuracy": 0.75,
+  "balanced_accuracy": 0.75,
+  "accuracy_95pct_range": [
+    0.66,
+    0.83
+  ],
+  "precision": 0.6923,
+  "sensitivity_recall": 0.9,
+  "specificity": 0.6,
+  "f1": 0.7826,
+  "roc_auc": 0.8756,
+  "true_positive": 45,
+  "false_negative": 5,
+  "true_negative": 30,
+  "false_positive": 20,
+  "confusion_matrix": {
+    "rows_are_truth": [
+      "Normal",
+      "Pneumonia"
+    ],
+    "columns_are_guess": [
+      "Normal",
+      "Pneumonia"
+    ],
+    "values": [
+      [
+        30,
+        20
+      ],
+      [
+        5,
+        45
+      ]
+    ]
+  },
+  "model": "results/multisource_corrected/multisource_probe.pth",
+  "model_trained_on": "multisource",
+  "model_train_size": 1400,
+  "dataset": "CheXpert (Stanford Hospital), 50 Normal + 50 Pneumonia, 100 patients",
+  "preprocessing": "grey, centred black square, 512x512 Lanczos, PNG - same as training",
+  "what_was_not_done": [
+    "no retraining",
+    "no threshold change",
+    "no prompt classification",
+    "no mixing with another model"
+  ]
+}

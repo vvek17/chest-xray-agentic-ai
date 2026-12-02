@@ -1,0 +1,56 @@
+{
+  "stage": 6,
+  "split": "final_test",
+  "n": 200,
+  "methods": {
+    "MedSigLIP": {
+      "n": 200,
+      "counts": {
+        "TP": 92,
+        "FN": 8,
+        "TN": 22,
+        "FP": 78
+      },
+      "matrix_order": [
+        "Normal",
+        "Pneumonia"
+      ],
+      "confusion_matrix": [
+        [
+          22,
+          78
+        ],
+        [
+          8,
+          92
+        ]
+      ],
+      "sensitivity": 0.92,
+      "sensitivity_ci95": [
+        0.8500189229905127,
+        0.9589065385156194
+      ],
+      "specificity": 0.22,
+      "specificity_ci95": [
+        0.150012823846054,
+        0.31070353514985793
+      ],
+      "accuracy": 0.57,
+      "Other": 0,
+      "threshold": -0.1631323341280222,
+      "auc": 0.7554,
+      "auc_ci95": [
+        0.6818924999999999,
+        0.8206199999999999
+      ]
+    }
+  },
+  "seed": 42,
+  "bootstrap_resamples": 2000,
+  "nonfinite_scores": 0,
+  "thresholds_sha256": "4518eb91bb02fa7d84a6aaad13cd00c74115619e6dc1920ece0d2105bf1bf387",
+  "scores_sha256": "c7423f0f5f695da2d8af7b979c0e41a67b003e8fc94c7ed7896923628e1a4f73",
+  "predictions_sha256": "d177d9a16573356eca5e0e528dc804498d8961fcce44e9226d3546415a12b195",
+  "retuning": false,
+  "limitations": "This set was used in earlier project experiments; Step 6 uses frozen decisions without retuning."
+}

@@ -1,0 +1,381 @@
+{
+  "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/Pneumonia/person1448_virus_2468.jpeg",
+  "image_sha256": "9a9281420e6de6e73e588500a06744227d70812fe7ca367424c0782f223681f5",
+  "original_file_mode": "L",
+  "dataset_label": "Pneumonia",
+  "dataset": "chest_xray",
+  "seed": 42,
+  "pneumonia_candidates": 70,
+  "selection": "Random choice from sorted Pneumonia images before scoring either model.",
+  "source_report": null,
+  "torch": "2.14.0",
+  "devices": [
+    "mps:0",
+    "mps"
+  ],
+  "model_weights_and_prompts_unchanged": true,
+  "weights_sha256": {
+    "medsiglip_probe": "b45706d20245fd7f7ae7a105192ff4a70d380e2a63209eae441913d8f7f7a5e2",
+    "medgemma_probe": "57c7bf841ba941b50214c3c726fc95d8ebcee9481078b302bd1bdbba672d9a84"
+  },
+  "MedSigLIP": {
+    "preprocessing": {
+      "original_size": [
+        1408,
+        839
+      ],
+      "original_mode": "RGB",
+      "before_model_resize": [
+        1298,
+        839
+      ],
+      "input_shape": [
+        1,
+        3,
+        448,
+        448
+      ],
+      "pixel_min": -1.0,
+      "pixel_max": 1.0,
+      "resize": {
+        "height": 448,
+        "width": 448
+      },
+      "channel_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "channel_standard_deviation": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rescale_factor": 0.00392156862
+    },
+    "predicted_label": "Pneumonia",
+    "model_score": {
+      "Covid-19": 0.16023904085159302,
+      "Normal": 0.13370797038078308,
+      "Pneumonia": 0.5553380250930786,
+      "Tuberculosis": 0.1507149040699005
+    },
+    "pneumonia_minus_normal_score": 0.42163005471229553,
+    "score_breakdown": {
+      "Covid-19": {
+        "probe_logit": -3.6653616428375244,
+        "probe_softmax": 0.002858017338439822,
+        "text_similarity": 0.24835677444934845,
+        "prompt_softmax": 0.31762006878852844,
+        "combined_score": 0.16023904085159302
+      },
+      "Normal": {
+        "probe_logit": 0.32536521553993225,
+        "probe_softmax": 0.15460209548473358,
+        "text_similarity": 0.14506247639656067,
+        "prompt_softmax": 0.11281384527683258,
+        "combined_score": 0.13370797038078308
+      },
+      "Pneumonia": {
+        "probe_logit": 2.0197629928588867,
+        "probe_softmax": 0.8415559530258179,
+        "text_similarity": 0.23182174563407898,
+        "prompt_softmax": 0.26912006735801697,
+        "combined_score": 0.5553380250930786
+      },
+      "Tuberculosis": {
+        "probe_logit": -4.731759548187256,
+        "probe_softmax": 0.000983861624263227,
+        "text_similarity": 0.24280963838100433,
+        "prompt_softmax": 0.30044594407081604,
+        "combined_score": 0.1507149040699005
+      }
+    },
+    "text_input": [
+      "a chest x-ray showing covid-19 pneumonia\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray.",
+      "a normal chest x-ray\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray.",
+      "a chest x-ray showing pneumonia\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray.",
+      "a chest x-ray showing tuberculosis\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray."
+    ],
+    "similarity_logit_scale": 10.02104663848877,
+    "head_gap": {
+      "probe_pneumonia_minus_normal_logit": 1.6943978071212769,
+      "bias_difference": 0.30332815647125244,
+      "sum_of_embedding_contributions": 1.391069769859314,
+      "largest_absolute_dimensions": [
+        {
+          "dimension_zero_based": 590,
+          "contribution": -0.4918305575847626
+        },
+        {
+          "dimension_zero_based": 623,
+          "contribution": -0.4464189112186432
+        },
+        {
+          "dimension_zero_based": 645,
+          "contribution": 0.3891187012195587
+        },
+        {
+          "dimension_zero_based": 386,
+          "contribution": -0.332797646522522
+        },
+        {
+          "dimension_zero_based": 407,
+          "contribution": -0.31067830324172974
+        }
+      ]
+    },
+    "top_occlusion_regions": {
+      "Image mean": [
+        {
+          "model": "MedSigLIP",
+          "replacement": "Image mean",
+          "row_from_top": 4,
+          "column_from_left": 4,
+          "pixel_x0": 336,
+          "pixel_y0": 336,
+          "pixel_x1_exclusive": 448,
+          "pixel_y1_exclusive": 448,
+          "pneumonia_score_after_mask": 0.5147129893302917,
+          "normal_score_after_mask": 0.16880661249160767,
+          "margin_drop": 0.07572367787361145
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Image mean",
+          "row_from_top": 2,
+          "column_from_left": 3,
+          "pixel_x0": 224,
+          "pixel_y0": 112,
+          "pixel_x1_exclusive": 336,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.5372337102890015,
+          "normal_score_after_mask": 0.13095808029174805,
+          "margin_drop": 0.015354424715042114
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Image mean",
+          "row_from_top": 4,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 336,
+          "pixel_x1_exclusive": 112,
+          "pixel_y1_exclusive": 448,
+          "pneumonia_score_after_mask": 0.5569453835487366,
+          "normal_score_after_mask": 0.13018009066581726,
+          "margin_drop": -0.005135238170623779
+        }
+      ],
+      "Local blur": [
+        {
+          "model": "MedSigLIP",
+          "replacement": "Local blur",
+          "row_from_top": 4,
+          "column_from_left": 4,
+          "pixel_x0": 336,
+          "pixel_y0": 336,
+          "pixel_x1_exclusive": 448,
+          "pixel_y1_exclusive": 448,
+          "pneumonia_score_after_mask": 0.4493997097015381,
+          "normal_score_after_mask": 0.2316291630268097,
+          "margin_drop": 0.20385950803756714
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Local blur",
+          "row_from_top": 2,
+          "column_from_left": 3,
+          "pixel_x0": 224,
+          "pixel_y0": 112,
+          "pixel_x1_exclusive": 336,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.4671274721622467,
+          "normal_score_after_mask": 0.1729089319705963,
+          "margin_drop": 0.12741151452064514
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Local blur",
+          "row_from_top": 4,
+          "column_from_left": 2,
+          "pixel_x0": 112,
+          "pixel_y0": 336,
+          "pixel_x1_exclusive": 224,
+          "pixel_y1_exclusive": 448,
+          "pneumonia_score_after_mask": 0.5002156496047974,
+          "normal_score_after_mask": 0.17046824097633362,
+          "margin_drop": 0.09188264608383179
+        }
+      ]
+    }
+  },
+  "MedGemma": {
+    "preprocessing": {
+      "original_size": [
+        1408,
+        839
+      ],
+      "original_mode": "RGB",
+      "before_model_resize": [
+        1408,
+        839
+      ],
+      "input_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "pixel_min": -1.0,
+      "pixel_max": 1.0,
+      "resize": {
+        "height": 896,
+        "width": 896
+      },
+      "channel_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "channel_standard_deviation": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rescale_factor": 0.00392156862745098
+    },
+    "predicted_label": "Pneumonia",
+    "model_score": {
+      "Normal": 0.4959486722946167,
+      "Pneumonia": 0.5040512681007385
+    },
+    "pneumonia_minus_normal_score": 0.008102595806121826,
+    "score_breakdown": {
+      "class_order": [
+        "Normal",
+        "Pneumonia"
+      ],
+      "logits": [
+        -0.007804031949490309,
+        0.008401543833315372
+      ],
+      "softmax_scores": [
+        0.4959486722946167,
+        0.5040512681007385
+      ]
+    },
+    "head_gap": {
+      "probe_pneumonia_minus_normal_logit": 0.016205575317144394,
+      "bias_difference": -0.01815844140946865,
+      "sum_of_embedding_contributions": 0.034364014863967896,
+      "largest_absolute_dimensions": [
+        {
+          "dimension_zero_based": 725,
+          "contribution": 0.005987649783492088
+        },
+        {
+          "dimension_zero_based": 833,
+          "contribution": -0.0019383796025067568
+        },
+        {
+          "dimension_zero_based": 518,
+          "contribution": -0.0012223758967593312
+        },
+        {
+          "dimension_zero_based": 105,
+          "contribution": -0.0011084327707067132
+        },
+        {
+          "dimension_zero_based": 451,
+          "contribution": 0.001030291197821498
+        }
+      ]
+    },
+    "sum_of_patch_logit_contributions": 0.034364018589258194,
+    "top_occlusion_regions": {
+      "Image mean": [
+        {
+          "model": "MedGemma",
+          "replacement": "Image mean",
+          "row_from_top": 1,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 0,
+          "pixel_x1_exclusive": 224,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.5031594038009644,
+          "normal_score_after_mask": 0.49684059619903564,
+          "margin_drop": 0.0017837882041931152
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Image mean",
+          "row_from_top": 4,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 672,
+          "pixel_x1_exclusive": 224,
+          "pixel_y1_exclusive": 896,
+          "pneumonia_score_after_mask": 0.5041781663894653,
+          "normal_score_after_mask": 0.49582186341285706,
+          "margin_drop": -0.0002537071704864502
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Image mean",
+          "row_from_top": 1,
+          "column_from_left": 4,
+          "pixel_x0": 672,
+          "pixel_y0": 0,
+          "pixel_x1_exclusive": 896,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.5044025778770447,
+          "normal_score_after_mask": 0.49559739232063293,
+          "margin_drop": -0.000702589750289917
+        }
+      ],
+      "Local blur": [
+        {
+          "model": "MedGemma",
+          "replacement": "Local blur",
+          "row_from_top": 1,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 0,
+          "pixel_x1_exclusive": 224,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.5020708441734314,
+          "normal_score_after_mask": 0.4979291260242462,
+          "margin_drop": 0.0039608776569366455
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Local blur",
+          "row_from_top": 4,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 672,
+          "pixel_x1_exclusive": 224,
+          "pixel_y1_exclusive": 896,
+          "pneumonia_score_after_mask": 0.5025389194488525,
+          "normal_score_after_mask": 0.4974610507488251,
+          "margin_drop": 0.0030247271060943604
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Local blur",
+          "row_from_top": 4,
+          "column_from_left": 4,
+          "pixel_x0": 672,
+          "pixel_y0": 672,
+          "pixel_x1_exclusive": 896,
+          "pixel_y1_exclusive": 896,
+          "pneumonia_score_after_mask": 0.5030521750450134,
+          "normal_score_after_mask": 0.49694785475730896,
+          "margin_drop": 0.0019982755184173584
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 """
 Integration tests with the REAL models (MedSigLIP + both probes), real X-rays,
-non-X-ray images, broken files, and the web page.
+non-X-ray images, and broken files.
 
 Run from the chest-xray-pneumonia folder (about 1-2 minutes):
     python -m pytest tests/test_xray_integration.py
@@ -118,18 +118,3 @@ def test_uploaded_files_are_never_changed(checker, tmp_path):
     before = copy.read_bytes()
     analyze_upload(checker, copy)
     assert copy.read_bytes() == before
-
-
-# ------------------------------------------------------------
-# The web page
-# ------------------------------------------------------------
-def test_web_page_starts_and_offers_all_prompts():
-    from streamlit.testing.v1 import AppTest
-    from backend.zero_shot_ensemble import PROMPTS
-
-    app = AppTest.from_file(str(Path(__file__).resolve().parent.parent / "frontend" / "app.py"), default_timeout=120).run()
-    assert not app.exception
-    page_text = " ".join(c.value for c in app.caption).lower()
-    assert "not a medical diagnosis" in page_text
-    prompt_options = app.sidebar.selectbox[0].options
-    assert prompt_options == list(PROMPTS)

@@ -1,0 +1,47 @@
+Training 30 {('Normal', 'Guangzhou'): 7, ('Normal', 'NIH'): 8, ('Pneumonia', 'Guangzhou'): 7, ('Pneumonia', 'NIH'): 8}
+Validation 70 {('Normal', 'Guangzhou'): 18, ('Normal', 'NIH'): 17, ('Pneumonia', 'Guangzhou'): 18, ('Pneumonia', 'NIH'): 17}
+Testing 120 {('Normal', 'Guangzhou'): 30, ('Normal', 'NIH'): 30, ('Pneumonia', 'Guangzhou'): 30, ('Pneumonia', 'NIH'): 30}
+Training: 10/30 embeddings
+Training: 20/30 embeddings
+Training: 30/30 embeddings
+Validation: 10/70 embeddings
+Validation: 20/70 embeddings
+Validation: 30/70 embeddings
+Validation: 40/70 embeddings
+Validation: 50/70 embeddings
+Validation: 60/70 embeddings
+Validation: 70/70 embeddings
+Epoch 01/20: train loss 0.6930, validation loss 0.6928
+Epoch 02/20: train loss 0.6923, validation loss 0.6923
+Epoch 03/20: train loss 0.6916, validation loss 0.6919
+Epoch 04/20: train loss 0.6910, validation loss 0.6915
+Epoch 05/20: train loss 0.6903, validation loss 0.6911
+Epoch 06/20: train loss 0.6896, validation loss 0.6906
+Epoch 07/20: train loss 0.6890, validation loss 0.6902
+Epoch 08/20: train loss 0.6883, validation loss 0.6898
+Epoch 09/20: train loss 0.6877, validation loss 0.6894
+Epoch 10/20: train loss 0.6870, validation loss 0.6890
+Epoch 11/20: train loss 0.6864, validation loss 0.6886
+Epoch 12/20: train loss 0.6857, validation loss 0.6882
+Epoch 13/20: train loss 0.6851, validation loss 0.6878
+Epoch 14/20: train loss 0.6845, validation loss 0.6874
+Epoch 15/20: train loss 0.6838, validation loss 0.6870
+Epoch 16/20: train loss 0.6832, validation loss 0.6866
+Epoch 17/20: train loss 0.6825, validation loss 0.6862
+Epoch 18/20: train loss 0.6819, validation loss 0.6857
+Epoch 19/20: train loss 0.6812, validation loss 0.6853
+Epoch 20/20: train loss 0.6806, validation loss 0.6849
+Testing: 10/120 embeddings
+Testing: 20/120 embeddings
+Testing: 30/120 embeddings
+Testing: 40/120 embeddings
+Testing: 50/120 embeddings
+Testing: 60/120 embeddings
+Testing: 70/120 embeddings
+Testing: 80/120 embeddings
+Testing: 90/120 embeddings
+Testing: 100/120 embeddings
+Testing: 110/120 embeddings
+Testing: 120/120 embeddings
+Final testing took 302.4 s.
+Matplotlib is building the font cache; this may take a moment.

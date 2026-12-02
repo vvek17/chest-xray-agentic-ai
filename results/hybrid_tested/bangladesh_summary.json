@@ -1,0 +1,302 @@
+{
+  "scope_scores": {
+    "threshold": 0.2,
+    "tested": 171,
+    "at_or_above_threshold": 171,
+    "minimum": 0.35161201655864716,
+    "maximum": 1.9658732414245605
+  },
+  "clear_text_leanings": {
+    "Normal": 11
+  },
+  "total": 200,
+  "truth_table_all_images": {
+    "Both correct and agree": {
+      "count": 106,
+      "percent": 53.0
+    },
+    "Both wrong and agree": {
+      "count": 65,
+      "percent": 32.5
+    },
+    "Only MedSigLIP correct": {
+      "count": 10,
+      "percent": 5.0
+    },
+    "Only MedGemma correct": {
+      "count": 19,
+      "percent": 9.5
+    },
+    "Missing model result": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "model_agreement": {
+    "count": 171,
+    "percent": 85.5
+  },
+  "model_disagreement": {
+    "count": 29,
+    "percent": 14.5
+  },
+  "both_correct_among_agreements_percent": 61.9883,
+  "standalone": {
+    "MedSigLIP": {
+      "total": 200,
+      "correct": 116,
+      "incorrect": 84,
+      "review_required": 0,
+      "answered": 200,
+      "coverage_percent": 100.0,
+      "correct_among_answered_percent": 58.0,
+      "incorrect_among_answered_percent": 42.0,
+      "correct_of_all_percent": 58.0,
+      "incorrect_of_all_percent": 42.0,
+      "review_required_percent": 0.0,
+      "pneumonia_detected_percent_all": 93.0,
+      "normal_recognized_percent_all": 23.0,
+      "pneumonia_precision_percent_answered": 54.7059,
+      "pneumonia_sensitivity_percent_answered": 93.0,
+      "normal_specificity_percent_answered": 23.0,
+      "f1_percent_answered": 68.8889,
+      "confusion_counts": {
+        "Normal": {
+          "Normal": 23,
+          "Pneumonia": 77,
+          "Uncertain": 0
+        },
+        "Pneumonia": {
+          "Normal": 7,
+          "Pneumonia": 93,
+          "Uncertain": 0
+        }
+      },
+      "confusion_percent_within_reference_class": {
+        "Normal": {
+          "Normal": 23.0,
+          "Pneumonia": 77.0,
+          "Uncertain": 0.0
+        },
+        "Pneumonia": {
+          "Normal": 7.0,
+          "Pneumonia": 93.0,
+          "Uncertain": 0.0
+        }
+      }
+    },
+    "MedGemma": {
+      "total": 200,
+      "correct": 125,
+      "incorrect": 75,
+      "review_required": 0,
+      "answered": 200,
+      "coverage_percent": 100.0,
+      "correct_among_answered_percent": 62.5,
+      "incorrect_among_answered_percent": 37.5,
+      "correct_of_all_percent": 62.5,
+      "incorrect_of_all_percent": 37.5,
+      "review_required_percent": 0.0,
+      "pneumonia_detected_percent_all": 96.0,
+      "normal_recognized_percent_all": 29.0,
+      "pneumonia_precision_percent_answered": 57.485,
+      "pneumonia_sensitivity_percent_answered": 96.0,
+      "normal_specificity_percent_answered": 29.0,
+      "f1_percent_answered": 71.9101,
+      "confusion_counts": {
+        "Normal": {
+          "Normal": 29,
+          "Pneumonia": 71,
+          "Uncertain": 0
+        },
+        "Pneumonia": {
+          "Normal": 4,
+          "Pneumonia": 96,
+          "Uncertain": 0
+        }
+      },
+      "confusion_percent_within_reference_class": {
+        "Normal": {
+          "Normal": 29.0,
+          "Pneumonia": 71.0,
+          "Uncertain": 0.0
+        },
+        "Pneumonia": {
+          "Normal": 4.0,
+          "Pneumonia": 96.0,
+          "Uncertain": 0.0
+        }
+      }
+    }
+  },
+  "additional_analysis": {
+    "required": 29,
+    "required_percent_all": 14.5,
+    "finished": 29,
+    "failed": 0,
+    "skipped": 171,
+    "status_percent_among_all": {
+      "finished": {
+        "count": 29,
+        "percent": 14.5
+      },
+      "failed": {
+        "count": 0,
+        "percent": 0.0
+      },
+      "skipped": {
+        "count": 171,
+        "percent": 85.5
+      }
+    },
+    "support_percent_among_required": {
+      "Supports correct answer": {
+        "count": 8,
+        "percent": 27.5862
+      },
+      "Supports wrong answer": {
+        "count": 3,
+        "percent": 10.3448
+      },
+      "Inconclusive": {
+        "count": 18,
+        "percent": 62.069
+      },
+      "Unsuccessful": {
+        "count": 0,
+        "percent": 0.0
+      }
+    },
+    "support_percent_among_all": {
+      "Supports correct answer": {
+        "count": 8,
+        "percent": 4.0
+      },
+      "Supports wrong answer": {
+        "count": 3,
+        "percent": 1.5
+      },
+      "Inconclusive": {
+        "count": 18,
+        "percent": 9.0
+      },
+      "Unsuccessful": {
+        "count": 0,
+        "percent": 0.0
+      }
+    }
+  },
+  "agent": {
+    "total": 200,
+    "correct": 0,
+    "incorrect": 0,
+    "review_required": 200,
+    "answered": 0,
+    "coverage_percent": 0.0,
+    "correct_among_answered_percent": null,
+    "incorrect_among_answered_percent": null,
+    "correct_of_all_percent": 0.0,
+    "incorrect_of_all_percent": 0.0,
+    "review_required_percent": 100.0,
+    "pneumonia_detected_percent_all": 0.0,
+    "normal_recognized_percent_all": 0.0,
+    "pneumonia_precision_percent_answered": null,
+    "pneumonia_sensitivity_percent_answered": null,
+    "normal_specificity_percent_answered": null,
+    "f1_percent_answered": null,
+    "confusion_counts": {
+      "Normal": {
+        "Normal": 0,
+        "Pneumonia": 0,
+        "Uncertain": 100
+      },
+      "Pneumonia": {
+        "Normal": 0,
+        "Pneumonia": 0,
+        "Uncertain": 100
+      }
+    },
+    "confusion_percent_within_reference_class": {
+      "Normal": {
+        "Normal": 0.0,
+        "Pneumonia": 0.0,
+        "Uncertain": 100.0
+      },
+      "Pneumonia": {
+        "Normal": 0.0,
+        "Pneumonia": 0.0,
+        "Uncertain": 100.0
+      }
+    }
+  },
+  "human_review": {
+    "required": 200,
+    "required_percent_all": 100.0,
+    "completed": 0,
+    "completed_percent_all": 0.0,
+    "completed_percent_required": 0.0,
+    "pending": 200,
+    "primary_reasons_percent_among_reviews": {
+      "Outside supported class scope": {
+        "count": 171,
+        "percent": 85.5
+      },
+      "Models disagreed": {
+        "count": 29,
+        "percent": 14.5
+      }
+    },
+    "primary_reasons_percent_all": {
+      "Outside supported class scope": {
+        "count": 171,
+        "percent": 85.5
+      },
+      "Models disagreed": {
+        "count": 29,
+        "percent": 14.5
+      }
+    },
+    "all_reasons_percent_among_reviews": {
+      "Outside supported class scope": {
+        "count": 171,
+        "percent": 85.5
+      },
+      "Models disagreed": {
+        "count": 29,
+        "percent": 14.5
+      },
+      "Shared label support below threshold": {
+        "count": 3,
+        "percent": 1.5
+      },
+      "Weighted score conflicts with shared label": {
+        "count": 2,
+        "percent": 1.0
+      }
+    },
+    "all_reasons_percent_all": {
+      "Outside supported class scope": {
+        "count": 171,
+        "percent": 85.5
+      },
+      "Models disagreed": {
+        "count": 29,
+        "percent": 14.5
+      },
+      "Shared label support below threshold": {
+        "count": 3,
+        "percent": 1.5
+      },
+      "Weighted score conflicts with shared label": {
+        "count": 2,
+        "percent": 1.0
+      }
+    },
+    "raw_review_messages": {
+      "This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.": 171,
+      "MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.": 29,
+      "The saved hybrid reliability checks withheld the agreed label.": 5
+    }
+  },
+  "local_pipeline_seconds": 1083.4651737159584
+}

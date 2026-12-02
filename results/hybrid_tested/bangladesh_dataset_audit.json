@@ -1,0 +1,39 @@
+{
+  "source": "https://data.mendeley.com/datasets/9mkbjw63rs/1",
+  "seed": 42,
+  "archive_sha256": "8bfb0cf4071ffbfd442237532bac975beb061b929fa65a6015332bae02459132",
+  "archive_counts": {
+    "Training/Normal": 700,
+    "Training/Pneumonia": 700,
+    "Validation/Normal": 150,
+    "Validation/Pneumonia": 150,
+    "Test/Normal": 150,
+    "Test/Pneumonia": 150
+  },
+  "test_archive_checksums_verified": 300,
+  "publisher_exact_duplicate_copies_in_test": 35,
+  "publisher_conflicting_rows_in_test": 0,
+  "prior_files_scanned": 52987,
+  "prior_distinct_file_hashes": 19996,
+  "prior_unreadable": [],
+  "local_source_roots": [
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray",
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed",
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/new_distribution",
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource",
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2",
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/external",
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Independent_IU",
+    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_CheXpert_Unseen"
+  ],
+  "exact_prior_matches_in_test": 0,
+  "possible_near_prior_matches_in_test": 1,
+  "eligible_groups_by_label": {
+    "Normal": 110,
+    "Pneumonia": 150
+  },
+  "selected_counts": {
+    "Normal": 100,
+    "Pneumonia": 100
+  }
+}

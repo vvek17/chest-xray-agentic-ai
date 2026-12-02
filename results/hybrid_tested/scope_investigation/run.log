@@ -1,0 +1,11 @@
+Loading google/medsiglip-448 and the linear probe probe_medsiglip-448.pth ...
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:37, 23.35it/s]Loading weights:  23%|██▎       | 202/888 [00:00<00:00, 866.26it/s]Loading weights:  35%|███▍      | 308/888 [00:00<00:00, 892.06it/s]Loading weights:  46%|████▌     | 408/888 [00:00<00:00, 865.82it/s]Loading weights:  56%|█████▋    | 501/888 [00:00<00:00, 830.66it/s]Loading weights:  67%|██████▋   | 593/888 [00:00<00:00, 825.69it/s]Loading weights:  78%|███████▊  | 689/888 [00:00<00:00, 838.68it/s]Loading weights:  87%|████████▋ | 775/888 [00:00<00:00, 810.57it/s]Loading weights:  97%|█████████▋| 858/888 [00:01<00:00, 723.09it/s]Loading weights: 100%|██████████| 888/888 [00:01<00:00, 756.01it/s]
+Bangladesh agreements: 171 checked
+IU Indiana earlier 40: 40 checked
+Corrected hybrid test Guangzhou: 24 checked
+Corrected hybrid test NIH: 40 checked
+CheXpert earlier 100: 100 checked
+External NIH earlier 200: 200 checked
+Original safety test sample: 40 checked

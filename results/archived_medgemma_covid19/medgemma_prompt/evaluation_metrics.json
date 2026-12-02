@@ -1,0 +1,273 @@
+{
+  "prompt_name": "feature_guided",
+  "prompt": "Review this chest X-ray for a research classification.\nExamine both lung fields for clarity, symmetry, and visible abnormalities.\nLook for ground-glass-like haziness, bilateral and peripheral opacities,\npatchy consolidation, lower-lung involvement, and abnormal lung markings.\nConsider the visible findings before choosing Normal or COVID-19.\nDo not guess patient history or invent findings. If a feature cannot be\njudged on this X-ray, say so. These features alone cannot identify the virus.\nReport Low, Medium, or High uncertainty about the forced choice.\nUse exactly two short lines, with at most 18 words of explanation:\nFindings: <brief explanation based on the image>\nUncertainty: <Low, Medium, or High>\nAfter those lines, you will choose a class in a separate field.\nClass codes: A = Normal, B = COVID-19.",
+  "revision": "91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b",
+  "training_time_seconds": 0,
+  "validation_time_seconds": 687.031330625061,
+  "testing_time_seconds": 663.7229705475038,
+  "feature_extraction_seconds": 364.8774979196023,
+  "timing_note": "Feature extraction measures the vision encoder for the selected prompt. Validation time includes both candidate prompts.",
+  "uncertainty_note": "Self-reported uncertainty is a text label, not a calibrated probability.",
+  "score_note": "Softmax over the two label token scores. These are uncalibrated ranking scores.",
+  "image_only_limit": "X-rays cannot confirm COVID-19 infection.",
+  "metrics": {
+    "Training": {
+      "accuracy": 0.75,
+      "loss": 1.173399509483862,
+      "image_count": 40,
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.6666666666666666,
+          "recall_sensitivity": 1.0,
+          "specificity": 0.5,
+          "f1_score": 0.8,
+          "roc_auc": 0.72125,
+          "support": 20,
+          "tp": 20,
+          "tn": 10,
+          "fp": 10,
+          "fn": 0
+        },
+        "COVID-19": {
+          "precision": 1.0,
+          "recall_sensitivity": 0.5,
+          "specificity": 1.0,
+          "f1_score": 0.6666666666666666,
+          "roc_auc": 0.7212500000000001,
+          "support": 20,
+          "tp": 10,
+          "tn": 20,
+          "fp": 0,
+          "fn": 10
+        }
+      },
+      "macro_average": {
+        "precision": 0.8333333333333333,
+        "recall_sensitivity": 0.75,
+        "specificity": 0.75,
+        "f1_score": 0.7333333333333334,
+        "roc_auc": 0.72125
+      },
+      "weighted_average": {
+        "precision": 0.8333333333333333,
+        "recall_sensitivity": 0.75,
+        "specificity": 0.75,
+        "f1_score": 0.7333333333333333,
+        "roc_auc": 0.7212500000000001
+      },
+      "classification_report": {
+        "Normal": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1-score": 0.8,
+          "support": 20.0
+        },
+        "COVID-19": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 20.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.8333333333333333,
+          "recall": 0.75,
+          "f1-score": 0.7333333333333334,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 0.8333333333333333,
+          "recall": 0.75,
+          "f1-score": 0.7333333333333333,
+          "support": 40.0
+        }
+      },
+      "inference_seconds": 203.0122193741845,
+      "average_inference_seconds_per_image": 5.075305484354613,
+      "missing_uncertainty": 0,
+      "missing_explanation": 0
+    },
+    "Validation": {
+      "accuracy": 0.675,
+      "loss": 1.2764771326686353,
+      "image_count": 80,
+      "confusion_matrix": [
+        [
+          37,
+          3
+        ],
+        [
+          23,
+          17
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.6166666666666667,
+          "recall_sensitivity": 0.925,
+          "specificity": 0.425,
+          "f1_score": 0.74,
+          "roc_auc": 0.7684374999999999,
+          "support": 40,
+          "tp": 37,
+          "tn": 17,
+          "fp": 23,
+          "fn": 3
+        },
+        "COVID-19": {
+          "precision": 0.85,
+          "recall_sensitivity": 0.425,
+          "specificity": 0.925,
+          "f1_score": 0.5666666666666667,
+          "roc_auc": 0.7684375,
+          "support": 40,
+          "tp": 17,
+          "tn": 37,
+          "fp": 3,
+          "fn": 23
+        }
+      },
+      "macro_average": {
+        "precision": 0.7333333333333334,
+        "recall_sensitivity": 0.675,
+        "specificity": 0.675,
+        "f1_score": 0.6533333333333333,
+        "roc_auc": 0.7684374999999999
+      },
+      "weighted_average": {
+        "precision": 0.7333333333333334,
+        "recall_sensitivity": 0.675,
+        "specificity": 0.675,
+        "f1_score": 0.6533333333333333,
+        "roc_auc": 0.7684374999999999
+      },
+      "classification_report": {
+        "Normal": {
+          "precision": 0.6166666666666667,
+          "recall": 0.925,
+          "f1-score": 0.74,
+          "support": 40.0
+        },
+        "COVID-19": {
+          "precision": 0.85,
+          "recall": 0.425,
+          "f1-score": 0.5666666666666667,
+          "support": 40.0
+        },
+        "accuracy": 0.675,
+        "macro avg": {
+          "precision": 0.7333333333333334,
+          "recall": 0.675,
+          "f1-score": 0.6533333333333333,
+          "support": 80.0
+        },
+        "weighted avg": {
+          "precision": 0.7333333333333334,
+          "recall": 0.675,
+          "f1-score": 0.6533333333333333,
+          "support": 80.0
+        }
+      },
+      "inference_seconds": 322.4660554971779,
+      "average_inference_seconds_per_image": 4.030825693714723,
+      "missing_uncertainty": 1,
+      "missing_explanation": 0
+    },
+    "Testing": {
+      "accuracy": 0.7142857142857143,
+      "loss": 1.1785184898538925,
+      "image_count": 140,
+      "confusion_matrix": [
+        [
+          66,
+          4
+        ],
+        [
+          36,
+          34
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.6470588235294118,
+          "recall_sensitivity": 0.9428571428571428,
+          "specificity": 0.4857142857142857,
+          "f1_score": 0.7674418604651163,
+          "roc_auc": 0.7807142857142857,
+          "support": 70,
+          "tp": 66,
+          "tn": 34,
+          "fp": 36,
+          "fn": 4
+        },
+        "COVID-19": {
+          "precision": 0.8947368421052632,
+          "recall_sensitivity": 0.4857142857142857,
+          "specificity": 0.9428571428571428,
+          "f1_score": 0.6296296296296297,
+          "roc_auc": 0.7807142857142857,
+          "support": 70,
+          "tp": 34,
+          "tn": 66,
+          "fp": 4,
+          "fn": 36
+        }
+      },
+      "macro_average": {
+        "precision": 0.7708978328173375,
+        "recall_sensitivity": 0.7142857142857143,
+        "specificity": 0.7142857142857143,
+        "f1_score": 0.698535745047373,
+        "roc_auc": 0.7807142857142857
+      },
+      "weighted_average": {
+        "precision": 0.7708978328173375,
+        "recall_sensitivity": 0.7142857142857143,
+        "specificity": 0.7142857142857143,
+        "f1_score": 0.698535745047373,
+        "roc_auc": 0.7807142857142857
+      },
+      "classification_report": {
+        "Normal": {
+          "precision": 0.6470588235294118,
+          "recall": 0.9428571428571428,
+          "f1-score": 0.7674418604651163,
+          "support": 70.0
+        },
+        "COVID-19": {
+          "precision": 0.8947368421052632,
+          "recall": 0.4857142857142857,
+          "f1-score": 0.6296296296296297,
+          "support": 70.0
+        },
+        "accuracy": 0.7142857142857143,
+        "macro avg": {
+          "precision": 0.7708978328173375,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.698535745047373,
+          "support": 140.0
+        },
+        "weighted avg": {
+          "precision": 0.7708978328173375,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.698535745047373,
+          "support": 140.0
+        }
+      },
+      "inference_seconds": 663.7229705475038,
+      "average_inference_seconds_per_image": 4.740878361053599,
+      "missing_uncertainty": 1,
+      "missing_explanation": 0
+    }
+  }
+}

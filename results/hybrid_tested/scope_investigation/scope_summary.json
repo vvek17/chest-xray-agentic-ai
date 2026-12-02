@@ -1,0 +1,660 @@
+{
+  "cohorts": {
+    "Bangladesh agreements": {
+      "all": {
+        "n": 171,
+        "scope_condition_failed": 171,
+        "scope_was_actual_stop": 171,
+        "score_threshold_failed": 171,
+        "outside_label_ranks_first": 161,
+        "softmax_scope_same_cutoff_failed": 167,
+        "median_scope_sum": 1.2711799442768097,
+        "median_class_sigmoid": {
+          "Covid-19": 0.3584367036819458,
+          "Tuberculosis": 0.9767679572105408
+        },
+        "four_class_top_labels": {
+          "Tuberculosis": 145,
+          "Normal": 5,
+          "Covid-19": 16,
+          "Pneumonia": 5
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 171
+        }
+      },
+      "binary_reference": {
+        "n": 171,
+        "scope_condition_failed": 171,
+        "scope_was_actual_stop": 171,
+        "score_threshold_failed": 171,
+        "outside_label_ranks_first": 161,
+        "softmax_scope_same_cutoff_failed": 167,
+        "median_scope_sum": 1.2711799442768097,
+        "median_class_sigmoid": {
+          "Covid-19": 0.3584367036819458,
+          "Tuberculosis": 0.9767679572105408
+        },
+        "four_class_top_labels": {
+          "Tuberculosis": 145,
+          "Normal": 5,
+          "Covid-19": 16,
+          "Pneumonia": 5
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 171
+        }
+      },
+      "agreement_subset": {
+        "n": 171,
+        "scope_condition_failed": 171,
+        "scope_was_actual_stop": 171,
+        "score_threshold_failed": 171,
+        "outside_label_ranks_first": 161,
+        "softmax_scope_same_cutoff_failed": 167,
+        "median_scope_sum": 1.2711799442768097,
+        "median_class_sigmoid": {
+          "Covid-19": 0.3584367036819458,
+          "Tuberculosis": 0.9767679572105408
+        },
+        "four_class_top_labels": {
+          "Tuberculosis": 145,
+          "Normal": 5,
+          "Covid-19": 16,
+          "Pneumonia": 5
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 171
+        }
+      }
+    },
+    "IU Indiana earlier 40": {
+      "all": {
+        "n": 40,
+        "scope_condition_failed": 37,
+        "scope_was_actual_stop": 37,
+        "score_threshold_failed": 37,
+        "outside_label_ranks_first": 26,
+        "softmax_scope_same_cutoff_failed": 35,
+        "median_scope_sum": 0.7391275465488434,
+        "median_class_sigmoid": {
+          "Covid-19": 0.26432183384895325,
+          "Tuberculosis": 0.34480272233486176
+        },
+        "four_class_top_labels": {
+          "Normal": 14,
+          "Covid-19": 13,
+          "Tuberculosis": 13
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 37,
+          "all_checks_passed": 3
+        }
+      },
+      "binary_reference": {
+        "n": 40,
+        "scope_condition_failed": 37,
+        "scope_was_actual_stop": 37,
+        "score_threshold_failed": 37,
+        "outside_label_ranks_first": 26,
+        "softmax_scope_same_cutoff_failed": 35,
+        "median_scope_sum": 0.7391275465488434,
+        "median_class_sigmoid": {
+          "Covid-19": 0.26432183384895325,
+          "Tuberculosis": 0.34480272233486176
+        },
+        "four_class_top_labels": {
+          "Normal": 14,
+          "Covid-19": 13,
+          "Tuberculosis": 13
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 37,
+          "all_checks_passed": 3
+        }
+      }
+    },
+    "Corrected hybrid test Guangzhou": {
+      "all": {
+        "n": 24,
+        "scope_condition_failed": 8,
+        "scope_was_actual_stop": 8,
+        "score_threshold_failed": 8,
+        "outside_label_ranks_first": 0,
+        "softmax_scope_same_cutoff_failed": 0,
+        "median_scope_sum": 0.12465109769254923,
+        "median_class_sigmoid": {
+          "Covid-19": 0.007976956199854612,
+          "Tuberculosis": 0.1008765771985054
+        },
+        "four_class_top_labels": {
+          "Normal": 12,
+          "Pneumonia": 12
+        },
+        "legacy_safety_reasons": {
+          "all_checks_passed": 16,
+          "outside_supported_labels": 8
+        }
+      },
+      "binary_reference": {
+        "n": 24,
+        "scope_condition_failed": 8,
+        "scope_was_actual_stop": 8,
+        "score_threshold_failed": 8,
+        "outside_label_ranks_first": 0,
+        "softmax_scope_same_cutoff_failed": 0,
+        "median_scope_sum": 0.12465109769254923,
+        "median_class_sigmoid": {
+          "Covid-19": 0.007976956199854612,
+          "Tuberculosis": 0.1008765771985054
+        },
+        "four_class_top_labels": {
+          "Normal": 12,
+          "Pneumonia": 12
+        },
+        "legacy_safety_reasons": {
+          "all_checks_passed": 16,
+          "outside_supported_labels": 8
+        }
+      },
+      "agreement_subset": {
+        "n": 21,
+        "scope_condition_failed": 7,
+        "scope_was_actual_stop": 7,
+        "score_threshold_failed": 7,
+        "outside_label_ranks_first": 0,
+        "softmax_scope_same_cutoff_failed": 0,
+        "median_scope_sum": 0.12269865162670612,
+        "median_class_sigmoid": {
+          "Covid-19": 0.008017510175704956,
+          "Tuberculosis": 0.10758837312459946
+        },
+        "four_class_top_labels": {
+          "Normal": 11,
+          "Pneumonia": 10
+        },
+        "legacy_safety_reasons": {
+          "all_checks_passed": 14,
+          "outside_supported_labels": 7
+        }
+      }
+    },
+    "Corrected hybrid test NIH": {
+      "all": {
+        "n": 40,
+        "scope_condition_failed": 40,
+        "scope_was_actual_stop": 40,
+        "score_threshold_failed": 40,
+        "outside_label_ranks_first": 26,
+        "softmax_scope_same_cutoff_failed": 35,
+        "median_scope_sum": 0.8061628257855773,
+        "median_class_sigmoid": {
+          "Covid-19": 0.7398805916309357,
+          "Tuberculosis": 0.013206454925239086
+        },
+        "four_class_top_labels": {
+          "Covid-19": 25,
+          "Normal": 14,
+          "Tuberculosis": 1
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 40
+        }
+      },
+      "binary_reference": {
+        "n": 40,
+        "scope_condition_failed": 40,
+        "scope_was_actual_stop": 40,
+        "score_threshold_failed": 40,
+        "outside_label_ranks_first": 26,
+        "softmax_scope_same_cutoff_failed": 35,
+        "median_scope_sum": 0.8061628257855773,
+        "median_class_sigmoid": {
+          "Covid-19": 0.7398805916309357,
+          "Tuberculosis": 0.013206454925239086
+        },
+        "four_class_top_labels": {
+          "Covid-19": 25,
+          "Normal": 14,
+          "Tuberculosis": 1
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 40
+        }
+      },
+      "agreement_subset": {
+        "n": 32,
+        "scope_condition_failed": 32,
+        "scope_was_actual_stop": 32,
+        "score_threshold_failed": 32,
+        "outside_label_ranks_first": 21,
+        "softmax_scope_same_cutoff_failed": 28,
+        "median_scope_sum": 0.8686348535120487,
+        "median_class_sigmoid": {
+          "Covid-19": 0.8271587789058685,
+          "Tuberculosis": 0.01070371549576521
+        },
+        "four_class_top_labels": {
+          "Covid-19": 21,
+          "Normal": 11
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 32
+        }
+      }
+    },
+    "CheXpert earlier 100": {
+      "all": {
+        "n": 100,
+        "scope_condition_failed": 100,
+        "scope_was_actual_stop": 100,
+        "score_threshold_failed": 100,
+        "outside_label_ranks_first": 97,
+        "softmax_scope_same_cutoff_failed": 100,
+        "median_scope_sum": 1.2555781602859497,
+        "median_class_sigmoid": {
+          "Covid-19": 0.49782222509384155,
+          "Tuberculosis": 0.952597439289093
+        },
+        "four_class_top_labels": {
+          "Tuberculosis": 68,
+          "Covid-19": 29,
+          "Pneumonia": 3
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 100
+        }
+      },
+      "binary_reference": {
+        "n": 100,
+        "scope_condition_failed": 100,
+        "scope_was_actual_stop": 100,
+        "score_threshold_failed": 100,
+        "outside_label_ranks_first": 97,
+        "softmax_scope_same_cutoff_failed": 100,
+        "median_scope_sum": 1.2555781602859497,
+        "median_class_sigmoid": {
+          "Covid-19": 0.49782222509384155,
+          "Tuberculosis": 0.952597439289093
+        },
+        "four_class_top_labels": {
+          "Tuberculosis": 68,
+          "Covid-19": 29,
+          "Pneumonia": 3
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 100
+        }
+      }
+    },
+    "External NIH earlier 200": {
+      "all": {
+        "n": 200,
+        "scope_condition_failed": 197,
+        "scope_was_actual_stop": 197,
+        "score_threshold_failed": 197,
+        "outside_label_ranks_first": 180,
+        "softmax_scope_same_cutoff_failed": 192,
+        "median_scope_sum": 0.9857705369649921,
+        "median_class_sigmoid": {
+          "Covid-19": 0.9528665244579315,
+          "Tuberculosis": 0.006615292746573687
+        },
+        "four_class_top_labels": {
+          "Covid-19": 179,
+          "Normal": 19,
+          "Tuberculosis": 1,
+          "Pneumonia": 1
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 197,
+          "all_checks_passed": 3
+        }
+      },
+      "binary_reference": {
+        "n": 200,
+        "scope_condition_failed": 197,
+        "scope_was_actual_stop": 197,
+        "score_threshold_failed": 197,
+        "outside_label_ranks_first": 180,
+        "softmax_scope_same_cutoff_failed": 192,
+        "median_scope_sum": 0.9857705369649921,
+        "median_class_sigmoid": {
+          "Covid-19": 0.9528665244579315,
+          "Tuberculosis": 0.006615292746573687
+        },
+        "four_class_top_labels": {
+          "Covid-19": 179,
+          "Normal": 19,
+          "Tuberculosis": 1,
+          "Pneumonia": 1
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 197,
+          "all_checks_passed": 3
+        }
+      }
+    },
+    "Original safety test sample": {
+      "all": {
+        "n": 40,
+        "scope_condition_failed": 23,
+        "scope_was_actual_stop": 23,
+        "score_threshold_failed": 23,
+        "outside_label_ranks_first": 19,
+        "softmax_scope_same_cutoff_failed": 20,
+        "median_scope_sum": 0.5914410455152392,
+        "median_class_sigmoid": {
+          "Covid-19": 0.1389956846833229,
+          "Tuberculosis": 0.022440318949520588
+        },
+        "four_class_top_labels": {
+          "Covid-19": 9,
+          "Normal": 12,
+          "Pneumonia": 9,
+          "Tuberculosis": 10
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 23,
+          "all_checks_passed": 17
+        }
+      },
+      "binary_reference": {
+        "n": 20,
+        "scope_condition_failed": 3,
+        "scope_was_actual_stop": 3,
+        "score_threshold_failed": 3,
+        "outside_label_ranks_first": 0,
+        "softmax_scope_same_cutoff_failed": 0,
+        "median_scope_sum": 0.10197591013275087,
+        "median_class_sigmoid": {
+          "Covid-19": 0.0773349404335022,
+          "Tuberculosis": 0.015876630786806345
+        },
+        "four_class_top_labels": {
+          "Normal": 11,
+          "Pneumonia": 9
+        },
+        "legacy_safety_reasons": {
+          "all_checks_passed": 17,
+          "outside_supported_labels": 3
+        }
+      },
+      "outside_reference": {
+        "n": 20,
+        "scope_condition_failed": 20,
+        "scope_was_actual_stop": 20,
+        "score_threshold_failed": 20,
+        "outside_label_ranks_first": 19,
+        "softmax_scope_same_cutoff_failed": 20,
+        "median_scope_sum": 1.0403561068233103,
+        "median_class_sigmoid": {
+          "Covid-19": 0.6937724351882935,
+          "Tuberculosis": 0.5346725061535835
+        },
+        "four_class_top_labels": {
+          "Covid-19": 9,
+          "Normal": 1,
+          "Tuberculosis": 10
+        },
+        "legacy_safety_reasons": {
+          "outside_supported_labels": 20
+        }
+      }
+    }
+  },
+  "bangladesh_preprocessing": {
+    "two_cleans": {
+      "n": 171,
+      "scope_condition_failed": 171,
+      "scope_was_actual_stop": 171,
+      "score_threshold_failed": 171,
+      "outside_label_ranks_first": 161,
+      "softmax_scope_same_cutoff_failed": 167,
+      "median_scope_sum": 1.2711799442768097,
+      "median_class_sigmoid": {
+        "Covid-19": 0.3584367036819458,
+        "Tuberculosis": 0.9767679572105408
+      },
+      "four_class_top_labels": {
+        "Tuberculosis": 145,
+        "Normal": 5,
+        "Covid-19": 16,
+        "Pneumonia": 5
+      },
+      "legacy_safety_reasons": {
+        "outside_supported_labels": 171
+      }
+    },
+    "one_clean": {
+      "n": 171,
+      "scope_condition_failed": 171,
+      "scope_was_actual_stop": 171,
+      "score_threshold_failed": 171,
+      "outside_label_ranks_first": 161,
+      "softmax_scope_same_cutoff_failed": 167,
+      "median_scope_sum": 1.2711799442768097,
+      "median_class_sigmoid": {
+        "Covid-19": 0.36068612337112427,
+        "Tuberculosis": 0.9767679572105408
+      },
+      "four_class_top_labels": {
+        "Tuberculosis": 145,
+        "Normal": 5,
+        "Covid-19": 16,
+        "Pneumonia": 5
+      },
+      "legacy_safety_reasons": {
+        "outside_supported_labels": 171
+      }
+    },
+    "grayscale_only": {
+      "n": 171,
+      "scope_condition_failed": 171,
+      "scope_was_actual_stop": 171,
+      "score_threshold_failed": 171,
+      "outside_label_ranks_first": 162,
+      "softmax_scope_same_cutoff_failed": 169,
+      "median_scope_sum": 1.3558725118637085,
+      "median_class_sigmoid": {
+        "Covid-19": 0.586618959903717,
+        "Tuberculosis": 0.9120377898216248
+      },
+      "four_class_top_labels": {
+        "Tuberculosis": 113,
+        "Covid-19": 49,
+        "Pneumonia": 9
+      },
+      "legacy_safety_reasons": {
+        "outside_supported_labels": 171
+      }
+    },
+    "publisher_border_removed": {
+      "n": 171,
+      "scope_condition_failed": 171,
+      "scope_was_actual_stop": 171,
+      "score_threshold_failed": 171,
+      "outside_label_ranks_first": 165,
+      "softmax_scope_same_cutoff_failed": 168,
+      "median_scope_sum": 1.4419198334217072,
+      "median_class_sigmoid": {
+        "Covid-19": 0.6424528360366821,
+        "Tuberculosis": 0.9182567596435547
+      },
+      "four_class_top_labels": {
+        "Tuberculosis": 112,
+        "Normal": 2,
+        "Covid-19": 53,
+        "Pneumonia": 4
+      },
+      "legacy_safety_reasons": {
+        "outside_supported_labels": 171
+      }
+    },
+    "binary_prep": {
+      "n": 171,
+      "scope_condition_failed": 171,
+      "scope_was_actual_stop": 169,
+      "score_threshold_failed": 171,
+      "outside_label_ranks_first": 171,
+      "softmax_scope_same_cutoff_failed": 171,
+      "median_scope_sum": 1.9156010150909424,
+      "median_class_sigmoid": {
+        "Covid-19": 0.9752758741378784,
+        "Tuberculosis": 0.9868164658546448
+      },
+      "four_class_top_labels": {
+        "Tuberculosis": 95,
+        "Covid-19": 76
+      },
+      "legacy_safety_reasons": {
+        "outside_supported_labels": 169,
+        "not_chest_xray": 2
+      }
+    }
+  },
+  "second_clean_changed_bangladesh": 2,
+  "bangladesh_cropped_size_counts": {
+    "760x720": 1,
+    "697x720": 3,
+    "841x720": 1,
+    "779x720": 1,
+    "739x720": 1,
+    "847x720": 3,
+    "1280x720": 22,
+    "690x720": 3,
+    "674x720": 1,
+    "707x720": 1,
+    "787x720": 1,
+    "722x720": 14,
+    "741x720": 1,
+    "686x720": 2,
+    "744x720": 2,
+    "737x720": 4,
+    "771x720": 1,
+    "688x720": 3,
+    "663x720": 2,
+    "678x720": 3,
+    "733x720": 1,
+    "801x720": 1,
+    "651x720": 1,
+    "735x720": 1,
+    "717x720": 2,
+    "698x720": 2,
+    "772x720": 3,
+    "743x720": 2,
+    "704x720": 3,
+    "875x720": 1,
+    "692x720": 1,
+    "860x720": 2,
+    "802x720": 1,
+    "800x720": 2,
+    "748x720": 3,
+    "711x714": 1,
+    "809x720": 1,
+    "789x718": 1,
+    "788x720": 1,
+    "703x720": 1,
+    "706x714": 1,
+    "768x720": 1,
+    "746x720": 3,
+    "864x720": 1,
+    "730x720": 2,
+    "678x717": 1,
+    "714x720": 2,
+    "884x720": 1,
+    "793x720": 2,
+    "655x720": 1,
+    "753x720": 1,
+    "654x720": 1,
+    "640x720": 3,
+    "813x720": 1,
+    "687x714": 1,
+    "689x708": 1,
+    "764x720": 1,
+    "782x720": 2,
+    "781x720": 1,
+    "900x720": 1,
+    "881x720": 1,
+    "878x720": 1,
+    "766x720": 1,
+    "652x720": 1,
+    "762x720": 1,
+    "723x720": 3,
+    "734x720": 2,
+    "660x720": 2,
+    "727x720": 1,
+    "697x718": 1,
+    "725x720": 1,
+    "716x720": 1,
+    "960x720": 1,
+    "750x720": 2,
+    "728x720": 2,
+    "667x720": 1,
+    "689x720": 1,
+    "719x720": 1,
+    "706x720": 1,
+    "794x720": 1,
+    "740x720": 1,
+    "688x715": 1,
+    "715x720": 1,
+    "776x720": 1,
+    "784x720": 1,
+    "656x720": 1,
+    "770x720": 1,
+    "711x720": 1,
+    "687x720": 1,
+    "680x720": 1,
+    "752x720": 1,
+    "872x720": 1,
+    "677x720": 2,
+    "717x719": 1,
+    "721x720": 1
+  },
+  "saved_replay_max_scope_score_difference": 0.001946091651916504,
+  "iu_replay_max_score_difference": 0.0019528419494628801,
+  "downstream_checks_count_overlaps": {
+    "independent_hybrid_flags": 5,
+    "scope_was_only_logged_reason": 166,
+    "binary_score_below_cutoff": 42,
+    "legacy_binary_label_disagrees": 50,
+    "label_disagrees_given_score_pass": 30,
+    "matched_reference_among_cases_passing_remaining_gates": 66
+  },
+  "first_other_block_or_pass": {
+    "would pass remaining gates": 94,
+    "legacy binary label disagrees": 30,
+    "legacy binary score below cutoff": 42,
+    "saved hybrid reliability blocks": 5
+  },
+  "mean_logit_shift": {
+    "Normal": {
+      "Covid-19": {
+        "old_mean_logit": -2.6476057171821594,
+        "bangladesh_mean_logit": -0.8714695230126381,
+        "increase": 1.7761361941695213,
+        "increase_explained_by_embedding_shift_with_same_weights": 1.7761361842543821
+      },
+      "Tuberculosis": {
+        "old_mean_logit": -3.203119385242462,
+        "bangladesh_mean_logit": 3.6117554016411306,
+        "increase": 6.814874786883593,
+        "increase_explained_by_embedding_shift_with_same_weights": 6.814874882434705
+      }
+    },
+    "Pneumonia": {
+      "Covid-19": {
+        "old_mean_logit": -2.610275137424469,
+        "bangladesh_mean_logit": -0.4170425814259183,
+        "increase": 2.1932325559985504,
+        "increase_explained_by_embedding_shift_with_same_weights": 2.1932326954159898
+      },
+      "Tuberculosis": {
+        "old_mean_logit": -4.967987704277038,
+        "bangladesh_mean_logit": 4.231891951718173,
+        "increase": 9.199879655995211,
+        "increase_explained_by_embedding_shift_with_same_weights": 9.199879654198934
+      }
+    }
+  }
+}

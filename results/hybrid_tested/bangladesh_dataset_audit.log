@@ -1,0 +1,7 @@
+Verified 2,000 archive paths and labels, including 300 test images.
+Indexed 5000/19996 distinct prior files.
+Indexed 10000/19996 distinct prior files.
+Indexed 15000/19996 distinct prior files.
+Indexed 19996/19996 distinct prior files.
+Eligible single-group test images: {'Normal': 110, 'Pneumonia': 150}
+Selected and saved 200 images.

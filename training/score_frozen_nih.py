@@ -1,8 +1,4 @@
-"""Step 1 only: score cached, patient-disjoint NIH dev and validation images.
-
-Run: python -m training.score_frozen_nih
-Never loads a final-test image into either model. No prompts or weights change.
-"""
+"""Score frozen MedSigLIP on the NIH development and validation splits."""
 
 import csv
 import hashlib
@@ -10,29 +6,24 @@ import json
 import math
 from collections import Counter
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
+import numpy as np
 from PIL import Image
-import torch
 
 from backend import config
 from backend.clean_image import clean_xray
-from backend.frozen_scores import PROMPT, label_token_ids, medgemma_score_and_answer
-from backend.medgemma import MEDGEMMA_NAME, load_medgemma
-from backend.zero_shot_ensemble import MODEL_NAME, TEXTS, load_zero_shot, zero_shot_scores
+from backend.medsiglip import MODEL_NAME, TEXTS, load_zero_shot, zero_shot_scores
 
 ROOT = config.PROJECT_ROOT
 MANIFESTS = ROOT / "data/external/NIH_development/manifests"
 OUT = ROOT / "outputs/frozen_nih_threshold"
 SPLITS = ("dev", "validation")
+SEED = 42
 CSV_FIELDS = [
     "image_id", "patient_id", "path", "true_label", "image_sha256",
-    "sim_normal", "sim_pneumonia", "siglip_score",
-    "medgemma_score", "normal_first_token_logit", "pneumonia_first_token_logit",
-    "normal_first_token_logprob", "pneumonia_first_token_logprob",
-    "normal_first_token_id", "pneumonia_first_token_id", "raw_argmax_token_id", "raw_argmax_token_text",
-    "medgemma_raw_answer", "medgemma_greedy_answer", "medgemma_score_sign_label", "sign_agrees_greedy",
-    "parse_failure", "siglip_nonfinite", "medgemma_nonfinite", "nonfinite_vocab_logits",
-    "siglip_status", "medgemma_status", "siglip_error", "medgemma_error",
+    "sim_normal", "sim_pneumonia", "siglip_score", "siglip_nonfinite",
+    "siglip_status", "siglip_error",
 ]
 
 
@@ -46,26 +37,44 @@ def read_csv(path):
 
 
 def atomic_json(path, value):
-    temporary = path.with_suffix(".tmp")
-    temporary.write_text(json.dumps(value, indent=2, allow_nan=False))
-    temporary.replace(path)
-
-
-def json_safe(value):
-    if isinstance(value, float) and not math.isfinite(value):
-        return str(value)  # Preserve non-finite values explicitly; never silently remove a case.
-    if isinstance(value, dict):
-        return {k: json_safe(v) for k, v in value.items()}
-    if isinstance(value, list):
-        return [json_safe(v) for v in value]
-    return value
-
-
-def is_finite(value):
+    with NamedTemporaryFile(mode="w", dir=path.parent, delete=False) as handle:
+        temporary = Path(handle.name)
     try:
-        return math.isfinite(float(value))
-    except (TypeError, ValueError):
-        return False
+        temporary.write_text(json.dumps(value, indent=2, allow_nan=False) + "\n")
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def write_csv(path, rows, fields):
+    with NamedTemporaryFile(mode="w", newline="", dir=path.parent, delete=False) as handle:
+        temporary = Path(handle.name)
+        try:
+            writer = csv.DictWriter(handle, fieldnames=fields)
+            writer.writeheader()
+            writer.writerows(rows)
+            handle.close()
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
+def read_scores(split):
+    rows = read_csv(OUT / f"{split}_scores.csv")
+    expected = read_csv(MANIFESTS / f"{split}.csv")
+    assert [(r["image_id"], r["true_label"]) for r in rows] == [(r["image_id"], r["true_label"]) for r in expected]
+    assert len(rows) == len({r["image_id"] for r in rows}) == 200
+    assert all(r["siglip_status"] == "ok" for r in rows)
+    labels = np.array([int(r["true_label"] == "Pneumonia") for r in rows])
+    scores = np.array([float(r["siglip_score"]) for r in rows])
+    assert labels.sum() == 100
+    if not np.isfinite(scores).all():
+        raise ValueError("Non-finite MedSigLIP scores")
+    return rows, labels, scores
+
+
+def image_path(case):
+    return MANIFESTS.parent / "images" / Path(case["path"]).name
 
 
 def load_cases():
@@ -91,139 +100,109 @@ def load_cases():
     return parts
 
 
-def cache_record(split, case, model):
-    path = OUT / "cache" / split / f"{case['image_id']}_{model}.json"
+def scoring_protocol():
+    sources = ("training/score_frozen_nih.py", "backend/medsiglip.py", "backend/clean_image.py", "backend/config.py")
+    return {
+        "step": 1, "seed": SEED, "model": MODEL_NAME, "medsiglip_texts": list(TEXTS),
+        "split_hashes": {split: digest(MANIFESTS / f"{split}.csv") for split in SPLITS},
+        "source_hashes": {name: digest(ROOT / name) for name in sources},
+        "score_definition": "Cosine similarity to Pneumonia minus cosine similarity to Normal",
+        "final_test_inference": False,
+    }
+
+
+def verify_protocol():
+    saved = json.loads((OUT / "step1_protocol.json").read_text())
+    if saved != scoring_protocol():
+        raise RuntimeError("Frozen scoring definition or split manifest changed")
+    return saved
+
+
+def cache_record(split, case):
+    path = OUT / "cache" / split / f"{case['image_id']}_siglip.json"
     if not path.exists():
         return path, None
     record = json.loads(path.read_text())
-    assert record["image_id"] == case["image_id"] and record["image_sha256"] == digest(Path(case["path"]))
+    if record["image_id"] != case["image_id"] or record["image_sha256"] != digest(image_path(case)):
+        raise ValueError(f"Cached score does not match image {case['image_id']}")
     return path, record
 
 
-def merged_row(case, siglip, medgemma, tokens):
-    row = dict(case)
-    row.update({"image_sha256": siglip["image_sha256"]})
-    row.update({k: v for k, v in siglip.items() if k not in ["image_id", "status", "error"]})
-    row.update({k: v for k, v in medgemma.items() if k not in ["image_id", "status", "error"]})
-    row["siglip_status"], row["medgemma_status"] = siglip["status"], medgemma["status"]
-    row["siglip_error"], row["medgemma_error"] = siglip.get("error", ""), medgemma.get("error", "")
-    for label, token in tokens["first_token_ids"].items():
-        row[label.lower() + "_first_token_id"] = token
-    row["siglip_nonfinite"] = not is_finite(row.get("siglip_score"))
-    row["medgemma_nonfinite"] = not is_finite(row.get("medgemma_score"))
-    row["parse_failure"] = row.get("medgemma_greedy_answer") not in ["Normal", "Pneumonia"]
-    score = float(row.get("medgemma_score", "nan"))
-    row["medgemma_score_sign_label"] = ("Pneumonia" if score > 0 else "Normal" if score < 0
-                                         else "Tie" if score == 0 else "Nonfinite")
-    row["sign_agrees_greedy"] = row["medgemma_score_sign_label"] == row.get("medgemma_greedy_answer")
-    return {key: row.get(key, "") for key in CSV_FIELDS}
-
-
-def export_scores(parts, tokens):
-    summary = {}
-    for split, cases in parts.items():
-        rows = []
-        for case in cases:
-            _, a = cache_record(split, case, "siglip")
-            _, b = cache_record(split, case, "medgemma")
-            if a is not None and b is not None:
-                rows.append(merged_row(case, a, b, tokens))
-        path = OUT / f"{split}_scores.csv"
-        temporary = path.with_suffix(".tmp")
-        with temporary.open("w", newline="") as handle:
-            writer = csv.DictWriter(handle, fieldnames=CSV_FIELDS)
-            writer.writeheader()
-            writer.writerows(rows)
-        temporary.replace(path)
-        summary[split] = {"expected": len(cases), "completed": len(rows),
-                          "class_counts": dict(Counter(r["true_label"] for r in rows)),
-                          "parse_failures": sum(r["parse_failure"] for r in rows),
-                          "siglip_nonfinite": sum(r["siglip_nonfinite"] for r in rows),
-                          "medgemma_nonfinite": sum(r["medgemma_nonfinite"] for r in rows),
-                          "score_ties": sum(r["medgemma_score_sign_label"] == "Tie" for r in rows),
-                          "sign_agrees_greedy": sum(r["sign_agrees_greedy"] for r in rows),
-                          "agreement_denominator": len(rows),
-                          "errors": sum(r["siglip_status"] != "ok" or r["medgemma_status"] != "ok" for r in rows)}
-    atomic_json(OUT / "step1_summary.json", summary)
-    return summary
+def score_cases(split, cases):
+    """Reuse verified cache entries and retry failed entries with the frozen runtime."""
+    runtime_path = OUT / "model_runtime.json"
+    runtime = json.loads(runtime_path.read_text()) if runtime_path.exists() else None
+    zero_shot = None
+    rows = []
+    for case in cases:
+        path, record = cache_record(split, case)
+        if record is None or record["status"] != "ok":
+            if zero_shot is None:
+                zero_shot = load_zero_shot(revision=runtime["medsiglip_revision"] if runtime else None)
+                actual = {
+                    "device": config.DEVICE,
+                    "medsiglip_revision": getattr(zero_shot["model"].config, "_commit_hash", None),
+                    "medsiglip_dtype": str(zero_shot["dtype"]),
+                }
+                if runtime is not None and runtime != actual:
+                    raise RuntimeError("Model runtime/revision differs from cached scoring")
+                if runtime is None:
+                    atomic_json(runtime_path, actual)
+                    runtime = actual
+            original_path = image_path(case)
+            record = {"image_id": case["image_id"], "image_sha256": digest(original_path)}
+            path.parent.mkdir(parents=True, exist_ok=True)
+            try:
+                with Image.open(original_path) as original:
+                    scores = zero_shot_scores(zero_shot, clean_xray(original.convert("RGB")))
+                record.update(status="ok", sim_normal=scores["Normal"], sim_pneumonia=scores["Pneumonia"],
+                              siglip_score=scores["Pneumonia"] - scores["Normal"])
+            except Exception as error:
+                record.update(status="error", error=f"{type(error).__name__}: {error}")
+                atomic_json(path, record)
+                raise
+            atomic_json(path, record)
+        score = record.get("siglip_score")
+        rows.append({
+            **{key: case[key] for key in ("image_id", "patient_id", "path", "true_label")},
+            "image_sha256": record["image_sha256"], "sim_normal": record.get("sim_normal"),
+            "sim_pneumonia": record.get("sim_pneumonia"), "siglip_score": score,
+            "siglip_nonfinite": score is None or not math.isfinite(score),
+            "siglip_status": record["status"], "siglip_error": record.get("error", ""),
+        })
+    return rows
 
 
 def main():
     parts = load_cases()
     OUT.mkdir(parents=True, exist_ok=True)
-    source_files = [Path(__file__), ROOT / "backend/frozen_scores.py", ROOT / "backend/medgemma.py",
-                    ROOT / "backend/zero_shot_ensemble.py", ROOT / "backend/clean_image.py"]
-    spec = {"step": 1, "seed": 42, "prompt": PROMPT, "device": config.DEVICE,
-            "models": [MODEL_NAME, MEDGEMMA_NAME], "medsiglip_texts": list(TEXTS),
-            "split_hashes": {split: digest(MANIFESTS / f"{split}.csv") for split in SPLITS},
-            "source_hashes": {str(p.relative_to(ROOT)): digest(p) for p in source_files},
-            "score_definition": "Full-vocabulary log_softmax at last prompt position, Pneumonia first token minus Normal first token",
-            "capture": "First model forward hook inside existing deterministic ask_medgemma; same prefill for score and greedy output",
-            "final_test_inference": False}
-    frozen = OUT / "step1_protocol.json"
-    if frozen.exists():
-        if json.loads(frozen.read_text()) != spec:
-            raise RuntimeError("Frozen scoring definition changed; refusing to mix cached results")
+    protocol_path = OUT / "step1_protocol.json"
+    if protocol_path.exists():
+        verify_protocol()
     else:
-        atomic_json(frozen, spec)
-    token_path = OUT / "label_tokens.json"
-    saved_tokens = json.loads(token_path.read_text()) if token_path.exists() else None
-    if saved_tokens:
-        summary = export_scores(parts, saved_tokens)
-        if all(s["completed"] == s["expected"] for s in summary.values()):
-            print("All scores cached; no model loaded.", json.dumps(summary), flush=True)
-            return
-    torch.manual_seed(42)
-    zero_shot, medgemma = load_zero_shot(), load_medgemma()
-    medgemma["model"].requires_grad_(False)
-    tokens = label_token_ids(medgemma["processor"].tokenizer)
-    print("LABEL TOKENS:", json.dumps(tokens), flush=True)
-    if saved_tokens:
-        assert tokens == saved_tokens, "Tokenizer changed"
-    else:
-        atomic_json(token_path, tokens)
-    runtime = {"device": config.DEVICE,
-               "medsiglip_revision": getattr(zero_shot["model"].config, "_commit_hash", None),
-               "medgemma_revision": getattr(medgemma["model"].config, "_commit_hash", None),
-               "medsiglip_dtype": str(zero_shot["dtype"]), "medgemma_dtype": str(medgemma["model"].dtype)}
-    runtime_path = OUT / "model_runtime.json"
-    if runtime_path.exists():
-        assert json.loads(runtime_path.read_text()) == runtime, "Model runtime/revision changed"
-    else:
-        atomic_json(runtime_path, runtime)
+        atomic_json(protocol_path, scoring_protocol())
+    summary = {}
     for split, cases in parts.items():
-        for index, case in enumerate(cases, 1):
-            paths_and_records = {name: cache_record(split, case, name) for name in ["siglip", "medgemma"]}
-            if all(record is not None for path, record in paths_and_records.values()):
-                continue
-            with Image.open(case["path"]) as original:
-                cleaned = clean_xray(original.convert("RGB"))
-            image_hash = digest(Path(case["path"]))
-            for name, (path, record) in paths_and_records.items():
-                if record is not None:
-                    continue
-                path.parent.mkdir(parents=True, exist_ok=True)
-                record = {"image_id": case["image_id"], "image_sha256": image_hash}
-                try:
-                    if name == "siglip":
-                        similarities = zero_shot_scores(zero_shot, cleaned)
-                        record.update(sim_normal=similarities["Normal"], sim_pneumonia=similarities["Pneumonia"],
-                                      siglip_score=similarities["Pneumonia"] - similarities["Normal"])
-                    else:
-                        record.update(medgemma_score_and_answer(medgemma, cleaned, tokens))
-                    record["status"] = "ok"
-                except Exception as error:
-                    record.update(status="error", error=f"{type(error).__name__}: {error}")
-                    atomic_json(path, json_safe(record))
-                    export_scores(parts, tokens)
-                    raise
-                atomic_json(path, json_safe(record))
-            print(f"{split}: {index}/{len(cases)} scored and cached", flush=True)
-            if index % 10 == 0:
-                export_scores(parts, tokens)
-    summary = export_scores(parts, tokens)
-    print("STEP 1 COMPLETE:", json.dumps(summary), flush=True)
-    print("No final-test inference. No thresholds or validation performance metrics computed.", flush=True)
+        destination = OUT / f"{split}_scores.csv"
+        if destination.exists():
+            rows = read_csv(destination)
+        else:
+            rows = score_cases(split, cases)
+            write_csv(destination, rows, CSV_FIELDS)
+        if [(row["image_id"], row["true_label"]) for row in rows] != [
+            (case["image_id"], case["true_label"]) for case in cases
+        ]:
+            raise ValueError(f"Saved {split} scores do not match the frozen manifest")
+        summary[split] = {
+            "expected": len(cases), "completed": len(rows),
+            "class_counts": dict(Counter(row["true_label"] for row in rows)),
+            "siglip_nonfinite": sum(str(row["siglip_nonfinite"]) == "True" for row in rows),
+            "errors": sum(row["siglip_status"] != "ok" for row in rows),
+        }
+    summary_path = OUT / "step1_summary.json"
+    if not summary_path.exists():
+        atomic_json(summary_path, summary)
+    print(json.dumps(summary, indent=2))
 
 
 if __name__ == "__main__":

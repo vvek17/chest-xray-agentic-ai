@@ -1,25 +1,129 @@
-/* Native Streamlit variables follow the selected light or dark theme. */
-.block-container { max-width: 1440px; padding-top: 2.1rem; padding-bottom: 3rem; }
-[data-testid="stSidebar"] { border-right: 1px solid color-mix(in srgb, var(--text-color) 10%, transparent); }
-h1 { letter-spacing: -0.045em; }
-h2, h3 { letter-spacing: -0.025em; }
-[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 18px; }
-[data-testid="stMetric"] { padding: 1rem; border-radius: 14px; background: var(--secondary-background-color); }
-[data-testid="stMetricLabel"] { color: var(--text-color); opacity: .8; }
-[data-testid="stMetricValue"] { font-size: 1.7rem; }
-.eyebrow { color: #159995; font-size: .78rem; font-weight: 700; letter-spacing: .15em; margin-bottom: .35rem; }
-.research-banner { border: 1px solid #6b9db8; border-left: 4px solid #229b9a; border-radius: 12px; padding: .8rem 1rem; margin: 1rem 0 1.4rem; background: color-mix(in srgb, #369eb3 9%, var(--background-color)); color: var(--text-color); }
-.score-row { padding: .6rem .8rem; margin-bottom: .55rem; border: 1px solid color-mix(in srgb, var(--text-color) 12%, transparent); border-radius: 12px; }
-.score-row.top { border-color: #278da8; background: color-mix(in srgb, #278da8 10%, var(--background-color)); }
-.score-label { display: flex; justify-content: space-between; gap: 1rem; align-items: center; margin-bottom: .45rem; font-size: .9rem; }
-.score-name { font-weight: 600; }
-.score-value { font-variant-numeric: tabular-nums; }
-.score-track { height: 9px; border-radius: 20px; background: color-mix(in srgb, var(--text-color) 12%, transparent); overflow: hidden; }
-.score-fill { height: 100%; border-radius: 20px; background: #6a9aa6; }
-.top .score-fill { background: linear-gradient(90deg, #347ec2, #199b98); }
-.top-tag { color: #15748d; background: #e0f2f5; border-radius: 6px; font-size: .7rem; padding: .15rem .35rem; margin-left: .4rem; }
-.result-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .6rem; font-size: 1rem; font-weight: 600; }
-.badge { border-radius: 20px; padding: .3rem .8rem; font-size: .8rem; font-weight: 700; }
-.badge.agree { background: #d9f3e6; color: #176346; }
-.badge.disagree { background: #fff0ca; color: #805313; }
-.badge.other { background: #e7edf3; color: #445467; }
+:root {
+    --studio-ink: #132940;
+    --studio-muted: #506579;
+    --studio-line: #dce6ed;
+    --studio-teal: #1b6770;
+}
+.block-container {
+    max-width: 1320px;
+    padding: 3.25rem 2.4rem 3rem;
+}
+[data-testid="stHeader"] { background: #f3f6f8; }
+[data-testid="stAppDeployButton"] { display: none; }
+.studio-header {
+    align-items: center;
+    background: radial-gradient(ellipse at 90% -120%, #508a93 0, transparent 67%), #152c44;
+    border-radius: 22px;
+    color: #fff;
+    display: flex;
+    gap: 1.3rem;
+    padding: clamp(1.4rem, 4vw, 2.65rem);
+}
+.studio-header h1 {
+    color: inherit;
+    font-size: clamp(1.65rem, 4vw, 3.05rem);
+    letter-spacing: -.045em;
+    line-height: 1.06;
+    margin: 0;
+    padding: 0;
+}
+.studio-header p { color: #c7dce4; margin: .55rem 0 0; }
+.studio-mark {
+    align-items: center;
+    background: #245166;
+    border: 1px solid #528290;
+    border-radius: 16px;
+    color: #9cdfda;
+    display: grid;
+    flex: 0 0 auto;
+    font-size: 2.25rem;
+    font-weight: 300;
+    justify-items: center;
+    line-height: 1;
+    width: 3.25rem;
+    height: 3.25rem;
+}
+div[data-testid="stTabs"] [role="tablist"] {
+    column-gap: clamp(.3rem, 2vw, 1.5rem);
+    margin-bottom: .8rem;
+}
+div[data-testid="stTabs"] [role="tab"] { min-height: 2.85rem; }
+div[data-testid="stTabs"] [role="tab"] p { font-weight: 650; }
+[data-testid="stVerticalBlockBorderWrapper"],
+.st-key-upload_card, .st-key-analysis_controls, .st-key-empty_state,
+.st-key-model_medsiglip, .st-key-model_medgemma, .st-key-workflow_card, .st-key-image_preview {
+    background: #fff;
+    border-color: var(--studio-line);
+    border-radius: 17px;
+    box-shadow: 0 3px 10px #19405908;
+}
+[data-testid="stFileUploaderDropzone"] {
+    background: #f2f9f9;
+    border: 1px dashed #78a3a9;
+    border-radius: 13px;
+    min-height: 7rem;
+}
+[data-testid="stImage"] img { border-radius: 12px; }
+.st-key-image_preview [data-testid="stImage"] img {
+    max-height: 23rem;
+    object-fit: contain;
+    background: #172535;
+}
+[data-testid="stButton"] button {
+    border-radius: 10px;
+    font-weight: 650;
+    min-height: 2.65rem;
+    transition: background-color .15s ease, border-color .15s ease;
+}
+.st-key-empty_state { min-height: 8rem; }
+.st-key-empty_state p { color: var(--studio-muted); }
+.final-card {
+    border: 1px solid #a9d4cc;
+    border-left: 5px solid #2b7f72;
+    border-radius: 16px;
+    background: #eaf7f3;
+    padding: 1.15rem 1.3rem;
+}
+.final-card.review { border-color: #e6ca91; border-left-color: #b17727; background: #fff8e9; }
+.final-kicker { color: var(--studio-muted); font-size: .92rem; font-weight: 650; }
+.final-value {
+    color: var(--studio-ink);
+    font-size: clamp(1.7rem, 3.8vw, 2.55rem);
+    font-weight: 750;
+    letter-spacing: -.035em;
+    line-height: 1.13;
+    margin: .2rem 0 .65rem;
+}
+.final-badge {
+    background: #d6eee6;
+    border-radius: 999px;
+    color: #185f56;
+    display: inline-block;
+    font-size: .82rem;
+    font-weight: 700;
+    padding: .24rem .65rem;
+}
+.review .final-badge { background: #f8e6ba; color: #744d15; }
+.final-card p { margin: .65rem 0 0; max-width: 65ch; }
+.workflow-step {
+    align-items: center;
+    border-top: 1px solid #edf1f4;
+    display: flex;
+    justify-content: space-between;
+    gap: .9rem;
+    padding: .42rem 0;
+}
+.workflow-state { color: var(--studio-muted); font-size: .8rem; white-space: nowrap; }
+.workflow-state.done, .workflow-state.reused { color: #206457; font-weight: 650; }
+.workflow-state.failed { color: #982f2f; font-weight: 650; }
+[data-testid="stMetricValue"] { font-size: clamp(1.12rem, 2.2vw, 1.65rem); }
+[data-testid="stMetricValue"] > div { white-space: normal; }
+@media (max-width: 680px) {
+    .block-container { padding: 2rem 1rem; }
+    .studio-header { gap: .85rem; border-radius: 15px; }
+    .studio-mark { width: 2.4rem; height: 2.4rem; font-size: 1.7rem; }
+    div[data-testid="stTabs"] [role="tab"] p { font-size: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    [data-testid="stButton"] button { transition: none; }
+}

@@ -1,0 +1,11 @@
+{
+  "dataset": "IU_Indiana",
+  "manifest_sha256": "5f90f9d2418f203d31e71024b82c5b2197e28d21a226f05cf9aa031f51b02eb2",
+  "checkpoint_sha256": "57c7bf841ba941b50214c3c726fc95d8ebcee9481078b302bd1bdbba672d9a84",
+  "frontend_sha256": {
+    "frontend/app.py": "f2bb0392089de6b88821034407909dab46b8ae079bdfd96bbbe73cdaf518eab5",
+    "frontend/prompt_classifiers.py": "6e9906d5e1c6181b3f00d4114f5584c80b45a7a1467bb0916c74fbfdbd043dd4"
+  },
+  "model_rule": "Only the MedGemma button was run. It uses the saved Normal vs Pneumonia classifier.",
+  "prompt_rule": "Both prompt options are for MedSigLIP. The app keeps MedGemma's result when the prompt picker changes."
+}

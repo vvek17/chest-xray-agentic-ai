@@ -1,0 +1,36 @@
+Loading google/medsiglip-448 and the linear probe multisource_probe.pth ...
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:43, 20.11it/s]Loading weights:  16%|█▌        | 138/888 [00:00<00:01, 569.29it/s]Loading weights:  24%|██▍       | 217/888 [00:00<00:01, 619.99it/s]Loading weights:  33%|███▎      | 292/888 [00:00<00:01, 592.49it/s]Loading weights:  40%|████      | 359/888 [00:00<00:00, 589.65it/s]Loading weights:  48%|████▊     | 423/888 [00:00<00:00, 578.86it/s]Loading weights:  55%|█████▍    | 485/888 [00:00<00:00, 559.54it/s]Loading weights:  61%|██████▏   | 545/888 [00:01<00:00, 553.86it/s]Loading weights:  69%|██████▊   | 609/888 [00:01<00:00, 554.31it/s]Loading weights:  76%|███████▌  | 673/888 [00:01<00:00, 560.90it/s]Loading weights:  83%|████████▎ | 737/888 [00:01<00:00, 566.50it/s]Loading weights:  90%|█████████ | 801/888 [00:01<00:00, 570.80it/s]Loading weights:  97%|█████████▋| 865/888 [00:01<00:00, 570.99it/s]Loading weights: 100%|██████████| 888/888 [00:01<00:00, 556.79it/s]
+validation existing: 10/100 scored in 24.3s
+validation existing: 20/100 scored in 45.6s
+validation existing: 30/100 scored in 67.3s
+validation existing: 40/100 scored in 90.9s
+validation existing: 50/100 scored in 114.9s
+validation existing: 60/100 scored in 140.6s
+validation existing: 70/100 scored in 167.9s
+validation existing: 80/100 scored in 197.9s
+validation existing: 90/100 scored in 228.3s
+validation existing: 100/100 scored in 258.4s
+validation publisher_crop: 10/100 scored in 36.2s
+validation publisher_crop: 20/100 scored in 67.4s
+validation publisher_crop: 30/100 scored in 97.8s
+validation publisher_crop: 40/100 scored in 128.9s
+validation publisher_crop: 50/100 scored in 158.7s
+validation publisher_crop: 60/100 scored in 189.0s
+validation publisher_crop: 70/100 scored in 220.1s
+validation publisher_crop: 80/100 scored in 250.2s
+validation publisher_crop: 90/100 scored in 284.6s
+validation publisher_crop: 100/100 scored in 314.8s
+Locked before holdout: {'view': 'existing', 'score': 'medgemma_margin', 'cutoff': 0.007746921386569738, 'normal_correct': 30, 'normal_called_pneumonia': 20, 'pneumonia_missed': 4, 'pneumonia_caught': 46, 'specificity': 0.6, 'sensitivity': 0.92, 'balanced_accuracy': 0.76, 'accuracy': 0.76, 'roc_auc': 0.8707999999999999}
+holdout existing: 10/100 scored in 36.7s
+holdout existing: 20/100 scored in 71.2s
+holdout existing: 30/100 scored in 105.7s
+holdout existing: 40/100 scored in 136.0s
+holdout existing: 50/100 scored in 166.5s
+holdout existing: 60/100 scored in 196.5s
+holdout existing: 70/100 scored in 227.3s
+holdout existing: 80/100 scored in 258.8s
+holdout existing: 90/100 scored in 289.4s
+holdout existing: 100/100 scored in 320.3s
+Holdout results: {'medsiglip_margin': {'normal_correct': 17, 'normal_called_pneumonia': 33, 'pneumonia_missed': 3, 'pneumonia_caught': 47, 'specificity': 0.34, 'sensitivity': 0.94, 'balanced_accuracy': 0.64, 'accuracy': 0.64, 'roc_auc': 0.7544}, 'medgemma_margin': {'normal_correct': 21, 'normal_called_pneumonia': 29, 'pneumonia_missed': 2, 'pneumonia_caught': 48, 'specificity': 0.42, 'sensitivity': 0.96, 'balanced_accuracy': 0.69, 'accuracy': 0.69, 'roc_auc': 0.8552}} {'normal_correct': 28, 'normal_called_pneumonia': 22, 'pneumonia_missed': 5, 'pneumonia_caught': 45, 'specificity': 0.56, 'sensitivity': 0.9, 'balanced_accuracy': 0.73, 'accuracy': 0.73, 'roc_auc': 0.8552}

@@ -1,0 +1,10 @@
+Loading google/medsiglip-448 and the linear probe probe_medsiglip-448.pth ...
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:35, 24.77it/s]Loading weights:  21%|██        | 186/888 [00:00<00:00, 866.09it/s]Loading weights:  33%|███▎      | 294/888 [00:00<00:00, 905.76it/s]Loading weights:  45%|████▍     | 397/888 [00:00<00:00, 830.53it/s]Loading weights:  56%|█████▌    | 497/888 [00:00<00:00, 847.38it/s]Loading weights:  67%|██████▋   | 593/888 [00:00<00:00, 838.27it/s]Loading weights: 100%|██████████| 888/888 [00:00<00:00, 1105.60it/s]
+Verified 40/171 with the app's batch size of one.
+Verified 80/171 with the app's batch size of one.
+Verified 120/171 with the app's batch size of one.
+Verified 160/171 with the app's batch size of one.
+Verified 171/171 with the app's batch size of one.
+{'would pass remaining gates': 94, 'scope_was_only_logged_reason': 166, 'matched_reference_among_cases_passing_remaining_gates': 66, 'legacy binary label disagrees': 30, 'legacy binary score below cutoff': 42, 'saved hybrid reliability blocks': 5}

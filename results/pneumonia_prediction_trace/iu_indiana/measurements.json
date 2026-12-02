@@ -1,0 +1,384 @@
+{
+  "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/external/IU_Indiana/Pneumonia/CXR1777_IM-0509-1001.png",
+  "image_sha256": "cfd2ac60cc0d3927bd31a6d7323b48335b4c4d3c008746252a33cb2b81476506",
+  "original_file_mode": "RGB",
+  "dataset_label": "Pneumonia",
+  "dataset": "iu_indiana",
+  "seed": 42,
+  "pneumonia_candidates": 40,
+  "selection": "Random choice from sorted Pneumonia images before scoring either model.",
+  "source_report": {
+    "findings": "The patient is rotated to left. The cardiomediastinal silhouette is normal in size. XXXX lucency along the left ventricular XXXX XXXX related to interface between the heart and aerated lung. Patchy right perihilar/upper lobe opacities, which abut the XXXX fissure on lateral projection. No pneumothorax or large pleural effusion. Exaggerated thoracic kyphosis. No definite acute bone abnormality.",
+    "mesh": "Technical Quality of Image Unsatisfactory; Lucency/heart ventricles/left; Opacity/lung/upper lobe/patchy; Opacity/lung/hilum/right/patchy; Kyphosis/thoracic vertebrae/severe; Pneumonia/upper lobe/right"
+  },
+  "torch": "2.14.0",
+  "devices": [
+    "mps:0",
+    "mps"
+  ],
+  "model_weights_and_prompts_unchanged": true,
+  "weights_sha256": {
+    "medsiglip_probe": "b45706d20245fd7f7ae7a105192ff4a70d380e2a63209eae441913d8f7f7a5e2",
+    "medgemma_probe": "57c7bf841ba941b50214c3c726fc95d8ebcee9481078b302bd1bdbba672d9a84"
+  },
+  "MedSigLIP": {
+    "preprocessing": {
+      "original_size": [
+        512,
+        472
+      ],
+      "original_mode": "RGB",
+      "before_model_resize": [
+        511,
+        472
+      ],
+      "input_shape": [
+        1,
+        3,
+        448,
+        448
+      ],
+      "pixel_min": -1.0,
+      "pixel_max": 0.8823529481887817,
+      "resize": {
+        "height": 448,
+        "width": 448
+      },
+      "channel_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "channel_standard_deviation": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rescale_factor": 0.00392156862
+    },
+    "predicted_label": "Covid-19",
+    "model_score": {
+      "Covid-19": 0.5816766619682312,
+      "Normal": 0.05481083691120148,
+      "Pneumonia": 0.17661212384700775,
+      "Tuberculosis": 0.18690043687820435
+    },
+    "pneumonia_minus_normal_score": 0.12180128693580627,
+    "score_breakdown": {
+      "Covid-19": {
+        "probe_logit": 1.0231910943984985,
+        "probe_softmax": 0.8342095613479614,
+        "text_similarity": 0.26799142360687256,
+        "prompt_softmax": 0.3291437327861786,
+        "combined_score": 0.5816766619682312
+      },
+      "Normal": {
+        "probe_logit": -1.658357858657837,
+        "probe_softmax": 0.057107508182525635,
+        "text_similarity": 0.0848357304930687,
+        "prompt_softmax": 0.05251416936516762,
+        "combined_score": 0.05481083691120148
+      },
+      "Pneumonia": {
+        "probe_logit": -5.262344837188721,
+        "probe_softmax": 0.0015541811008006334,
+        "text_similarity": 0.2745974063873291,
+        "prompt_softmax": 0.3516700565814972,
+        "combined_score": 0.17661212384700775
+      },
+      "Tuberculosis": {
+        "probe_logit": -1.029261589050293,
+        "probe_softmax": 0.10712882876396179,
+        "text_similarity": 0.24698811769485474,
+        "prompt_softmax": 0.2666720449924469,
+        "combined_score": 0.18690043687820435
+      }
+    },
+    "text_input": [
+      "a chest x-ray showing covid-19 pneumonia\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray.",
+      "a normal chest x-ray\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray.",
+      "a chest x-ray showing pneumonia\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray.",
+      "a chest x-ray showing tuberculosis\nLook at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray."
+    ],
+    "similarity_logit_scale": 10.02104663848877,
+    "head_gap": {
+      "probe_pneumonia_minus_normal_logit": -3.603986978530884,
+      "bias_difference": 0.30332815647125244,
+      "sum_of_embedding_contributions": -3.907315969467163,
+      "largest_absolute_dimensions": [
+        {
+          "dimension_zero_based": 279,
+          "contribution": 0.47121676802635193
+        },
+        {
+          "dimension_zero_based": 358,
+          "contribution": -0.4632781445980072
+        },
+        {
+          "dimension_zero_based": 533,
+          "contribution": 0.4581325948238373
+        },
+        {
+          "dimension_zero_based": 148,
+          "contribution": -0.41715505719184875
+        },
+        {
+          "dimension_zero_based": 682,
+          "contribution": 0.408391535282135
+        }
+      ]
+    },
+    "top_occlusion_regions": {
+      "Image mean": [
+        {
+          "model": "MedSigLIP",
+          "replacement": "Image mean",
+          "row_from_top": 2,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 112,
+          "pixel_x1_exclusive": 112,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.13348078727722168,
+          "normal_score_after_mask": 0.05561192333698273,
+          "margin_drop": 0.04393242299556732
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Image mean",
+          "row_from_top": 4,
+          "column_from_left": 4,
+          "pixel_x0": 336,
+          "pixel_y0": 336,
+          "pixel_x1_exclusive": 448,
+          "pixel_y1_exclusive": 448,
+          "pneumonia_score_after_mask": 0.16958296298980713,
+          "normal_score_after_mask": 0.05083167552947998,
+          "margin_drop": 0.003049999475479126
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Image mean",
+          "row_from_top": 1,
+          "column_from_left": 3,
+          "pixel_x0": 224,
+          "pixel_y0": 0,
+          "pixel_x1_exclusive": 336,
+          "pixel_y1_exclusive": 112,
+          "pneumonia_score_after_mask": 0.1634926050901413,
+          "normal_score_after_mask": 0.04193167760968208,
+          "margin_drop": 0.00024035945534706116
+        }
+      ],
+      "Local blur": [
+        {
+          "model": "MedSigLIP",
+          "replacement": "Local blur",
+          "row_from_top": 2,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 112,
+          "pixel_x1_exclusive": 112,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.1325833797454834,
+          "normal_score_after_mask": 0.05362066999077797,
+          "margin_drop": 0.042838577181100845
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Local blur",
+          "row_from_top": 1,
+          "column_from_left": 3,
+          "pixel_x0": 224,
+          "pixel_y0": 0,
+          "pixel_x1_exclusive": 336,
+          "pixel_y1_exclusive": 112,
+          "pneumonia_score_after_mask": 0.16382600367069244,
+          "normal_score_after_mask": 0.045208584517240524,
+          "margin_drop": 0.003183867782354355
+        },
+        {
+          "model": "MedSigLIP",
+          "replacement": "Local blur",
+          "row_from_top": 2,
+          "column_from_left": 4,
+          "pixel_x0": 336,
+          "pixel_y0": 112,
+          "pixel_x1_exclusive": 448,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.16950339078903198,
+          "normal_score_after_mask": 0.04940507188439369,
+          "margin_drop": 0.001702968031167984
+        }
+      ]
+    }
+  },
+  "MedGemma": {
+    "preprocessing": {
+      "original_size": [
+        512,
+        472
+      ],
+      "original_mode": "RGB",
+      "before_model_resize": [
+        512,
+        472
+      ],
+      "input_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "pixel_min": -1.0,
+      "pixel_max": 0.8509804010391235,
+      "resize": {
+        "height": 896,
+        "width": 896
+      },
+      "channel_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "channel_standard_deviation": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rescale_factor": 0.00392156862745098
+    },
+    "predicted_label": "Normal",
+    "model_score": {
+      "Normal": 0.5087324976921082,
+      "Pneumonia": 0.49126750230789185
+    },
+    "pneumonia_minus_normal_score": -0.01746499538421631,
+    "score_breakdown": {
+      "class_order": [
+        "Normal",
+        "Pneumonia"
+      ],
+      "logits": [
+        0.0172328669577837,
+        -0.017700692638754845
+      ],
+      "softmax_scores": [
+        0.5087324976921082,
+        0.49126750230789185
+      ]
+    },
+    "head_gap": {
+      "probe_pneumonia_minus_normal_logit": -0.034933559596538544,
+      "bias_difference": -0.01815844140946865,
+      "sum_of_embedding_contributions": -0.01677512191236019,
+      "largest_absolute_dimensions": [
+        {
+          "dimension_zero_based": 725,
+          "contribution": 0.006003291346132755
+        },
+        {
+          "dimension_zero_based": 833,
+          "contribution": -0.001914527267217636
+        },
+        {
+          "dimension_zero_based": 518,
+          "contribution": -0.001219285069964826
+        },
+        {
+          "dimension_zero_based": 788,
+          "contribution": 0.0008794044842943549
+        },
+        {
+          "dimension_zero_based": 105,
+          "contribution": -0.000836435123346746
+        }
+      ]
+    },
+    "sum_of_patch_logit_contributions": -0.01677512377500534,
+    "top_occlusion_regions": {
+      "Image mean": [
+        {
+          "model": "MedGemma",
+          "replacement": "Image mean",
+          "row_from_top": 4,
+          "column_from_left": 4,
+          "pixel_x0": 672,
+          "pixel_y0": 672,
+          "pixel_x1_exclusive": 896,
+          "pixel_y1_exclusive": 896,
+          "pneumonia_score_after_mask": 0.49167096614837646,
+          "normal_score_after_mask": 0.5083290934562683,
+          "margin_drop": -0.0008068680763244629
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Image mean",
+          "row_from_top": 4,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 672,
+          "pixel_x1_exclusive": 224,
+          "pixel_y1_exclusive": 896,
+          "pneumonia_score_after_mask": 0.49170371890068054,
+          "normal_score_after_mask": 0.5082962512969971,
+          "margin_drop": -0.0008724629878997803
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Image mean",
+          "row_from_top": 1,
+          "column_from_left": 3,
+          "pixel_x0": 448,
+          "pixel_y0": 0,
+          "pixel_x1_exclusive": 672,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.49170562624931335,
+          "normal_score_after_mask": 0.5082943439483643,
+          "margin_drop": -0.0008762776851654053
+        }
+      ],
+      "Local blur": [
+        {
+          "model": "MedGemma",
+          "replacement": "Local blur",
+          "row_from_top": 4,
+          "column_from_left": 1,
+          "pixel_x0": 0,
+          "pixel_y0": 672,
+          "pixel_x1_exclusive": 224,
+          "pixel_y1_exclusive": 896,
+          "pneumonia_score_after_mask": 0.49037113785743713,
+          "normal_score_after_mask": 0.5096288919448853,
+          "margin_drop": 0.0017927587032318115
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Local blur",
+          "row_from_top": 1,
+          "column_from_left": 4,
+          "pixel_x0": 672,
+          "pixel_y0": 0,
+          "pixel_x1_exclusive": 896,
+          "pixel_y1_exclusive": 224,
+          "pneumonia_score_after_mask": 0.49058693647384644,
+          "normal_score_after_mask": 0.5094130039215088,
+          "margin_drop": 0.001361072063446045
+        },
+        {
+          "model": "MedGemma",
+          "replacement": "Local blur",
+          "row_from_top": 4,
+          "column_from_left": 4,
+          "pixel_x0": 672,
+          "pixel_y0": 672,
+          "pixel_x1_exclusive": 896,
+          "pixel_y1_exclusive": 896,
+          "pneumonia_score_after_mask": 0.4908845126628876,
+          "normal_score_after_mask": 0.50911545753479,
+          "margin_drop": 0.0007659494876861572
+        }
+      ]
+    }
+  }
+}

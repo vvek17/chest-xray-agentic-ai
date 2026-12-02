@@ -1,0 +1,548 @@
+case,file,group_id,reference_label,medsiglip_prediction,medgemma_prediction,truth_table_group,medsiglip_correct,medgemma_correct,agent_answer,direct_answer,direct_answer_correct,human_review_required,review_categories,review_reasons,human_review_completed,additional_analysis_status,analysis_support,analysis_support_result,analysis_evidence,additional_analysis
+1,Test/Normal/Normal_0946.png,G0341,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+2,Test/Normal/Normal_0865.png,G0289,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+3,Test/Normal/Normal_0854.png,G0420,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+4,Test/Normal/Normal_0964.png,G0381,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+5,Test/Normal/Normal_0887.png,G0076,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+6,Test/Normal/Normal_0883.png,G0062,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+7,Test/Normal/Normal_0879.png,G0046,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+8,Test/Normal/Normal_0868.png,G0325,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+9,Test/Normal/Normal_0993.png,G0906,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+10,Test/Normal/Normal_0864.png,G1082,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+11,Test/Normal/Normal_0951.png,G0357,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+12,Test/Normal/Normal_0985.png,G0893,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+13,Test/Normal/Normal_0929.png,G0296,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+14,Test/Normal/Normal_0862.png,G1076,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+15,Test/Normal/Normal_0937.png,G0321,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Lists supportive lower-lobe opacities and opposing signs without choosing a side.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Left Lower Lobe Opacity:** There is a noticeable opacity (whiteness) in the left lower lobe of the lung. This could represent consolidation, which is a hallmark of pneumonia.
+*   **Right Lower Lobe Opacity:** There is a less prominent opacity in the right lower lobe. This could also represent consolidation, but it is less clear than the left lower lobe opacity.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The opacities in the lower lobes are suggestive of consolidation, which is a common finding in pneumonia.
+*   **Opposing Pneumonia:** The X-ray does not show other typical signs of pneumonia, such as air bronchograms (air-filled bronchi visible within"
+16,Test/Normal/Normal_0908.png,G0237,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+17,Test/Normal/Normal_0855.png,G1050,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+18,Test/Normal/Normal_0995.png,G0910,Normal,Normal,Pneumonia,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Discusses pneumonia and non-pneumonia causes without preferring one.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Right Hemithorax Opacity:** There is significant opacity in the right hemithorax, particularly in the lower lung fields. This suggests a possible consolidation or fluid accumulation.
+*   **Possible Pleural Effusion:** The opacity in the right hemithorax could be due to a pleural effusion (fluid in the pleural space).
+*   **Right-Sided Chest Tube:** A chest tube is visible in the right hemithorax, suggesting a prior intervention for a pneumothorax or pleural effusion.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Opacity:** The opacity in the right hemithorax is a key finding. While it could be due to pneumonia, it could also be caused by other conditions such as atelectasis, pulmonary"
+19,Test/Normal/Normal_0967.png,G0410,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+20,Test/Normal/Normal_0878.png,G0043,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+21,Test/Normal/Normal_0880.png,G0050,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+22,Test/Normal/Normal_0919.png,G0275,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+23,Test/Normal/Normal_0941.png,G0330,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+24,Test/Normal/Normal_0960.png,G0377,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope | Shared label support below threshold,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional. | The saved hybrid reliability checks withheld the agreed label.,False,skipped,,,,
+25,Test/Normal/Normal_0931.png,G0307,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+26,Test/Normal/Normal_0876.png,G0025,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+27,Test/Normal/Normal_0948.png,G0351,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+28,Test/Normal/Normal_0974.png,G0425,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+29,Test/Normal/Normal_0907.png,G0229,Normal,Normal,Pneumonia,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Says the absence of consolidation makes pneumonia less likely and reports no focal opacity.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **No Obvious Consolidation:** There is no clear evidence of consolidation (dense, opaque areas) in either lung field.
+*   **No Pleural Effusion:** There is no visible pleural effusion (fluid accumulation in the pleural space).
+*   **No Pneumothorax:** There is no visible pneumothorax (air in the pleural space).
+*   **Normal Lung Volumes:** The lung volumes appear relatively normal.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation is a key finding that makes pneumonia less likely. Pneumonia typically presents with consolidation.
+*   **No Focal Opacities:** There are no focal opacities (areas of increased density) that would suggest a localized"
+30,Test/Normal/Normal_0988.png,G0900,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Gives supportive and opposing explanations for the opacity without a clear preference.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Lung Abnormalities:**
+
+*   **Right Lower Lung Opacity:** There appears to be some increased opacity in the right lower lung field. This could be due to various factors, including atelectasis (lung collapse), consolidation (fluid or inflammatory cells), or scarring.
+*   **Cardiomegaly:** The heart size appears to be slightly enlarged (cardiomegaly).
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The opacity in the right lower lung field could be consistent with pneumonia, especially if it's localized and associated with other signs like consolidation or air bronchograms.
+*   **Opposing Pneumonia:** The opacity could also be due to other causes, such as atelectasis, pleural effusion, or scarring.
+
+**Limitations and Uncertainty:**
+
+*   **Limited Information"
+31,Test/Normal/Normal_0911.png,G0247,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+32,Test/Normal/Normal_0965.png,G0404,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+33,Test/Normal/Normal_0992.png,G0904,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+34,Test/Normal/Normal_0851.png,G1048,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+35,Test/Normal/Normal_0871.png,G0326,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+36,Test/Normal/Normal_0975.png,G0426,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+37,Test/Normal/Normal_0896.png,G0144,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+38,Test/Normal/Normal_0952.png,G0359,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+39,Test/Normal/Normal_0870.png,G0294,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+40,Test/Normal/Normal_0956.png,G0366,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+41,Test/Normal/Normal_0933.png,G0309,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+42,Test/Normal/Normal_0981.png,G0892,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+43,Test/Normal/Normal_0959.png,G0375,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+44,Test/Normal/Normal_0901.png,G0193,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+45,Test/Normal/Normal_0863.png,G1077,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+46,Test/Normal/Normal_0898.png,G0176,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+47,Test/Normal/Normal_0897.png,G0169,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope | Weighted score conflicts with shared label,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional. | The saved hybrid reliability checks withheld the agreed label.,False,skipped,,,,
+48,Test/Normal/Normal_0891.png,G0089,Normal,Normal,Pneumonia,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Describes relatively clear lungs and explicitly says pneumonia is less likely.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears unremarkable.
+*   **Bones:** The ribs and clavicles appear intact.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense, opaque areas) in the lung fields is a key finding that makes pneumonia less likely.
+*   **No Pleural Effusion:** There is no evidence of pleural effusion (fluid in the pleural space surrounding the lungs).
+*   **No"
+49,Test/Normal/Normal_0867.png,G0292,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+50,Test/Normal/Normal_0904.png,G0207,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+51,Test/Normal/Normal_0853.png,G1049,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+52,Test/Normal/Normal_0899.png,G0182,Normal,Normal,Pneumonia,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Lists a potentially supportive opacity and an opposing lack of consolidation without an overall preference.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Lung Abnormalities:**
+
+*   **Right Lung:** There appears to be some increased opacity in the right lung, particularly in the lower lung field. This could be due to various factors, including atelectasis (lung collapse), consolidation (fluid or inflammatory material), or scarring.
+*   **Left Lung:** The left lung appears relatively clear.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Increased opacity in the right lung:** This could be a sign of pneumonia, but it could also be due to other conditions like atelectasis, pulmonary edema, or pleural effusion.
+*   **Absence of consolidation:** The absence of dense consolidation (a solid area of tissue) makes pneumonia less likely, but it doesn't rule it out completely.
+*   **No obvious pleural effusion:** The absence of a significant pleural"
+53,Test/Normal/Normal_0954.png,G0363,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope | Shared label support below threshold,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional. | The saved hybrid reliability checks withheld the agreed label.,False,skipped,,,,
+54,Test/Normal/Normal_0886.png,G0073,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Lists possible supportive right-lung opacity and opposing findings without a clear conclusion.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Right Lung:** There appears to be some increased opacity in the right lung, particularly in the lower lung fields. This could be due to various factors, including atelectasis (lung collapse), consolidation (fluid or inflammatory material filling the air spaces), or scarring.
+*   **Left Lung:** The left lung appears relatively clear, with no obvious consolidation or significant opacities.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The increased opacity in the right lung could be suggestive of pneumonia, especially if it is localized and accompanied by other signs like consolidation or air bronchograms (air-filled bronchi visible within the consolidated area).
+*   **Opposing Pneumonia:** The lack of significant consolidation in the left"
+55,Test/Normal/Normal_0858.png,G1065,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+56,Test/Normal/Normal_0875.png,G0024,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+57,Test/Normal/Normal_0856.png,G1051,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+58,Test/Normal/Normal_0932.png,G0308,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+59,Test/Normal/Normal_0869.png,G0293,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+60,Test/Normal/Normal_0893.png,G0112,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Describes an opacity that could fit pneumonia or several alternatives.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Lung Abnormalities:**
+
+*   **Elevated Right Hemidiaphragm:** The right hemidiaphragm appears elevated, suggesting possible right-sided diaphragmatic paralysis or eventration.
+*   **Right Lower Lung Opacity:** There is an area of increased opacity in the right lower lung field. This could be due to various factors, including atelectasis (lung collapse), consolidation (fluid or inflammatory cells), or a mass.
+*   **Left Lung:** The left lung appears relatively clear, with no obvious consolidation or significant abnormalities.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The opacity in the right lower lung field could be consistent with pneumonia. However, other causes of opacity are also possible.
+*   **Opposing Pneumonia:** The left lung appears clear,"
+61,Test/Normal/Normal_0892.png,G0106,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Describes clear lungs and says lack of consolidation makes pneumonia less likely.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears unremarkable.
+*   **Bones:** The ribs and clavicles appear intact.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense, opaque areas) in the lung fields is a key finding that makes pneumonia less likely.
+*   **No Pleural Effusion:** There is no evidence of pleural effusion (fluid in the pleural space surrounding the lungs).
+*   **No"
+62,Test/Normal/Normal_0874.png,G0021,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+63,Test/Normal/Normal_0888.png,G0083,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Discusses both pneumonia and non-pneumonia causes of left lower lung opacity.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Left Lower Lung Opacity:** There appears to be increased opacity in the left lower lung field. This could be due to various factors, including consolidation (fluid or inflammatory cells filling the air spaces), atelectasis (lung collapse), or pleural effusion (fluid in the pleural space).
+*   **Possible Pleural Effusion:** The opacity in the left lower lung could be due to a small pleural effusion.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The opacity in the left lower lung could be consistent with pneumonia, especially if it is localized and associated with other signs of infection.
+*   **Opposing Pneumonia:** The opacity could be due to other causes, such as atelectasis, pulmonary"
+64,Test/Normal/Normal_0920.png,G0280,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Describes clear lung fields and says the absence of consolidation makes pneumonia less likely.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Lung Abnormalities:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears unremarkable.
+*   **Bones:** The ribs and clavicles appear intact.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense areas of fluid and inflammation) in the lung fields makes pneumonia less likely.
+*   **No Pleural Effusion:** There is no evidence of pleural effusion (fluid accumulation in the pleural space).
+*   **No Pneumothorax:** There is no evidence of pneumothorax (air in"
+65,Test/Normal/Normal_0953.png,G0361,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+66,Test/Normal/Normal_0961.png,G0379,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Finds possible right-lung opacities with several competing causes.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Right Upper Lobe Opacity:** There appears to be an area of increased density (opacity) in the right upper lobe. This could be due to various factors, including consolidation (fluid in the air spaces), atelectasis (lung collapse), or a mass.
+*   **Possible Right Lower Lobe Opacity:** There is a subtle opacity in the right lower lobe. This could be due to consolidation, atelectasis, or other lung pathology.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The opacities in the right upper and lower lobes could be indicative of pneumonia. However, other conditions can cause similar findings.
+*   **Opposing Pneumonia:** The absence of other typical pneumonia"
+67,Test/Normal/Normal_0913.png,G0255,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+68,Test/Normal/Normal_0895.png,G0128,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+69,Test/Normal/Normal_0996.png,G0913,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+70,Test/Normal/Normal_0914.png,G0259,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Describes possible supportive opacity and opposing bilateral effusions without a final preference.,"Based on the chest X-ray provided, here's a description of the visible lung abnormalities and potential findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Bilateral Pleural Effusions:** There are significant opacities in the lower lung fields on both sides, suggesting pleural effusions (fluid accumulation in the pleural space). The right side appears to have a larger effusion.
+*   **Possible Consolidation:** There is some increased opacity in the left lower lung field, which could represent consolidation (fluid or inflammatory material filling the air spaces).
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The increased opacity in the left lower lung field could be consistent with pneumonia.
+*   **Opposing Pneumonia:** The bilateral pleural effusions are not typical of pneumonia. While pneumonia can sometimes cause pleural effusions, they are more commonly associated with other conditions like heart failure or malignancy.
+
+**"
+71,Test/Normal/Normal_0997.png,G0916,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+72,Test/Normal/Normal_0894.png,G0115,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+73,Test/Normal/Normal_0857.png,G0331,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+74,Test/Normal/Normal_0934.png,G0311,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope | Weighted score conflicts with shared label,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional. | The saved hybrid reliability checks withheld the agreed label.,False,skipped,,,,
+75,Test/Normal/Normal_0986.png,G0894,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Describes both lungs as clear and says lack of consolidation makes pneumonia less likely.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Right Lung:** The right lung appears relatively clear. There is no obvious consolidation, pleural effusion, or pneumothorax.
+*   **Left Lung:** The left lung appears clear. There is no obvious consolidation, pleural effusion, or pneumothorax.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense, opaque areas) in either lung is a key finding that makes pneumonia less likely.
+*   **No Pleural Effusion:** The absence of fluid in the pleural space (the space between the lung and the chest wall) is also a positive finding.
+*   **No Pneumothorax:** The absence of air in the pleural space is also a positive finding.
+
+**Limitations and Uncertainty:**
+
+*   **Limited View"
+76,Test/Normal/Normal_0944.png,G0338,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Describes a subtle opacity with several possible causes and ends before settling on a direction.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Cardiomegaly:** The heart appears enlarged, which is evident from the increased prominence of the cardiac silhouette.
+*   **Possible Right Lower Lobe Opacity:** There is a subtle opacity in the right lower lung field. This could be due to various factors, including atelectasis, consolidation, or pleural effusion.
+*   **No Obvious Consolidation:** There is no clear evidence of consolidation (dense, opaque areas) in the lungs.
+*   **No Pleural Effusion:** There is no visible pleural effusion (fluid in the pleural space).
+*   **No Pneumothorax:** There is no visible pneumothorax (air in the pleural space).
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive:** The subtle opacity in the right lower"
+77,Test/Normal/Normal_0921.png,G0282,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+78,Test/Normal/Normal_0861.png,G1072,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+79,Test/Normal/Normal_0885.png,G0072,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+80,Test/Normal/Normal_0922.png,G0285,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+81,Test/Normal/Normal_0890.png,G0087,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Says opacities could fit pneumonia and ends before completing the comparison.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Right Lower Lung Opacity:** There appears to be increased opacity in the right lower lung field. This could be due to various factors, including consolidation (fluid or inflammatory cells filling the air spaces), atelectasis (lung collapse), or pleural effusion (fluid in the pleural space).
+*   **Possible Left Lower Lung Opacity:** There is also some increased opacity in the left lower lung field. This could be due to similar reasons as the right lower lung.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The opacities in the lower lung fields could be consistent with pneumonia, especially if accompanied by other signs such as fever, cough, and shortness of breath.
+*   **Opposing Pneumonia"
+82,Test/Normal/Normal_0872.png,G0002,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+83,Test/Normal/Normal_0859.png,G1068,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+84,Test/Normal/Normal_0873.png,G0017,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+85,Test/Normal/Normal_0945.png,G0339,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+86,Test/Normal/Normal_0943.png,G0332,Normal,Normal,Normal,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+87,Test/Normal/Normal_0947.png,G0345,Normal,Normal,Pneumonia,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Describes a possible focal opacity and negative consolidation findings without settling the cause.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **No Obvious Consolidation:** There is no clear evidence of consolidation, which is a hallmark of pneumonia. The lung fields appear relatively clear.
+*   **Possible Right Lower Lobe Opacity:** There is a subtle opacity in the right lower lung field. This could be due to various factors, including atelectasis (lung collapse), scarring, or a small area of consolidation.
+*   **No Pleural Effusion:** There is no visible pleural effusion (fluid in the pleural space).
+*   **No Pneumothorax:** There is no visible pneumothorax (air in the pleural space).
+
+**Findings that May Support or Oppose Pneumonia:**
+
+*   **Supportive:** The absence of consolidation is a key finding that makes pneumonia less likely.
+*   **Opposing"
+88,Test/Normal/Normal_0950.png,G0355,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+89,Test/Normal/Normal_0900.png,G0183,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+90,Test/Normal/Normal_0902.png,G0200,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+91,Test/Normal/Normal_0906.png,G0221,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+92,Test/Normal/Normal_0909.png,G0241,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+93,Test/Normal/Normal_0949.png,G0354,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+94,Test/Normal/Normal_0917.png,G0272,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+95,Test/Normal/Normal_0912.png,G0253,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+96,Test/Normal/Normal_0918.png,G0274,Normal,Normal,Pneumonia,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Reports clear lung fields and directly says pneumonia is less likely in the absence of consolidation.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears unremarkable.
+*   **Bones:** The ribs and clavicles appear intact.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense, opaque areas) in the lung fields makes pneumonia less likely.
+*   **No Pleural Effusion:** There is no visible pleural effusion (fluid in the pleural space).
+*   **No Pneumothorax:** There is no visible pneumothorax (air in the pleural space)."
+97,Test/Normal/Normal_0884.png,G0063,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+98,Test/Normal/Normal_0881.png,G0061,Normal,Pneumonia,Normal,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Reports clear lung fields and explicitly says pneumonia is less likely.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Lung Abnormalities:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears unremarkable.
+*   **Bones:** The ribs and clavicles appear intact.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense areas of fluid) in the lung fields makes pneumonia less likely.
+*   **No Pleural Effusion:** There is no evidence of pleural effusion (fluid in the space between the lung and the chest wall).
+*   **No Pneumothorax:** There is no evidence of pneumothorax"
+99,Test/Normal/Normal_0930.png,G0303,Normal,Normal,Pneumonia,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports correct answer,Describes clear lungs and explicitly says pneumonia is less likely.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears unremarkable.
+*   **Bones:** The ribs and clavicles appear intact.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense, opaque areas) in the lung fields makes pneumonia less likely.
+*   **No Pleural Effusion:** There is no evidence of pleural effusion (fluid in the pleural space).
+*   **No Pneumothorax:** There is no evidence of pneumothorax (air in the pleural"
+100,Test/Normal/Normal_0978.png,G0427,Normal,Pneumonia,Pneumonia,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+101,Test/Pneumonia/Pneumonia_0934.png,G0715,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+102,Test/Pneumonia/Pneumonia_0865.png,G1132,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+103,Test/Pneumonia/Pneumonia_0909.png,G0514,Pneumonia,Pneumonia,Normal,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Describes a different abnormality and provides no support for either benchmark label.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Right-sided pneumothorax:** There appears to be a significant amount of air in the right pleural space, causing the right lung to collapse. This is evident by the absence of lung markings in the right hemithorax and the presence of a visible pleural line.
+*   **Right-sided subcutaneous emphysema:** There is air present in the subcutaneous tissues of the right chest wall. This is also visible as a hazy area in the right chest wall.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Opposing Pneumonia:** The presence of a pneumothorax is a significant finding that is not typically associated with pneumonia. Pneumonia is an infection of the lung tissue, and while it can cause lung abnormalities, it does not typically"
+104,Test/Pneumonia/Pneumonia_0859.png,G1114,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+105,Test/Pneumonia/Pneumonia_0931.png,G0694,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+106,Test/Pneumonia/Pneumonia_0953.png,G0818,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+107,Test/Pneumonia/Pneumonia_0919.png,G0601,Pneumonia,Normal,Pneumonia,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Calls the potentially supportive opacity non-specific and raises other causes.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Right Lung:** There appears to be some increased opacity in the right lung, particularly in the lower lung fields. This could be due to various factors, including atelectasis (lung collapse), consolidation (fluid or inflammatory material in the air spaces), or scarring.
+*   **Left Lung:** The left lung appears relatively clear, with no obvious consolidation or significant abnormalities.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The increased opacity in the right lung could be suggestive of pneumonia, especially if accompanied by other signs like fever, cough, and shortness of breath. However, it's important to note that this finding is non-specific and could be due to other conditions.
+*   **Opposing Pneum"
+108,Test/Pneumonia/Pneumonia_0867.png,G1136,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+109,Test/Pneumonia/Pneumonia_0905.png,G0507,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+110,Test/Pneumonia/Pneumonia_0996.png,G1020,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+111,Test/Pneumonia/Pneumonia_0992.png,G1012,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+112,Test/Pneumonia/Pneumonia_0978.png,G0956,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+113,Test/Pneumonia/Pneumonia_0952.png,G0804,Pneumonia,Normal,Pneumonia,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Lists a potentially supportive opacity and says other typical findings are absent without a final preference.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Cardiomegaly:** The heart appears enlarged.
+*   **Possible Right Lower Lobe Opacity:** There is a subtle increased density in the right lower lung field, which could represent consolidation or atelectasis.
+*   **No Obvious Pleural Effusion:** There is no clear evidence of fluid accumulation in the pleural space.
+*   **No Obvious Pneumothorax:** There is no visible air collection in the pleural space.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive:** The subtle opacity in the right lower lobe could be consistent with pneumonia.
+*   **Opposing:** The lack of other typical findings such as consolidation, air bronchograms, or pleural effusion makes pneumonia less likely.
+
+**Limitations and Uncertainty:**
+
+*   **Limited"
+114,Test/Pneumonia/Pneumonia_0968.png,G0926,Pneumonia,Normal,Pneumonia,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports wrong answer,Describes clear lungs and explicitly argues pneumonia is less likely.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears unremarkable.
+*   **Bones:** The ribs and clavicles appear intact.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **No Consolidation:** The absence of consolidation (dense, opaque areas) in the lung fields makes pneumonia less likely.
+*   **No Pleural Effusion:** There is no visible pleural effusion (fluid in the pleural space).
+*   **No Pneumothorax:** There is no visible pneumothorax (air in the pleural space)."
+115,Test/Pneumonia/Pneumonia_0887.png,G1186,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+116,Test/Pneumonia/Pneumonia_0918.png,G0568,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+117,Test/Pneumonia/Pneumonia_0886.png,G1185,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+118,Test/Pneumonia/Pneumonia_0914.png,G0536,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+119,Test/Pneumonia/Pneumonia_0985.png,G0978,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+120,Test/Pneumonia/Pneumonia_0960.png,G0861,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+121,Test/Pneumonia/Pneumonia_0995.png,G1017,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+122,Test/Pneumonia/Pneumonia_0943.png,G0770,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+123,Test/Pneumonia/Pneumonia_0907.png,G0510,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+124,Test/Pneumonia/Pneumonia_0868.png,G1142,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+125,Test/Pneumonia/Pneumonia_0916.png,G0553,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+126,Test/Pneumonia/Pneumonia_0983.png,G0972,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+127,Test/Pneumonia/Pneumonia_0862.png,G1127,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+128,Test/Pneumonia/Pneumonia_0947.png,G0790,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+129,Test/Pneumonia/Pneumonia_0857.png,G1105,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+130,Test/Pneumonia/Pneumonia_0961.png,G0865,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+131,Test/Pneumonia/Pneumonia_0999.png,G1029,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+132,Test/Pneumonia/Pneumonia_0870.png,G1144,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+133,Test/Pneumonia/Pneumonia_0991.png,G1007,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+134,Test/Pneumonia/Pneumonia_0871.png,G1146,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+135,Test/Pneumonia/Pneumonia_0988.png,G0998,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+136,Test/Pneumonia/Pneumonia_0938.png,G0733,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+137,Test/Pneumonia/Pneumonia_0990.png,G1002,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+138,Test/Pneumonia/Pneumonia_0927.png,G0666,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+139,Test/Pneumonia/Pneumonia_0997.png,G1023,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+140,Test/Pneumonia/Pneumonia_0900.png,G0478,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+141,Test/Pneumonia/Pneumonia_0899.png,G0476,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+142,Test/Pneumonia/Pneumonia_0963.png,G0879,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+143,Test/Pneumonia/Pneumonia_0910.png,G0524,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+144,Test/Pneumonia/Pneumonia_0982.png,G0965,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+145,Test/Pneumonia/Pneumonia_0883.png,G1181,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+146,Test/Pneumonia/Pneumonia_0921.png,G0606,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+147,Test/Pneumonia/Pneumonia_0852.png,G1094,Pneumonia,Normal,Pneumonia,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Gives both possible supportive signs and opposing findings without a clear preference.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and potential findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Increased Lung Markings:** There appears to be increased prominence of the lung markings, particularly in the upper lung fields. This could indicate mild interstitial thickening or inflammation.
+*   **Possible Opacities:** There are some subtle areas of increased density in the lung fields, particularly in the right upper lobe. These could represent early infiltrates or consolidation.
+*   **Heart Size:** The heart size appears within normal limits.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The increased lung markings and possible opacities in the lung fields could be suggestive of pneumonia. However, these findings are not definitive.
+*   **Opposing Pneumonia:** The absence of a clear consolidation or pleural effusion makes pneumonia less likely.
+
+**Limitations"
+148,Test/Pneumonia/Pneumonia_0965.png,G0885,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+149,Test/Pneumonia/Pneumonia_0979.png,G0958,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+150,Test/Pneumonia/Pneumonia_0970.png,G0929,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+151,Test/Pneumonia/Pneumonia_0980.png,G0959,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+152,Test/Pneumonia/Pneumonia_0994.png,G1016,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+153,Test/Pneumonia/Pneumonia_0973.png,G0943,Pneumonia,Normal,Pneumonia,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports wrong answer,Reports clear lungs and no significant opacities or infiltrates or consolidation.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **No Obvious Consolidation:** There is no clear evidence of consolidation (dense opacities) in either lung field.
+*   **No Pleural Effusion:** There is no visible pleural effusion (fluid in the pleural space).
+*   **No Pneumothorax:** There is no visible pneumothorax (air in the pleural space).
+*   **No Significant Nodules or Masses:** No obvious nodules or masses are visible.
+
+**Findings that May Support or Oppose Pneumonia:**
+
+*   **Lung Fields:** The lung fields appear relatively clear, without significant opacities or infiltrates.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels"
+154,Test/Pneumonia/Pneumonia_0885.png,G1184,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+155,Test/Pneumonia/Pneumonia_0933.png,G0708,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+156,Test/Pneumonia/Pneumonia_0894.png,G0459,Pneumonia,Pneumonia,Normal,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Discusses opacity and several possible causes including edema and ends before a clear direction.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and potential findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Increased Opacity in the Right Lower Lung Field:** There appears to be increased opacity (whiteness) in the right lower lung field. This could be due to various factors, including consolidation (fluid or inflammatory cells filling the air spaces), atelectasis (lung collapse), or edema (fluid accumulation).
+*   **Possible Kerley B Lines:** There are some subtle lines at the lung periphery, particularly in the lower zones. These could represent Kerley B lines, which are indicative of interstitial edema.
+*   **Cardiomegaly:** The heart appears enlarged (cardiomegaly).
+
+**Findings that May Support or Oppose Pneumonia:**
+
+*   **Supportive of Pneumonia:** The increased opacity in the right lower lung field is a key finding that could be consistent"
+157,Test/Pneumonia/Pneumonia_0951.png,G0802,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+158,Test/Pneumonia/Pneumonia_0888.png,G1187,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+159,Test/Pneumonia/Pneumonia_0906.png,G0509,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+160,Test/Pneumonia/Pneumonia_0967.png,G0923,Pneumonia,Normal,Normal,Both wrong and agree,False,False,Uncertain,False,False,True,Outside supported class scope | Shared label support below threshold,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional. | The saved hybrid reliability checks withheld the agreed label.,False,skipped,,,,
+161,Test/Pneumonia/Pneumonia_0998.png,G1026,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+162,Test/Pneumonia/Pneumonia_0851.png,G1090,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+163,Test/Pneumonia/Pneumonia_0884.png,G1182,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+164,Test/Pneumonia/Pneumonia_0915.png,G0551,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+165,Test/Pneumonia/Pneumonia_0873.png,G1154,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+166,Test/Pneumonia/Pneumonia_0937.png,G0731,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+167,Test/Pneumonia/Pneumonia_0864.png,G1129,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+168,Test/Pneumonia/Pneumonia_0987.png,G0996,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+169,Test/Pneumonia/Pneumonia_0889.png,G1189,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+170,Test/Pneumonia/Pneumonia_0935.png,G0718,Pneumonia,Normal,Pneumonia,Only MedGemma correct,False,True,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Normal,Supports wrong answer,Reports clear lungs and explicitly says pneumonia is less likely.,"Based on the provided chest X-ray, here's a description of the visible findings:
+
+**Visible Lung Abnormalities:**
+
+*   **Overall Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.
+*   **No Obvious Consolidation:** There is no evidence of dense opacities that would suggest pneumonia.
+*   **No Pleural Effusion:** There is no visible pleural effusion.
+*   **No Pneumothorax:** There is no visible pneumothorax.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive:** The lungs appear clear, which is generally a good sign.
+*   **Opposing:** The absence of consolidation is a key finding that makes pneumonia less likely.
+
+**Limitations or Uncertainty:**
+
+*   **Limited View:** A single chest X-ray provides a limited view of the lungs. It may not be able to detect subtle"
+171,Test/Pneumonia/Pneumonia_0928.png,G0668,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+172,Test/Pneumonia/Pneumonia_0876.png,G1163,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+173,Test/Pneumonia/Pneumonia_0969.png,G0928,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+174,Test/Pneumonia/Pneumonia_0898.png,G0471,Pneumonia,Pneumonia,Normal,Only MedSigLIP correct,True,False,Uncertain,False,False,True,Models disagreed,MedSigLIP and MedGemma disagree. A human reviewer must make the next decision.,False,finished,Inconclusive,Inconclusive,Lists several possibilities for the right-lung opacity and ends before making a clear comparison.,"Based on the provided chest X-ray, here's a description of the visible lung abnormalities and potential findings related to pneumonia:
+
+**Visible Lung Abnormalities:**
+
+*   **Right Lung Opacity:** There appears to be increased opacity (whiteness) in the right lung, particularly in the lower lung fields. This could indicate consolidation, fluid, or other infiltrates.
+*   **Cardiomegaly:** The heart size appears enlarged (cardiomegaly).
+*   **Possible Right Pleural Effusion:** There might be a small amount of fluid in the right pleural space, which could be seen as a blunting of the costophrenic angle.
+
+**Findings that may support or oppose pneumonia:**
+
+*   **Supportive of Pneumonia:** The right lung opacity is a key finding that could be consistent with pneumonia. Consolidation, which is the filling of air spaces with fluid or inflammatory exudate, is a hallmark of"
+175,Test/Pneumonia/Pneumonia_0941.png,G0766,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+176,Test/Pneumonia/Pneumonia_0920.png,G0602,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+177,Test/Pneumonia/Pneumonia_0957.png,G0856,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+178,Test/Pneumonia/Pneumonia_0939.png,G0734,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+179,Test/Pneumonia/Pneumonia_0892.png,G1194,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+180,Test/Pneumonia/Pneumonia_0913.png,G0534,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+181,Test/Pneumonia/Pneumonia_0853.png,G1096,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+182,Test/Pneumonia/Pneumonia_0944.png,G0773,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+183,Test/Pneumonia/Pneumonia_0897.png,G0463,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+184,Test/Pneumonia/Pneumonia_0890.png,G1190,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+185,Test/Pneumonia/Pneumonia_0881.png,G1177,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+186,Test/Pneumonia/Pneumonia_0858.png,G1111,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+187,Test/Pneumonia/Pneumonia_0976.png,G0950,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+188,Test/Pneumonia/Pneumonia_0989.png,G1000,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+189,Test/Pneumonia/Pneumonia_0986.png,G0979,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+190,Test/Pneumonia/Pneumonia_0911.png,G0525,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+191,Test/Pneumonia/Pneumonia_0856.png,G1101,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+192,Test/Pneumonia/Pneumonia_0958.png,G0858,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+193,Test/Pneumonia/Pneumonia_0924.png,G0642,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+194,Test/Pneumonia/Pneumonia_0882.png,G1180,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+195,Test/Pneumonia/Pneumonia_0903.png,G0501,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+196,Test/Pneumonia/Pneumonia_0855.png,G1099,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+197,Test/Pneumonia/Pneumonia_0981.png,G0961,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+198,Test/Pneumonia/Pneumonia_0948.png,G0795,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+199,Test/Pneumonia/Pneumonia_0971.png,G0931,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,
+200,Test/Pneumonia/Pneumonia_0962.png,G0874,Pneumonia,Pneumonia,Pneumonia,Both correct and agree,True,True,Uncertain,False,False,True,Outside supported class scope,This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.,False,skipped,,,,

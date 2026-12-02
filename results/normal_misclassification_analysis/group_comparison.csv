@@ -1,0 +1,20 @@
+measurement,wrong_median,right_median,wrong_mean,right_mean,p_value,looks_different
+score_pneumonia,0.6869,0.2281,0.6982,0.2299,0.0,True
+age,55.0,46.5,52.25,48.0667,0.2154,False
+width,390.0,371.0,370.45,363.1,0.1712,False
+height,320.0,320.0,321.05,320.0,0.0853,False
+aspect_ratio,1.2188,1.1594,1.1545,1.1347,0.2326,False
+pixels,124800.0,118720.0,118880.0,116192.0,0.1256,False
+brightness,0.5055,0.5092,0.4994,0.508,0.0025,True
+contrast,0.29,0.2899,0.2932,0.2908,0.8976,False
+sharpness,751.4724,782.4872,840.8671,789.8112,0.9133,False
+very_dark_share,0.0456,0.0473,0.0579,0.0499,0.3368,False
+very_bright_share,0.0534,0.0542,0.0531,0.0551,0.2985,False
+padding_share,0.1795,0.1375,0.1332,0.1127,0.1256,False
+closeness_to_training_normal,0.668,0.7502,0.6499,0.7446,0.0048,True
+closeness_to_training_pneumonia,0.5967,0.6107,0.6073,0.6047,0.9447,False
+normal_minus_pneumonia_closeness,0.0706,0.1388,0.0426,0.1399,0.001,True
+closeness_to_nearest_training_picture,0.7496,0.8059,0.7502,0.7924,0.0065,True
+sex is Male,13/20,19/30,,,1.0,False
+view is AP,10/20,11/30,,,0.3927,False
+has support devices,9/20,8/30,,,0.2293,False

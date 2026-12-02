@@ -1,0 +1,8 @@
+{
+  "would pass remaining gates": 94,
+  "scope_was_only_logged_reason": 166,
+  "matched_reference_among_cases_passing_remaining_gates": 66,
+  "legacy binary label disagrees": 30,
+  "legacy binary score below cutoff": 42,
+  "saved hybrid reliability blocks": 5
+}

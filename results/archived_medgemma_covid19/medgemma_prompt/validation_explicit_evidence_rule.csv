@@ -1,0 +1,240 @@
+split,relative_path,actual_label,predicted_label,score_normal,score_covid19,explanation,uncertainty,raw_response,feature_extraction_seconds,inference_seconds
+Validation,Validation/Normal/Normal-1222.png,Normal,Normal,0.9990302324295044,0.0009697520290501416,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.1627756670350209,4.649189624935389
+Validation,Validation/Normal/Normal-3323.png,Normal,Normal,0.9896718263626099,0.010328153148293495,"The lung fields appear relatively clear, with no obvious consolidation or significant opacities. The heart size is within normal limits.",Low,"Findings: The lung fields appear relatively clear, with no obvious consolidation or significant opacities. The heart size is within normal limits.
+Uncertainty: Low
+Class: A",1.1215579169802368,4.13270208297763
+Validation,Validation/Normal/Normal-3210.png,Normal,Normal,0.9986749291419983,0.0013250223128125072,"Clear lung fields with no obvious consolidation, ground-glass opacities, or other significant abnormalities.",Low,"Findings: Clear lung fields with no obvious consolidation, ground-glass opacities, or other significant abnormalities.
+Uncertainty: Low
+A",1.121369709027931,3.758753209025599
+Validation,Validation/Normal/Normal-3387.png,Normal,Normal,0.9820137619972229,0.01798621006309986,The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.2022597499890253,4.107250332948752
+Validation,Validation/Normal/Normal-2633.png,Normal,Normal,0.9976769089698792,0.002323162741959095,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or pleural effusion.,Low,"FINDINGS: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or pleural effusion.
+Uncertainty: Low
+A",1.145175875048153,3.783708957955241
+Validation,Validation/Normal/Normal-3214.png,Normal,Normal,0.9981897473335266,0.0018102108733728528,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.,Low,"FINDINGS: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.
+Uncertainty: Low
+A",1.1899369170423597,3.7939321250887588
+Validation,Validation/Normal/Normal-3272.png,Normal,Normal,0.985042929649353,0.014957086183130741,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal.
+Uncertainty: Low
+Class: A",1.2022348750615492,4.3982338750502095
+Validation,Validation/Normal/Normal-3203.png,Normal,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.
+Uncertainty: Low
+A",1.1944765000371262,4.770688625052571
+Validation,Validation/Normal/Normal-3169.png,Normal,Normal,0.985042929649353,0.014957086183130741,"The lung fields appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal.",Low,"Findings: The lung fields appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal.
+Uncertainty: Low
+Class: A",1.1870196670060977,4.634041166980751
+Validation,Validation/Normal/Normal-2481.png,Normal,Normal,0.9984021782875061,0.0015978454612195492,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"FINDINGS: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.5282024580519646,5.1018870420521125
+Validation,Validation/Normal/Normal-1491.png,Normal,Normal,0.9988304972648621,0.0011695103021338582,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.1139542090240866,4.6120176669210196
+Validation,Validation/Normal/Normal-3312.png,Normal,Normal,0.9971990585327148,0.002800926798954606,The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low",1.3274259999161586,4.013450249913149
+Validation,Validation/Normal/Normal-3316.png,Normal,Normal,0.9867772459983826,0.013222822919487953,The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.25833237497136,4.370269250008278
+Validation,Validation/Normal/Normal-3494.png,Normal,Normal,0.9989012479782104,0.0010987311834469438,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.489757833071053,5.035771124996245
+Validation,Validation/Normal/Normal-1724.png,Normal,Normal,0.998498797416687,0.0015011822106316686,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is within normal limits.",Low,"FINDINGS: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is within normal limits.
+Uncertainty: Low
+A",1.2889930829405785,4.5660926250275224
+Validation,Validation/Normal/Normal-1741.png,Normal,Normal,0.9796676635742188,0.020332355052232742,The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.2137753339484334,4.087791750091128
+Validation,Validation/Normal/Normal-1211.png,Normal,Normal,0.9980732202529907,0.0019267346942797303,"The lungs appear clear with normal vascular markings. No focal consolidation, pleural effusion, or pneumothorax is evident. The heart size is within normal limits.",Low,"FINDINGS: The lungs appear clear with normal vascular markings. No focal consolidation, pleural effusion, or pneumothorax is evident. The heart size is within normal limits.
+Uncertainty: Low
+A",1.256287750089541,4.646708084037527
+Validation,Validation/Normal/Normal-3473.png,Normal,Normal,0.9980732202529907,0.0019267346942797303,"The lungs appear clear with normal vascular markings. No focal consolidation, pleural effusion, or pneumothorax is evident. The heart size is within normal limits.",Low,"FINDINGS: The lungs appear clear with normal vascular markings. No focal consolidation, pleural effusion, or pneumothorax is evident. The heart size is within normal limits.
+Uncertainty: Low
+A",1.2128009999869391,4.627719750045799
+Validation,Validation/Normal/Normal-3076.png,Normal,Normal,0.985042929649353,0.014957086183130741,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is mildly enlarged.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is mildly enlarged.
+Uncertainty: Low
+Class: A",1.2124029169790447,4.504121375037357
+Validation,Validation/Normal/Normal-3262.png,Normal,Normal,0.9988304972648621,0.0011695103021338582,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.
+Uncertainty: Low
+A",1.1715178749291226,4.775124958017841
+Validation,Validation/Normal/Normal-3042.png,Normal,Normal,0.9982993006706238,0.0017007224960252643,"The lungs appear clear with normal vascular markings. No focal consolidation, pleural effusion, or pneumothorax is evident. The heart size is within normal limits.",Low,"FINDINGS: The lungs appear clear with normal vascular markings. No focal consolidation, pleural effusion, or pneumothorax is evident. The heart size is within normal limits.
+Uncertainty: Low
+A",1.2434548750752583,4.639796667033806
+Validation,Validation/Normal/Normal-3217.png,Normal,Normal,0.9875683188438416,0.012431650422513485,"Bilateral lung fields appear relatively clear with no obvious consolidation, pleural effusion, or pneumothorax. The heart size is within normal limits.",Low,"Findings: Bilateral lung fields appear relatively clear with no obvious consolidation, pleural effusion, or pneumothorax. The heart size is within normal limits.
+Uncertainty: Low
+Class: A",1.2237662499537691,4.482200999977067
+Validation,Validation/Normal/Normal-3384.png,Normal,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.
+Uncertainty: Low
+A",1.2288709169952199,4.8118371670134366
+Validation,Validation/Normal/Normal-3138.png,Normal,Normal,0.9980732202529907,0.0019267346942797303,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.,Low,"FINDINGS: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.
+Uncertainty: Low
+A",1.2011926249833778,3.8207155829295516
+Validation,Validation/Normal/Normal-3129.png,Normal,COVID-19,0.42250463366508484,0.5774953961372375,"The left lung shows some hazy opacity, possibly representing consolidation or edema. The right lung appears relatively clear.",Medium,"Findings: The left lung shows some hazy opacity, possibly representing consolidation or edema. The right lung appears relatively clear.
+Uncertainty: Medium
+Class: B",1.2732431660406291,4.099910332937725
+Validation,Validation/Normal/Normal-3430.png,Normal,Normal,0.985042929649353,0.014957086183130741,The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.2526165000163019,4.132361666997895
+Validation,Validation/Normal/Normal-3493.png,Normal,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.2505339999916032,4.710895541938953
+Validation,Validation/Normal/Normal-3431.png,Normal,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.2413728330284357,4.695754749933258
+Validation,Validation/Normal/Normal-3232.png,Normal,Normal,0.9989677667617798,0.001032231142744422,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.2167531250743195,4.687438667053357
+Validation,Validation/Normal/Normal-3249.png,Normal,Normal,0.9859364032745361,0.01406362745910883,The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.2496949170017615,4.125905542052351
+Validation,Validation/Normal/Normal-3479.png,Normal,Normal,0.9989677667617798,0.001032231142744422,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.2624507090076804,4.729832999990322
+Validation,Validation/Normal/Normal-1749.png,Normal,Normal,0.9970190525054932,0.0029810331761837006,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.,Low,"FINDINGS: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.
+Uncertainty: Low
+A",1.309942749910988,3.91275704104919
+Validation,Validation/Normal/Normal-3354.png,Normal,Normal,0.9975274205207825,0.00247262348420918,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or pleural effusion.,Low,"FINDINGS: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or pleural effusion.
+Uncertainty: Low
+A",1.219793500029482,3.8988108329940587
+Validation,Validation/Normal/Normal-3285.png,Normal,Normal,0.9988304972648621,0.0011695103021338582,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.262372083030641,4.78330825001467
+Validation,Validation/Normal/Normal-3126.png,Normal,Normal,0.9984021782875061,0.0015978454612195492,"The lungs appear clear with normal vascular markings. No consolidation, ground-glass opacities, or other significant abnormalities are visible.",Low,"FINDINGS: The lungs appear clear with normal vascular markings. No consolidation, ground-glass opacities, or other significant abnormalities are visible.
+Uncertainty: Low
+A",1.2288345419801772,4.332297250046395
+Validation,Validation/Normal/Normal-2159.png,Normal,Normal,0.9820137619972229,0.01798621006309986,The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is normal. There is a central line visible.,Low,"Findings: The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is normal. There is a central line visible.
+Uncertainty: Low
+Class: A",1.2961385829839855,4.55984395800624
+Validation,Validation/Normal/Normal-3209.png,Normal,Normal,0.997368335723877,0.002631674287840724,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.,Low,"FINDINGS: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or infiltrates.
+Uncertainty: Low
+A",1.2934515409870073,3.9169691669521853
+Validation,Validation/Normal/Normal-3225.png,Normal,Normal,0.5156199336051941,0.4843800961971283,The right lung shows a nodular opacity. The left lung appears relatively clear.,High,"Findings: The right lung shows a nodular opacity. The left lung appears relatively clear.
+Uncertainty: High
+Class: B",1.2938047910574824,3.802494917064905
+Validation,Validation/Normal/Normal-3486.png,Normal,Normal,0.9875683188438416,0.012431650422513485,The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.2889630839927122,4.172164333984256
+Validation,Validation/Normal/Normal-3092.png,Normal,Normal,0.9820137619972229,0.01798621006309986,The lungs appear clear with no obvious consolidation or ground-glass opacities. The heart size is normal.,Low,"Findings: The lungs appear clear with no obvious consolidation or ground-glass opacities. The heart size is normal.
+Uncertainty: Low
+Class: A",1.3022154580103233,4.1937178750522435
+Validation,Validation/Covid-19/sub-S05353_ses-E09993_run-1_bp-chest_vp-ap_cr-corrected.png,COVID-19,Normal,0.9820137619972229,0.01798621006309986,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal.",Low,"FINDINGS: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal.
+Uncertainty: Low
+Class: A",1.290998125099577,4.5701046250760555
+Validation,Validation/Covid-19/sub-S05361_ses-E10001_run-1_bp-chest_vp-ap_cr-corrected.png,COVID-19,Normal,0.9966233968734741,0.003376612439751625,The left lung shows a hazy opacity in the upper lobe. The right lung appears clear.,Medium,"Findings: The left lung shows a hazy opacity in the upper lobe. The right lung appears clear.
+Uncertainty: Medium
+A",1.2690407920163125,3.800245249993168
+Validation,Validation/Covid-19/sub-S05355_ses-E09995_run-1_bp-chest_vp-ap_cr-corrected.png,COVID-19,Normal,0.6370307803153992,0.36296921968460083,The heart size appears enlarged. There is some increased opacity in the right lung field.,High,"Findings: The heart size appears enlarged. There is some increased opacity in the right lung field.
+Uncertainty: High
+Class: B",1.2897820000071079,3.856302374973893
+Validation,Validation/Covid-19/sub-S03257_ses-E06531_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9840936064720154,0.01590639166533947,"The lung fields appear relatively clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is mildly enlarged.",Low,"Findings: The lung fields appear relatively clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is mildly enlarged.
+Uncertainty: Low
+Class: A",1.2805796660250053,4.692855375004001
+Validation,Validation/Covid-19/sub-S03223_ses-E06918_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9966233968734741,0.003376612439751625,"Bilateral patchy opacities, particularly in the right lung. The heart size appears enlarged.",Medium,"Findings: Bilateral patchy opacities, particularly in the right lung. The heart size appears enlarged.
+Uncertainty: Medium
+A",1.2719148750184104,3.85193025006447
+Validation,Validation/Covid-19/sub-S308300_ses-E21283_run-2_bp-chest_vp-ap_cr-corrected.png,COVID-19,Normal,0.9975274205207825,0.00247262348420918,"Bilateral diffuse hazy opacities are present, predominantly in the lung fields.",Medium,"Findings: Bilateral diffuse hazy opacities are present, predominantly in the lung fields.
+Uncertainty: Medium
+A",1.3081700840266421,3.8030610410496593
+Validation,Validation/Covid-19/sub-S05365_ses-E10007_run-1_bp-chest_cr-corrected.png,COVID-19,Normal,0.9950946569442749,0.0049054063856601715,Bilateral hazy opacities in the lower lung fields.,Medium,"Findings: Bilateral hazy opacities in the lower lung fields.
+Uncertainty: Medium
+A",1.7860006659757346,3.9108980420278385
+Validation,Validation/Covid-19/sub-S325057_ses-E50388_run-2_bp-chest_cr-corrected.png,COVID-19,Normal,0.9820137619972229,0.01798621006309986,The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.2630894579924643,4.148056500009261
+Validation,Validation/Covid-19/sub-S308293_ses-E21276_run-1_bp-chest_vp-pa_dx-corrected.png,COVID-19,Normal,0.9990302324295044,0.0009697520290501416,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.3188453329494223,4.798521624994464
+Validation,Validation/Covid-19/sub-S308307_ses-E43963_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9820137619972229,0.01798621006309986,"Lung fields are clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities.",Low,"Findings: Lung fields are clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities.
+Uncertainty: Low
+Class: A",1.2804199999663979,4.102940000011586
+Validation,Validation/Covid-19/sub-S325067_ses-E71295_run-1_bp-chest_vp-pa_dx-corrected.png,COVID-19,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.
+Uncertainty: Low
+A",1.3088379160035402,4.9059768749866635
+Validation,Validation/Covid-19/sub-S03246_ses-E07116_run-1_bp-chest_cr-corrected.png,COVID-19,Normal,0.9953904151916504,0.004609571769833565,"Bilateral patchy opacities, predominantly in the lower lung zones.",Medium,"Findings: Bilateral patchy opacities, predominantly in the lower lung zones.
+Uncertainty: Medium
+A",1.2771950419992208,3.536122667021118
+Validation,Validation/Covid-19/sub-S308258_ses-E30843_run-1_bp-chest_vp-ap_cr-corrected.png,COVID-19,COVID-19,0.4378235340118408,0.562176525592804,Right lung opacity and left pleural effusion.,High,"Findings: Right lung opacity and left pleural effusion.
+Uncertainty: High
+Class: B",1.3203284159535542,3.3137947079958394
+Validation,Validation/Covid-19/sub-S03231_ses-E06383_run-1_bp-chest_cr-corrected.png,COVID-19,Normal,0.9820137619972229,0.01798621006309986,The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",1.2855163750937209,4.179879750008695
+Validation,Validation/Covid-19/sub-S308283_ses-E30515_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9966233968734741,0.003376612439751625,"Bilateral patchy opacities, more prominent in the right upper lobe.",Medium,"Findings: Bilateral patchy opacities, more prominent in the right upper lobe.
+Uncertainty: Medium
+A",1.3046699160477147,3.6142759170616046
+Validation,Validation/Covid-19/sub-S325082_ses-E50437_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.977022647857666,0.022977370768785477,The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is normal.,Low,"Findings: The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is normal.
+Uncertainty: Low
+Class: A",1.2628901250427589,4.1031487920554355
+Validation,Validation/Covid-19/sub-S325037_ses-E50349_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9867772459983826,0.013222822919487953,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or ground-glass opacities.,Low,"Findings: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or ground-glass opacities.
+Uncertainty: Low
+Class: A",1.2759300839388743,4.2714802080299705
+Validation,Validation/Covid-19/sub-S04010_ses-E08916_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9953904151916504,0.004609571769833565,Bilateral lower lung opacities with ground-glass appearance.,Medium,"Findings: Bilateral lower lung opacities with ground-glass appearance.
+Uncertainty: Medium
+A",1.4325652919942513,3.7678312089992687
+Validation,Validation/Covid-19/sub-S03248_ses-E26752_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.8213272920111194,5.832097041071393
+Validation,Validation/Covid-19/sub-S03996_ses-E08157_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9956685304641724,0.004331502597779036,"Bilateral patchy opacities, predominantly in the lower lung fields.",Medium,"Findings: Bilateral patchy opacities, predominantly in the lower lung fields.
+Uncertainty: Medium
+A",1.9670485419919714,4.249924166011624
+Validation,Validation/Covid-19/sub-S325044_ses-E50366_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9986749291419983,0.0013250223128125072,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is normal, and the mediastinal structures are unremarkable.
+Uncertainty: Low
+A",1.3042217079782858,4.988963583018631
+Validation,Validation/Covid-19/sub-S05379_ses-E10022_run-1_bp-chest_cr-corrected.png,COVID-19,Normal,0.9724147915840149,0.027585284784436226,The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is mildly enlarged.,Low,"Findings: The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is mildly enlarged.
+Uncertainty: Low
+Class: A",1.3047152920626104,4.19239829108119
+Validation,Validation/Covid-19/sub-S03239_ses-E07232_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.2408397919498384,4.751358916983008
+Validation,Validation/Covid-19/sub-S308270_ses-E21252_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9968273043632507,0.0031726828310638666,Bilateral patchy opacities in the right upper lung field.,Medium,"Findings: Bilateral patchy opacities in the right upper lung field.
+Uncertainty: Medium
+A",1.2615460839588195,3.441793082980439
+Validation,Validation/Covid-19/sub-S03261_ses-E07045_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.531209409236908,0.4687906503677368,Right lung opacity and haziness.,High,"Findings: Right lung opacity and haziness.
+Uncertainty: High
+Class: B",1.2541118749650195,3.194100541062653
+Validation,Validation/Covid-19/sub-S325046_ses-E50368_run-1_bp-chest_vp-pa_dx-corrected.png,COVID-19,Normal,0.9796676635742188,0.020332355052232742,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is mildly enlarged.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size is mildly enlarged.
+Uncertainty: Low
+Class: A",1.3006439579185098,4.634256083983928
+Validation,Validation/Covid-19/sub-S325033_ses-E50342_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9988304972648621,0.0011695103021338582,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.8955325840506703,6.229766375035979
+Validation,Validation/Covid-19/sub-S325059_ses-E50393_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9988304972648621,0.0011695103021338582,"The lungs appear clear with normal lung markings. No obvious consolidation, ground-glass opacities, or other significant abnormalities are visible.",Low,"Findings: The lungs appear clear with normal lung markings. No obvious consolidation, ground-glass opacities, or other significant abnormalities are visible.
+Uncertainty: Low
+A",1.632265374995768,4.903008625027724
+Validation,Validation/Covid-19/sub-S04003_ses-E26582_run-2_bp-chest_dx-corrected.png,COVID-19,Normal,0.9840936064720154,0.01590639166533947,The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal lung markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",2.0357694580452517,5.2249367920449
+Validation,Validation/Covid-19/sub-S308262_ses-E22481_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9964063763618469,0.0035936026833951473,"Bilateral diffuse hazy opacities, predominantly in the lower lung zones.",Medium,"Findings: Bilateral diffuse hazy opacities, predominantly in the lower lung zones.
+Uncertainty: Medium
+A",2.049076542025432,5.683792249998078
+Validation,Validation/Covid-19/sub-S308305_ses-E21288_run-1_bp-chest_vp-pa_dx-corrected.png,COVID-19,Normal,0.9830850958824158,0.016914915293455124,Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or ground-glass opacities.,Low,"Findings: Clear lung fields with normal heart size and mediastinal contours. No obvious consolidation or ground-glass opacities.
+Uncertainty: Low
+Class: A",1.7896805830532685,12.072172333020717
+Validation,Validation/Covid-19/sub-S308297_ses-E21595_run-1_bp-chest_vp-ap_dx-corrected.png,COVID-19,Normal,0.9964063763618469,0.0035936026833951473,"Bilateral patchy opacities, predominantly in the lower lung fields.",Medium,"Findings: Bilateral patchy opacities, predominantly in the lower lung fields.
+Uncertainty: Medium
+A",1.7680834169732407,6.054099458036944
+Validation,Validation/Covid-19/sub-S04016_ses-E17243_run-2_bp-chest_dx-corrected.png,COVID-19,Normal,0.9987550973892212,0.0012448433553799987,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",2.4537252079462633,6.205606416915543
+Validation,Validation/Covid-19/sub-S04009_ses-E08172_run-1_bp-chest_dx-corrected.png,COVID-19,Normal,0.9976769089698792,0.002323162741959095,"There is increased opacity in the left lung field, particularly in the lower zones.",Medium,"Findings: There is increased opacity in the left lung field, particularly in the lower zones.
+Uncertainty: Medium
+A",1.5543762090383098,4.012530250009149
+Validation,Validation/Covid-19/sub-S03221_ses-E06369_run-1_bp-chest_vp-ap_cr-corrected.png,COVID-19,Normal,0.9859364032745361,0.01406362745910883,The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is within normal limits.,Low,"Findings: The lungs appear relatively clear with no obvious consolidation or significant opacities. The heart size is within normal limits.
+Uncertainty: Low
+Class: A",1.5149552500806749,5.244502916932106
+Validation,Validation/Covid-19/sub-S05406_ses-E10060_run-1_bp-chest_vp-pa_dx-corrected.png,COVID-19,Normal,0.9820137619972229,0.01798621006309986,The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",2.0269237079191953,5.941228584037162
+Validation,Validation/Covid-19/sub-S05372_ses-E10014_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9875683188438416,0.012431650422513485,"Bilateral lower lung opacities, right greater than left.",Medium,"FINDINGS: Bilateral lower lung opacities, right greater than left.
+Uncertainty: Medium
+A",1.7124999170191586,4.2107254170114174
+Validation,Validation/Covid-19/sub-S03255_ses-E06422_run-1_bp-chest_cr-corrected.png,COVID-19,Normal,0.5156199336051941,0.4843800961971283,"Bilateral opacities are present, with more prominent involvement in the left lung. The right lung appears relatively clear.",Medium,"Findings: Bilateral opacities are present, with more prominent involvement in the left lung. The right lung appears relatively clear.
+Uncertainty: Medium
+Class: B",1.6263138330541551,4.771152000059374
+Validation,Validation/Covid-19/sub-S03249_ses-E06411_run-1_bp-chest_vp-ap_cr-corrected.png,COVID-19,Normal,0.9986749291419983,0.0013250223128125072,"The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.",Low,"Findings: The lungs appear clear with no obvious consolidation, ground-glass opacities, or other significant abnormalities. The heart size and mediastinal structures are within normal limits.
+Uncertainty: Low
+A",1.7877525839721784,5.616131458082236
+Validation,Validation/Covid-19/sub-S308260_ses-E25650_run-1_bp-chest_vp-pa_cr-corrected.png,COVID-19,Normal,0.9830850958824158,0.016914915293455124,The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.,Low,"Findings: The lungs appear clear with normal vascular markings. No obvious consolidation or ground-glass opacities are visible.
+Uncertainty: Low
+Class: A",2.035853583016433,5.004837916931137

@@ -1,0 +1,14 @@
+cohort,baseline_model,compared_with,images,baseline_incorrect,baseline_incorrect_fixed,correction_rate,baseline_correct_broken,error_introduction_rate,net_improvement_images,baseline_incorrect_withheld_for_human,baseline_correct_withheld_for_human,both_models_correct,both_models_incorrect
+validation 64,MedSigLIP,"MedGemma's own prediction, not a controller decision",64,9,5,0.5556,2,0.0364,3,0,0,53,4
+validation 64,MedSigLIP,hybrid controller: 3. Equal weight average,64,9,3,0.3333,0,0.0,3,0,0,53,4
+validation 64,MedSigLIP,hybrid controller: 4. Reliability weighted average,64,9,4,0.4444,0,0.0,4,0,0,53,4
+validation 64,MedSigLIP,hybrid controller: 5. Agreement only (abstain on disagreement),64,9,0,0.0,0,0.0,0,5,2,53,4
+validation 64,MedSigLIP,hybrid controller: 6. Full controller (weights + thresholds + contrast),64,9,2,0.2222,0,0.0,2,5,2,53,4
+test 64,MedSigLIP,"MedGemma's own prediction, not a controller decision",64,8,2,0.25,9,0.1607,-7,0,0,47,6
+test 64,MedSigLIP,hybrid controller: 3. Equal weight average,64,8,1,0.125,1,0.0179,0,0,0,47,6
+test 64,MedSigLIP,hybrid controller: 4. Reliability weighted average,64,8,1,0.125,2,0.0357,-1,0,0,47,6
+test 64,MedSigLIP,hybrid controller: 5. Agreement only (abstain on disagreement),64,8,0,0.0,0,0.0,0,2,9,47,6
+test 64,MedSigLIP,hybrid controller: 6. Full controller (weights + thresholds + contrast),64,8,1,0.125,1,0.0179,0,0,4,47,6
+Bangladesh 200 (external),MedSigLIP,"MedGemma's own prediction, not a controller decision",200,84,19,0.2262,10,0.0862,9,0,0,106,65
+Bangladesh 200 (external),MedSigLIP,hybrid without extra analysis (combined score at 0.5),200,84,11,0.131,8,0.069,3,0,0,106,65
+Bangladesh 200 (external),MedSigLIP,"complete agent, current rules",200,84,1,0.0119,1,0.0086,0,17,8,106,65

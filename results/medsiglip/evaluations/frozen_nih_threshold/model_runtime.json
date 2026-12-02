@@ -1,0 +1,5 @@
+{
+  "device": "mps",
+  "medsiglip_revision": null,
+  "medsiglip_dtype": "torch.float16"
+}

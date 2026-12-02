@@ -1,0 +1,128 @@
+{
+  "rule": {
+    "view": "existing",
+    "score": "medgemma_margin",
+    "cutoff": 0.007746921386569738,
+    "normal_correct": 30,
+    "normal_called_pneumonia": 20,
+    "pneumonia_missed": 4,
+    "pneumonia_caught": 46,
+    "specificity": 0.6,
+    "sensitivity": 0.92,
+    "balanced_accuracy": 0.76,
+    "accuracy": 0.76,
+    "roc_auc": 0.8707999999999999
+  },
+  "reference_native_model": "medgemma_margin",
+  "validation_sensitivity_floor_cases": 46,
+  "validation_native_baselines": {
+    "medsiglip_margin": {
+      "normal_correct": 14,
+      "normal_called_pneumonia": 36,
+      "pneumonia_missed": 2,
+      "pneumonia_caught": 48,
+      "specificity": 0.28,
+      "sensitivity": 0.96,
+      "balanced_accuracy": 0.62,
+      "accuracy": 0.62,
+      "roc_auc": 0.7776
+    },
+    "medgemma_margin": {
+      "normal_correct": 21,
+      "normal_called_pneumonia": 29,
+      "pneumonia_missed": 2,
+      "pneumonia_caught": 48,
+      "specificity": 0.42,
+      "sensitivity": 0.96,
+      "balanced_accuracy": 0.69,
+      "accuracy": 0.69,
+      "roc_auc": 0.8707999999999999
+    }
+  },
+  "validation_candidates": [
+    {
+      "view": "existing",
+      "score": "medsiglip_margin",
+      "cutoff": 0.8136401772499084,
+      "normal_correct": 20,
+      "normal_called_pneumonia": 30,
+      "pneumonia_missed": 4,
+      "pneumonia_caught": 46,
+      "specificity": 0.4,
+      "sensitivity": 0.92,
+      "balanced_accuracy": 0.66,
+      "accuracy": 0.66,
+      "roc_auc": 0.7776
+    },
+    {
+      "view": "existing",
+      "score": "medgemma_margin",
+      "cutoff": 0.007746921386569738,
+      "normal_correct": 30,
+      "normal_called_pneumonia": 20,
+      "pneumonia_missed": 4,
+      "pneumonia_caught": 46,
+      "specificity": 0.6,
+      "sensitivity": 0.92,
+      "balanced_accuracy": 0.76,
+      "accuracy": 0.76,
+      "roc_auc": 0.8707999999999999
+    },
+    {
+      "view": "existing",
+      "score": "equal_calibrated",
+      "cutoff": 0.7400888800621033,
+      "normal_correct": 28,
+      "normal_called_pneumonia": 22,
+      "pneumonia_missed": 4,
+      "pneumonia_caught": 46,
+      "specificity": 0.56,
+      "sensitivity": 0.92,
+      "balanced_accuracy": 0.74,
+      "accuracy": 0.74,
+      "roc_auc": 0.8564
+    },
+    {
+      "view": "publisher_crop",
+      "score": "medsiglip_margin",
+      "cutoff": 0.5965059399604797,
+      "normal_correct": 22,
+      "normal_called_pneumonia": 28,
+      "pneumonia_missed": 4,
+      "pneumonia_caught": 46,
+      "specificity": 0.44,
+      "sensitivity": 0.92,
+      "balanced_accuracy": 0.68,
+      "accuracy": 0.68,
+      "roc_auc": 0.7608
+    },
+    {
+      "view": "publisher_crop",
+      "score": "medgemma_margin",
+      "cutoff": 0.007150326855480671,
+      "normal_correct": 28,
+      "normal_called_pneumonia": 22,
+      "pneumonia_missed": 4,
+      "pneumonia_caught": 46,
+      "specificity": 0.56,
+      "sensitivity": 0.92,
+      "balanced_accuracy": 0.74,
+      "accuracy": 0.74,
+      "roc_auc": 0.8468
+    },
+    {
+      "view": "publisher_crop",
+      "score": "equal_calibrated",
+      "cutoff": 0.7095366716384888,
+      "normal_correct": 28,
+      "normal_called_pneumonia": 22,
+      "pneumonia_missed": 4,
+      "pneumonia_caught": 46,
+      "specificity": 0.56,
+      "sensitivity": 0.92,
+      "balanced_accuracy": 0.74,
+      "accuracy": 0.74,
+      "roc_auc": 0.8240000000000001
+    }
+  ]
+}

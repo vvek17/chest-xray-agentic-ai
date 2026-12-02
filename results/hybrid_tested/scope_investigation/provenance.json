@@ -1,0 +1,13 @@
+{
+  "old_four_class_checkpoint": "models/probe_medsiglip-448.pth",
+  "old_four_class_sha256": "b45706d20245fd7f7ae7a105192ff4a70d380e2a63209eae441913d8f7f7a5e2",
+  "old_four_class_contains_activation": false,
+  "same_weight_tensors_as_named_softmax_backup": false,
+  "same_scaler_tensors_as_named_softmax_backup": true,
+  "new_binary_checkpoint": "results/multisource_corrected/multisource_probe.pth",
+  "scope_threshold": 0.2,
+  "downstream_score_threshold": 0.8,
+  "similarity_threshold": 0.43,
+  "bangladesh_results_sha256": "3946466d32fa658f80ceaaffb244bee773835e96711e2550220715a5e66fa608",
+  "device": "mps"
+}

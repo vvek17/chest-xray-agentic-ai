@@ -1,0 +1,9 @@
+{
+  "step": 6,
+  "thresholds_sha256": "4518eb91bb02fa7d84a6aaad13cd00c74115619e6dc1920ece0d2105bf1bf387",
+  "final_manifest_sha256": "d39de4b444df384e0d3365f52613477fce9f8cb86cc70b8578c4823038b6887f",
+  "step1_protocol_sha256": "4c3e525e0342173918bb555267f82a1979525c35bddd5005b04e5b2590a95e17",
+  "validation_report_sha256": "aab041c12ef8ca9ce18d958c0961f6e4e8a0ba403462c65d27fe34bae526483b",
+  "seed": 42,
+  "bootstrap_resamples": 2000
+}

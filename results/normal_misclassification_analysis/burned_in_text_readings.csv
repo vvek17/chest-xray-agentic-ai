@@ -1,0 +1,51 @@
+rank,filename,correct,score_pneumonia,view,age,burned_in_text,says_PORT,bedside_type
+1,patient01291_norm.png,0,0.97,AP,63,PORT AP SEMI-ERECT,1,1
+2,patient01794_norm.png,0,0.9339,AP,29,PORT;SUPINE,1,1
+3,patient00826_norm.png,0,0.9322,AP,57,PORT/SEMI-UP,1,1
+4,patient00270_norm.png,0,0.8611,AP,82,AP PORT SEMI-UPRIGHT,1,1
+5,patient02159_norm.png,0,0.8439,PA,55,,0,0
+6,patient00463_norm.png,0,0.7683,AP,47,UPRIGHT EXPIRATION,0,0
+7,patient01608_norm.png,0,0.7531,AP,49,SEMI-ERECT,0,1
+8,patient02046_norm.png,0,0.7298,AP,51,RT / SUP:AP,0,1
+9,patient00054_norm.png,0,0.7022,PA,63,,0,0
+10,patient00620_norm.png,0,0.6968,PA,57,AP SITTING,0,1
+11,patient01770_norm.png,0,0.6771,PA,55,,0,0
+12,patient01711_norm.png,0,0.6572,PA,23,,0,0
+13,patient01929_norm.png,0,0.6366,PA,56,,0,0
+14,patient02051_norm.png,0,0.618,AP,70,AP UPRIGHT,0,0
+15,patient01224_norm.png,0,0.5851,AP,52,AP UPRIGHT,0,0
+16,patient00900_norm.png,0,0.5592,PA,71,,0,0
+17,patient01232_norm.png,0,0.5275,PA,30,,0,0
+18,patient00217_norm.png,0,0.5087,AP,47,UPRIGHT PORT,1,1
+19,patient00608_norm.png,0,0.5026,PA,28,,0,0
+20,patient01825_norm.png,0,0.5001,PA,60,1 OF 2,0,0
+21,patient01601_norm.png,1,0.437,AP,40,AP PORT SUPINE,1,1
+22,patient01550_norm.png,1,0.4359,AP,72,AP PORT UPRIGHT,1,1
+23,patient01617_norm.png,1,0.4205,PA,50,,0,0
+24,patient01839_norm.png,1,0.4198,PA,47,,0,0
+25,patient00023_norm.png,1,0.3754,PA,63,,0,0
+26,patient01602_norm.png,1,0.3626,AP,44,(unclear),0,0
+27,patient02263_norm.png,1,0.3581,PA,45,,0,0
+28,patient01094_norm.png,1,0.3512,PA,68,,0,0
+29,patient00882_norm.png,1,0.3202,AP,47,UPRIGHT AP,0,0
+30,patient01994_norm.png,1,0.2663,PA,35,,0,0
+31,patient00203_norm.png,1,0.2651,PA,28,,0,0
+32,patient00812_norm.png,1,0.2525,PA,36,,0,0
+33,patient01307_norm.png,1,0.2423,PA,48,,0,0
+34,patient00432_norm.png,1,0.2408,PA,68,,0,0
+35,patient00777_norm.png,1,0.2324,AP,69,UPRIGHT ... PORT,1,1
+36,patient02043_norm.png,1,0.2239,PA,63,,0,0
+37,patient01182_norm.png,1,0.2127,AP,33,SUPINE POR(T),1,1
+38,patient00901_norm.png,1,0.2103,PA,29,,0,0
+39,patient02220_norm.png,1,0.172,PA,70,,0,0
+40,patient01120_norm.png,1,0.1683,PA,47,,0,0
+41,patient00493_norm.png,1,0.145,PA,31,,0,0
+42,patient00043_norm.png,1,0.1352,PA,38,,0,0
+43,patient00841_norm.png,1,0.1291,PA,43,,0,0
+44,patient01802_norm.png,1,0.112,AP,55,UPRIGHT,0,0
+45,patient00234_norm.png,1,0.101,AP,20,UPRIGHT PORT,1,1
+46,patient02018_norm.png,1,0.0964,AP,41,UPRIGHT,0,0
+47,patient00168_norm.png,1,0.0828,PA,31,,0,0
+48,patient02390_norm.png,1,0.0652,AP,84,SEMI-UPRIGHT,0,1
+49,patient00859_norm.png,1,0.0447,PA,51,,0,0
+50,patient01863_norm.png,1,0.0172,AP,46,,0,0

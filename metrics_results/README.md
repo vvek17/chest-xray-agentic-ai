@@ -1,42 +1,22 @@
-# Metrics results — senior review guide
+# Saved MedSigLIP results
 
-Saved experiment artifacts published on November 10, 2026. Start here when reviewing the project. These are snapshots of existing runs; publishing them does not rerun training or evaluation. Metric values are preserved. Absolute workspace paths in text exports have been made relative.
+## Internal data
 
-## What to review first
+The standalone probe comparison keeps the original validation and test metrics, per-class results, confusion matrices, and learning curves.
 
-| Priority | Evidence | What to check |
-|---|---|---|
-| 1 | [Classifier comparison CSV](evaluations/softmax_vs_sigmoid_metrics.csv) | Compare validation versus test accuracy, macro F1, AUC and loss separately for 2-class and 4-class tasks. Check sigmoid versus softmax. |
-| 2 | [Fresh MedGemma summary CSV](medgemma_fresh_summary.csv), [full report](evaluations/medgemma_fresh_20_40_70/report.md) | Completed standalone few-shot evaluation: 127/140 test predictions correct (90.71%). Pneumonia sensitivity is 90%; specificity is 91.43%. Review 7 missed pneumonia cases and 6 false positives. |
-| 3 | [Fresh test predictions](evaluations/medgemma_fresh_20_40_70/test_predictions.csv), [confusion matrix](evaluations/medgemma_fresh_20_40_70/test_confusion.png) | Inspect incorrect answers, raw responses and label parsing. Check sample counts and class balance. |
-| 4 | [Prompt run logs](prompt_run_logs/), [earlier prompt CSV logs](evaluations/prompt_logs/) | Compare prompt wording, model response, classifier hints, timing and “Needs review” decisions. These small exploratory runs do not establish final test performance. Files ending in `previous_v1` are historical versions. |
-| 5 | [NIH final evaluation JSON](evaluations/frozen_nih_threshold/step6_final_test.json), [NIH metric CSV](evaluations/nih_external_metrics.csv) | Review performance on external data. Frozen NIH methods achieve sensitivity 92–94% but specificity only 22%; the greedy baseline has 72% accuracy. Check thresholds, confidence intervals and false positives. These configurations differ from the classifier CSV and fresh standalone evaluation. |
-| 6 | [Earlier combined comparison](evaluations/prompt_pipeline_combined_vs_medgemma.csv), [combined metrics](evaluations/combined_model_metrics.csv) | Check the `unseen only` subsets and overlap concerns before interpreting the very high combined-model results. This earlier combined classifier is separate from the newer dual-backbone experiment. |
+- [Probe metrics CSV](evaluations/softmax_vs_sigmoid_metrics.csv) and [full report](evaluations/softmax_vs_sigmoid_full.json)
+- [Four-class learning curves](evaluations/curves_4class_softmax_vs_sigmoid.png) and [confusion matrices](evaluations/confusion_4class_softmax_vs_sigmoid.png)
+- [Two-class learning curves](evaluations/curves_2class_softmax_vs_sigmoid.png) and [confusion matrices](evaluations/confusion_2class_softmax_vs_sigmoid.png)
+- [Dataset and metrics](medsiglip_dataset_and_metrics.csv), [full probe metrics](medsiglip_probe_full_metrics.csv), and [results summary](medsiglip_results.csv)
 
-## Curve images
+Historical four-class test results on 2,791 images were 95.63% overall for the softmax probe, 84.9% for k-NN, and 48.6% for zero-shot text matching. The softmax probe had reported class accuracies of 93.6% for Covid-19, 92.1% for Normal, 98.1% for Pneumonia, and 98.7% for Tuberculosis. The two-class softmax probe achieved 98.35% on 1,393 test images.
 
-Open the images directly or expand them on GitHub. Compare training and validation trends for divergence, late degradation and the selected epoch. Use the CSVs for exact held-out metrics; curves alone do not establish generalization.
+## External NIH data
 
-### Four-class softmax versus sigmoid
+- [Standalone probe metrics](evaluations/nih_external_metrics.csv) and [per-image probe predictions](evaluations/nih_external_predictions.csv)
+- Frozen zero-shot scoring with a development cutoff. [Development AUC](evaluations/frozen_nih_threshold/step2_dev_auc.json), [validation report](evaluations/frozen_nih_threshold/step4_validation.json), and [final report](evaluations/frozen_nih_threshold/step6_final_test.json)
+- [Additional standalone score extracts](evaluations/medsiglip_saved_scores/), including a 40-image NIH text-matching subset, internal reference scores, binary probe scores, and upload check traces
 
-![Four-class curves](evaluations/curves_4class_softmax_vs_sigmoid.png)
+The frozen NIH final result was 57% accuracy, 92% sensitivity, 22% specificity, and 0.7554 AUC on 200 images. In one separately documented outside-image spot check, the probe scored a pneumonia X-ray as Normal at 47%. In a second spot check, it scored an older child's standing pneumonia X-ray as Tuberculosis at 81%. These individual observations illustrate the external-data limitation.
 
-[Four-class confusion matrices](evaluations/confusion_4class_softmax_vs_sigmoid.png)
-
-### Normal versus Pneumonia softmax versus sigmoid
-
-![Two-class curves](evaluations/curves_2class_softmax_vs_sigmoid.png)
-
-[Two-class confusion matrices](evaluations/confusion_2class_softmax_vs_sigmoid.png)
-
-### Earlier combined classifier
-
-![Combined classifier curves](evaluations/curves_combined_model.png)
-
-[Combined confusion matrix](evaluations/confusion_combined_model.png)
-
-### Fresh standalone MedGemma test
-
-![Fresh MedGemma test confusion matrix](evaluations/medgemma_fresh_20_40_70/test_confusion.png)
-
-Label-only MedGemma answers do not support ROC-AUC, probability calibration or training-loss curves. [NIH development ROC figures](evaluations/frozen_nih_threshold/figures/) belong to a separate score-based protocol and development split.
+The cleanup retained the recorded MedSigLIP values and refreshed the checksums for the filtered files. [Artifact index](artifact_index.csv)

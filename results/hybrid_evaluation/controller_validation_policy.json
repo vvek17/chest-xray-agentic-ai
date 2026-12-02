@@ -1,0 +1,36 @@
+{
+  "model_order": [
+    "MedSigLIP",
+    "MedGemma"
+  ],
+  "seed": 42,
+  "weights": [
+    0.4022068860747261,
+    0.5977931139252738
+  ],
+  "validation_oof_brier": [
+    0.10439582675966005,
+    0.07023955181499157
+  ],
+  "minimum_contrast": 0.28627450980392155,
+  "validation_coverage_target": 0.8,
+  "selection": "Minimize error rate among answered validation cases with at least 80% coverage. Break ties by more answers and then lower thresholds. If none meet 80%, maximize coverage first.",
+  "calibration": [
+    {
+      "center": 0.09769811725709587,
+      "scale": 3.04728548208442,
+      "slope": 2.183699044204816,
+      "intercept": 0.036515985389662844
+    },
+    {
+      "center": -0.0034367989992460934,
+      "scale": 0.028586674479675566,
+      "slope": 2.6549129917930245,
+      "intercept": 0.2505233644909035
+    }
+  ],
+  "agreement_threshold": 0.6,
+  "disagreement_threshold": 0.6,
+  "validation_coverage": 0.890625,
+  "validation_answered_errors": 2
+}

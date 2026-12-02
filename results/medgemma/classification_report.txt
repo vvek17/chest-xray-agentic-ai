@@ -1,0 +1,35 @@
+Training
+              precision    recall  f1-score   support
+
+      Normal       1.00      0.95      0.97        20
+   Pneumonia       0.95      1.00      0.98        20
+
+    accuracy                           0.97        40
+   macro avg       0.98      0.97      0.97        40
+weighted avg       0.98      0.97      0.97        40
+
+Confusion matrix (Normal, Pneumonia): [[19, 1], [0, 20]]
+
+Validation
+              precision    recall  f1-score   support
+
+      Normal       0.91      1.00      0.95        40
+   Pneumonia       1.00      0.90      0.95        40
+
+    accuracy                           0.95        80
+   macro avg       0.95      0.95      0.95        80
+weighted avg       0.95      0.95      0.95        80
+
+Confusion matrix (Normal, Pneumonia): [[40, 0], [4, 36]]
+
+Testing
+              precision    recall  f1-score   support
+
+      Normal       0.96      0.93      0.94        70
+   Pneumonia       0.93      0.96      0.94        70
+
+    accuracy                           0.94       140
+   macro avg       0.94      0.94      0.94       140
+weighted avg       0.94      0.94      0.94       140
+
+Confusion matrix (Normal, Pneumonia): [[65, 5], [3, 67]]

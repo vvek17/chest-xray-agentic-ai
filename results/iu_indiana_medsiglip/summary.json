@@ -1,0 +1,40 @@
+{
+  "medsiglip_editable_guidance": {
+    "correct": 32,
+    "total": 80,
+    "accuracy": 0.4,
+    "counts_by_actual_label": {
+      "Normal": {
+        "Normal": 31,
+        "Covid-19": 5,
+        "Tuberculosis": 4
+      },
+      "Pneumonia": {
+        "Covid-19": 15,
+        "Normal": 5,
+        "Tuberculosis": 19,
+        "Pneumonia": 1
+      }
+    },
+    "out_of_scope_predictions": 43
+  },
+  "medsiglip_four_descriptions": {
+    "correct": 33,
+    "total": 80,
+    "accuracy": 0.4125,
+    "counts_by_actual_label": {
+      "Normal": {
+        "Normal": 32,
+        "Covid-19": 5,
+        "Tuberculosis": 3
+      },
+      "Pneumonia": {
+        "Covid-19": 15,
+        "Normal": 6,
+        "Tuberculosis": 18,
+        "Pneumonia": 1
+      }
+    },
+    "out_of_scope_predictions": 41
+  }
+}

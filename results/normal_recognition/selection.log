@@ -1,0 +1,5 @@
+Indexed 5000/19996 distinct prior files.
+Indexed 10000/19996 distinct prior files.
+Indexed 15000/19996 distinct prior files.
+Indexed 19996/19996 distinct prior files.
+Verified both samples: {'validation/Normal': 50, 'validation/Pneumonia': 50, 'holdout/Normal': 50, 'holdout/Pneumonia': 50}

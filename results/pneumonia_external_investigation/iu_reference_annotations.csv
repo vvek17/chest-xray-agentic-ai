@@ -1,0 +1,21 @@
+image,study_uid,side,lobe,opacity,consolidation,airspace_disease,patchy,focal,severity_terms,report_emphasizes_lateral_view
+CXR1777_IM-0509-1001.png,CXR1777,right,upper lobe,True,False,False,True,False,,False
+CXR1226_IM-0150-1001.png,CXR1226,right,lower lobe,False,True,False,False,True,,False
+CXR2859_IM-1266-1001.png,CXR2859,left,upper lobe,True,False,False,False,False,,False
+CXR268_IM-1153-1001.png,CXR268,right,upper lobe,True,False,False,False,False,,False
+CXR2547_IM-1055-4004.png,CXR2547,right,lower lobe,True,True,True,False,False,mild,False
+CXR2111_IM-0741-1001.png,CXR2111,right,lower lobe,False,False,True,True,False,,True
+CXR1728_IM-0479-1001.png,CXR1728,right,upper lobe,True,False,False,False,True,,False
+CXR1699_IM-0459-2001.png,CXR1699,left,lower lobe,False,True,False,False,True,,True
+CXR3740_IM-1868-1001.png,CXR3740,right,lower lobe,True,False,False,False,False,,False
+CXR818_IM-2349-1001.png,CXR818,right,upper lobe,False,True,False,False,True,,False
+CXR1157_IM-0106-1001.png,CXR1157,left,upper lobe,True,False,False,False,False,,False
+CXR1353_IM-0230-1001.png,CXR1353,,,False,True,True,False,True,,False
+CXR3968_IM-2029-1001.png,CXR3968,left,lower lobe,False,False,False,False,False,,False
+CXR945_IM-2440-1001.png,CXR945,,,True,True,False,False,True,,False
+CXR2812_IM-1239-1001.png,CXR2812,right,lower lobe,False,False,False,True,False,,False
+CXR3064_IM-1428-1001.png,CXR3064,right,lower lobe,False,False,True,True,False,,False
+CXR3824_IM-1931-1001.png,CXR3824,,,True,False,False,True,False,,False
+CXR808_IM-2341-1001.png,CXR808,left,lower lobe,False,False,True,False,False,,False
+CXR3895_IM-1977-1001.png,CXR3895,left,lower lobe,True,False,False,False,False,,False
+CXR3069_IM-1432-1001.png,CXR3069,right,upper lobe,False,False,True,False,False,,False

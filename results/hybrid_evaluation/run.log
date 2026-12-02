@@ -1,0 +1,22 @@
+validation 64 {('Guangzhou', 'Normal'): 12, ('Guangzhou', 'Pneumonia'): 12, ('NIH', 'Normal'): 20, ('NIH', 'Pneumonia'): 20}
+test 64 {('Guangzhou', 'Normal'): 12, ('Guangzhou', 'Pneumonia'): 12, ('NIH', 'Normal'): 20, ('NIH', 'Pneumonia'): 20}
+Loading google/medsiglip-448 and the linear probe multisource_probe.pth ...
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   8%|▊         | 74/888 [00:00<00:01, 617.16it/s]Loading weights:  19%|█▉        | 170/888 [00:00<00:00, 762.94it/s]Loading weights:  28%|██▊       | 247/888 [00:00<00:00, 744.51it/s]Loading weights:  36%|███▋      | 322/888 [00:00<00:00, 660.74it/s]Loading weights:  44%|████▍     | 390/888 [00:00<00:00, 543.61it/s]Loading weights:  50%|█████     | 448/888 [00:00<00:00, 531.81it/s]Loading weights:  57%|█████▋    | 503/888 [00:00<00:00, 505.38it/s]Loading weights:  62%|██████▎   | 555/888 [00:01<00:00, 482.37it/s]Loading weights:  68%|██████▊   | 604/888 [00:01<00:00, 483.41it/s]Loading weights:  74%|███████▍  | 657/888 [00:01<00:00, 484.14it/s]Loading weights:  80%|███████▉  | 706/888 [00:01<00:00, 414.69it/s]Loading weights:  87%|████████▋ | 769/888 [00:01<00:00, 437.88it/s]Loading weights:  94%|█████████▍| 833/888 [00:01<00:00, 461.63it/s]Loading weights:  99%|█████████▉| 881/888 [00:01<00:00, 462.62it/s]Loading weights: 100%|██████████| 888/888 [00:01<00:00, 506.85it/s]
+validation: 10/64 embeddings
+validation: 20/64 embeddings
+validation: 30/64 embeddings
+validation: 40/64 embeddings
+validation: 50/64 embeddings
+validation: 60/64 embeddings
+validation: 64/64 embeddings
+validation standalone {'MedSigLIP': 0.859375, 'MedGemma': 0.90625}
+test: 10/64 embeddings
+test: 20/64 embeddings
+test: 30/64 embeddings
+test: 40/64 embeddings
+test: 50/64 embeddings
+test: 60/64 embeddings
+test: 64/64 embeddings
+test standalone {'MedSigLIP': 0.875, 'MedGemma': 0.765625}

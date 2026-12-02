@@ -1,0 +1,20 @@
+{
+  "dataset": "IU_Indiana",
+  "manifest_sha256": "5f90f9d2418f203d31e71024b82c5b2197e28d21a226f05cf9aa031f51b02eb2",
+  "checkpoint_sha256": {
+    "MedSigLIP": "b45706d20245fd7f7ae7a105192ff4a70d380e2a63209eae441913d8f7f7a5e2"
+  },
+  "frontend_sha256": {
+    "frontend/app.py": "f2bb0392089de6b88821034407909dab46b8ae079bdfd96bbbe73cdaf518eab5",
+    "frontend/prompt_classifiers.py": "6e9906d5e1c6181b3f00d4114f5584c80b45a7a1467bb0916c74fbfdbd043dd4"
+  },
+  "medsiglip_editable_guidance": "Look at both lungs for clarity, symmetry, and visible opacities. Base the answer only on what is visible in the chest X-ray.",
+  "medsiglip_four_descriptions": {
+    "Covid-19": "a chest X-ray showing COVID-19 pneumonia",
+    "Normal": "a normal chest X-ray",
+    "Pneumonia": "a chest X-ray showing pneumonia",
+    "Tuberculosis": "a chest X-ray showing tuberculosis"
+  },
+  "class_rule": "Exact label match; MedSigLIP's COVID-19 and Tuberculosis predictions count as errors.",
+  "model_rule": "Only the MedSigLIP button was run. Its output combines the saved four-class head and prompt scores."
+}

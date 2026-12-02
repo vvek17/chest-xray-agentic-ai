@@ -1,0 +1,55 @@
+{
+  "stage": "Step 4 checkpoint",
+  "split": "validation",
+  "seed": 42,
+  "bootstrap_resamples": 2000,
+  "methods": {
+    "MedSigLIP": {
+      "n": 200,
+      "counts": {
+        "TP": 75,
+        "FN": 25,
+        "TN": 61,
+        "FP": 39
+      },
+      "matrix_order": [
+        "Normal",
+        "Pneumonia"
+      ],
+      "confusion_matrix": [
+        [
+          61,
+          39
+        ],
+        [
+          25,
+          75
+        ]
+      ],
+      "sensitivity": 0.75,
+      "sensitivity_ci95": [
+        0.656955364519384,
+        0.8245478863771232
+      ],
+      "specificity": 0.61,
+      "specificity_ci95": [
+        0.5120301704584073,
+        0.6998312599360558
+      ],
+      "accuracy": 0.68,
+      "Other": 0,
+      "threshold": -0.1631323341280222,
+      "auc": 0.7385999999999999,
+      "auc_ci95": [
+        0.6662,
+        0.80511
+      ]
+    }
+  },
+  "thresholds_sha256": "4518eb91bb02fa7d84a6aaad13cd00c74115619e6dc1920ece0d2105bf1bf387",
+  "validation_scores_sha256": "2f29fb7d7cb316c80edd16f86b58208f97d3718f648d51f8cffb3fa9f1b88b3d",
+  "predictions_sha256": "9724ac42367f63b27fe3e54e52413ab11432f9f412226d90b4e1681fa1b1cf63",
+  "nonfinite_scores": 0,
+  "final_test_inference": false,
+  "retuning": false
+}

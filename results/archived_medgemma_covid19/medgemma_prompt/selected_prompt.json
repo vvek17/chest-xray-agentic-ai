@@ -1,0 +1,174 @@
+{
+  "name": "feature_guided",
+  "prompt": "Review this chest X-ray for a research classification.\nExamine both lung fields for clarity, symmetry, and visible abnormalities.\nLook for ground-glass-like haziness, bilateral and peripheral opacities,\npatchy consolidation, lower-lung involvement, and abnormal lung markings.\nConsider the visible findings before choosing Normal or COVID-19.\nDo not guess patient history or invent findings. If a feature cannot be\njudged on this X-ray, say so. These features alone cannot identify the virus.\nReport Low, Medium, or High uncertainty about the forced choice.\nUse exactly two short lines, with at most 18 words of explanation:\nFindings: <brief explanation based on the image>\nUncertainty: <Low, Medium, or High>\nAfter those lines, you will choose a class in a separate field.\nClass codes: A = Normal, B = COVID-19.",
+  "rule": "Highest validation macro F1; lower validation loss breaks ties.",
+  "validation_metrics": {
+    "feature_guided": {
+      "accuracy": 0.675,
+      "loss": 1.2764771326686353,
+      "image_count": 80,
+      "confusion_matrix": [
+        [
+          37,
+          3
+        ],
+        [
+          23,
+          17
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.6166666666666667,
+          "recall_sensitivity": 0.925,
+          "specificity": 0.425,
+          "f1_score": 0.74,
+          "roc_auc": 0.7684374999999999,
+          "support": 40,
+          "tp": 37,
+          "tn": 17,
+          "fp": 23,
+          "fn": 3
+        },
+        "COVID-19": {
+          "precision": 0.85,
+          "recall_sensitivity": 0.425,
+          "specificity": 0.925,
+          "f1_score": 0.5666666666666667,
+          "roc_auc": 0.7684375,
+          "support": 40,
+          "tp": 17,
+          "tn": 37,
+          "fp": 3,
+          "fn": 23
+        }
+      },
+      "macro_average": {
+        "precision": 0.7333333333333334,
+        "recall_sensitivity": 0.675,
+        "specificity": 0.675,
+        "f1_score": 0.6533333333333333,
+        "roc_auc": 0.7684374999999999
+      },
+      "weighted_average": {
+        "precision": 0.7333333333333334,
+        "recall_sensitivity": 0.675,
+        "specificity": 0.675,
+        "f1_score": 0.6533333333333333,
+        "roc_auc": 0.7684374999999999
+      },
+      "classification_report": {
+        "Normal": {
+          "precision": 0.6166666666666667,
+          "recall": 0.925,
+          "f1-score": 0.74,
+          "support": 40.0
+        },
+        "COVID-19": {
+          "precision": 0.85,
+          "recall": 0.425,
+          "f1-score": 0.5666666666666667,
+          "support": 40.0
+        },
+        "accuracy": 0.675,
+        "macro avg": {
+          "precision": 0.7333333333333334,
+          "recall": 0.675,
+          "f1-score": 0.6533333333333333,
+          "support": 80.0
+        },
+        "weighted avg": {
+          "precision": 0.7333333333333334,
+          "recall": 0.675,
+          "f1-score": 0.6533333333333333,
+          "support": 80.0
+        }
+      }
+    },
+    "explicit_evidence_rule": {
+      "accuracy": 0.5,
+      "loss": 2.4215135121542866,
+      "image_count": 80,
+      "confusion_matrix": [
+        [
+          39,
+          1
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.5,
+          "recall_sensitivity": 0.975,
+          "specificity": 0.025,
+          "f1_score": 0.6610169491525424,
+          "roc_auc": 0.6425,
+          "support": 40,
+          "tp": 39,
+          "tn": 1,
+          "fp": 39,
+          "fn": 1
+        },
+        "COVID-19": {
+          "precision": 0.5,
+          "recall_sensitivity": 0.025,
+          "specificity": 0.975,
+          "f1_score": 0.047619047619047616,
+          "roc_auc": 0.6425,
+          "support": 40,
+          "tp": 1,
+          "tn": 39,
+          "fp": 1,
+          "fn": 39
+        }
+      },
+      "macro_average": {
+        "precision": 0.5,
+        "recall_sensitivity": 0.5,
+        "specificity": 0.5,
+        "f1_score": 0.35431799838579503,
+        "roc_auc": 0.6425
+      },
+      "weighted_average": {
+        "precision": 0.5,
+        "recall_sensitivity": 0.5,
+        "specificity": 0.5,
+        "f1_score": 0.35431799838579503,
+        "roc_auc": 0.6425
+      },
+      "classification_report": {
+        "Normal": {
+          "precision": 0.5,
+          "recall": 0.975,
+          "f1-score": 0.6610169491525424,
+          "support": 40.0
+        },
+        "COVID-19": {
+          "precision": 0.5,
+          "recall": 0.025,
+          "f1-score": 0.047619047619047616,
+          "support": 40.0
+        },
+        "accuracy": 0.5,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.35431799838579503,
+          "support": 80.0
+        },
+        "weighted avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.35431799838579503,
+          "support": 80.0
+        }
+      }
+    }
+  },
+  "split_sha256": "5de8d840b6e15453150c27fe80a69177d37d88f3035d599e6d44e60ae1bf197f",
+  "scorer_sha256": "57ab38ff30580cc7b1f08ce2d3fd09b5a34ed53b08ce9b8710c237b5ce73f0d2",
+  "validation_sha256": "b0cb501ac35e58765f26fa0bc4679f54a295aa29cf9f9a7dbc57d8c7e32ace24"
+}

@@ -1,0 +1,34 @@
+{
+  "MedSigLIP": {
+    "Normal": {
+      "count": 23,
+      "mean_brightness": 0.28633980193863745,
+      "brightness_contrast": 0.2323925741340803,
+      "visible_column_fraction": 0.7413496376811594,
+      "edge_strength": 0.009776964014315086
+    },
+    "Pneumonia": {
+      "count": 77,
+      "mean_brightness": 0.28767681025065384,
+      "brightness_contrast": 0.23384440041981736,
+      "visible_column_fraction": 0.7563041125541127,
+      "edge_strength": 0.007336076953774923
+    }
+  },
+  "MedGemma": {
+    "Normal": {
+      "count": 29,
+      "mean_brightness": 0.29653573601410305,
+      "brightness_contrast": 0.2420087687928101,
+      "visible_column_fraction": 0.7493175287356322,
+      "edge_strength": 0.010010932941503566
+    },
+    "Pneumonia": {
+      "count": 71,
+      "mean_brightness": 0.2836252604152115,
+      "brightness_contrast": 0.23003934848476465,
+      "visible_column_fraction": 0.7543133802816903,
+      "edge_strength": 0.007034240034736798
+    }
+  }
+}

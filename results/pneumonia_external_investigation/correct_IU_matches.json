@@ -1,0 +1,72 @@
+[
+  {
+    "model": "MedSigLIP",
+    "IU": "CXR2547_IM-1055-4004.png",
+    "original": "person1497_virus_2607.jpeg",
+    "IU_report_terms": "Opacity/lung/lower lobe/right/mild; Consolidation/lung/lower lobe/right; Pneumonia/lower lobe/right/mild; Airspace Disease/lung/lower lobe/right",
+    "IU_view": "frontal",
+    "original_view": "frontal",
+    "nearest_original_cosine": 0.7626791000366211,
+    "nearest_original_cosine_rank_among_IU": 2,
+    "IU_classifier_pneumonia_minus_normal_logit": 4.102041244506836,
+    "original_classifier_pneumonia_minus_normal_logit": 1.7087616920471191,
+    "IU_scores": {
+      "baseline": 0.5184717178344727,
+      "top_label": "Pneumonia",
+      "lower_report_side": 0.0843600183725357,
+      "upper_same_side": 0.1664009392261505,
+      "lower_opposite_side": 0.1501622200012207
+    },
+    "original_scores": {
+      "baseline": 0.5384047031402588,
+      "top_label": "Pneumonia",
+      "lower_report_side": 0.21504545211791992,
+      "upper_same_side": 0.5210723876953125,
+      "lower_opposite_side": 0.3894350826740265
+    }
+  },
+  {
+    "model": "MedGemma",
+    "IU": "CXR3824_IM-1931-1001.png",
+    "original": "person1506_virus_2616.jpeg",
+    "IU_report_terms": "Opacity/lung/base/bilateral/patchy; Pneumonia/base/bilateral/patchy; Lung/hypoinflation",
+    "IU_view": "frontal",
+    "original_view": "frontal",
+    "nearest_original_cosine": 0.9954467415809631,
+    "nearest_original_cosine_rank_among_IU": 5,
+    "IU_classifier_pneumonia_minus_normal_logit": 0.0050594862550497055,
+    "original_classifier_pneumonia_minus_normal_logit": 0.013912285678088665,
+    "IU_scores": {
+      "baseline": 0.5012648701667786,
+      "top_label": "Pneumonia",
+      "lower_report_side": 0.4986642599105835,
+      "upper_same_side": 0.5000510215759277
+    },
+    "original_scores": {
+      "baseline": 0.5034779906272888,
+      "top_label": "Pneumonia",
+      "lower_report_side": 0.4996223747730255,
+      "upper_same_side": 0.5015903115272522
+    }
+  },
+  {
+    "model": "MedGemma",
+    "IU": "CXR808_IM-2341-1001.png",
+    "original": "person1506_virus_2616.jpeg",
+    "IU_report_terms": "Lung/hypoinflation; Cicatrix/lung/base/right/mild; Pulmonary Atelectasis/base/right; Pneumonia/lower lobe/left; Airspace Disease/lung/lower lobe/left; Spine/degenerative",
+    "IU_view": "left lateral (LT LAT marker)",
+    "original_view": "frontal",
+    "nearest_original_cosine": 0.9939789175987244,
+    "nearest_original_cosine_rank_among_IU": 18,
+    "IU_classifier_pneumonia_minus_normal_logit": 0.0009789974428713322,
+    "original_classifier_pneumonia_minus_normal_logit": 0.013912285678088665,
+    "IU_scores": {
+      "baseline": 0.5002447366714478,
+      "top_label": "Pneumonia"
+    },
+    "original_scores": {
+      "baseline": 0.5034779906272888,
+      "top_label": "Pneumonia"
+    }
+  }
+]

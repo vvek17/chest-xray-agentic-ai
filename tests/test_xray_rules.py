@@ -12,7 +12,7 @@ import pytest
 
 from backend import config
 from backend import xray_check
-from backend.xray_check import ACCEPTED, NEEDS_REVIEW, REJECTED, decide, medgemma_label
+from backend.xray_check import ACCEPTED, NEEDS_REVIEW, REJECTED, decide
 
 # Words that must never appear in what the user sees about a skipped or reviewed image
 UNSUPPORTED = [name for name in config.CLASS_NAMES if name not in config.SUPPORTED_LABELS]
@@ -172,19 +172,3 @@ def test_invalid_files_are_rejected(data):
     assert result["status"] == REJECTED
     assert result["reason"] == "invalid_file"
     assert image is None
-
-
-# ------------------------------------------------------------
-# MedGemma answers: only the 2 labels are ever shown
-# ------------------------------------------------------------
-@pytest.mark.parametrize("answer, expected", [
-    ("Normal", "Normal"),
-    ("Pneumonia.", "Pneumonia"),
-    ("The lungs are clear.\nAnswer: Normal", "Normal"),
-    ("Covid-19", None),
-    ("Tuberculosis", None),
-    ("I cannot tell", None),
-    ("Normal or Pneumonia", None),                  # both: not clear -> not shown
-])
-def test_medgemma_answers_are_limited_to_supported_labels(answer, expected):
-    assert medgemma_label(answer) == expected

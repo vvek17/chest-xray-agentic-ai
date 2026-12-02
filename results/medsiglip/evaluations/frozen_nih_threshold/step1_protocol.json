@@ -1,0 +1,21 @@
+{
+  "step": 1,
+  "seed": 42,
+  "model": "google/medsiglip-448",
+  "medsiglip_texts": [
+    "a normal chest x-ray",
+    "a chest x-ray showing pneumonia"
+  ],
+  "split_hashes": {
+    "dev": "4cf52d803d908ab3adea54dfbdaa1b9430cd8848b65f60d2a9d74614b45c7d6d",
+    "validation": "005df248aaee57e27f19966ec32005f6e38df17d8ce21ae65cecfcc03da6a119"
+  },
+  "source_hashes": {
+    "training/score_frozen_nih.py": "ffcac1b472c7d1a20cf8920809783d8a30550dc713ffc0dac803994065256c6e",
+    "backend/medsiglip.py": "3663bafb74c704bc82e4bee3456aba8adf46cb09215dea7a9691445baa61e789",
+    "backend/clean_image.py": "49ea431e7199f94e76f9ee61a89e82b45f27b82ea9eb8294a45e6af23a9032cc",
+    "backend/config.py": "894872d7fe190a78646fb0131ffc9ccebb1a33dfa03d693e46b29e1755f4b603"
+  },
+  "score_definition": "Cosine similarity to Pneumonia minus cosine similarity to Normal",
+  "final_test_inference": false
+}

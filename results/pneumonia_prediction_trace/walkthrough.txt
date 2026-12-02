@@ -1,0 +1,138 @@
+How two X-ray models reached their answers
+
+Two randomly chosen images
+Seed 42 picked one image from the 70 Pneumonia images in the existing
+MedGemma Chest_X-ray test split, and one from the 40 Pneumonia images
+in IU_Indiana. The file lists were sorted before picking. Neither model's
+predictions were used for selection. This is a two-image walkthrough.
+
+The parts both models use
+The processor resizes the image and scales its RGB values. The vision
+encoder then cuts it into non-overlapping 14 × 14 pixel patches.
+It turns each patch into 1,152 numbers and adds information about position.
+Each of the 27 vision blocks normalizes the current vectors. Self-attention
+exchanges information across patches using 16 attention heads. A second
+normalization and a small neural network work on each patch's numbers.
+The small network expands 1,152 numbers to 4,304, applies GELU, and reduces
+them back to 1,152. The block adds each update to its input through a
+skip connection. A final normalization prepares the patch vectors for
+pooling. The first block's actual internal tensors and all 27 block
+outputs were logged. The activation maps show how strongly the numbers in
+each patch respond across selected layers. The colors do not name features.
+
+Where the models differ
+MedSigLIP converts the image to grayscale, crops plain borders when the
+cleaning rule allows it, and supplies three channels at 448 × 448 pixels.
+It starts with 32 × 32 = 1,024 patches. A learned attention pooling head
+turns these vectors into one 1,152-number image embedding. The app makes
+the vector unit length and applies the saved training mean and standard
+deviation before the four-class linear classifier. The app also encodes
+the four class prompts with the text encoder. It compares unit-length
+image and text embeddings, scales the similarities, and applies softmax.
+The final class score averages that prompt score and the probe's softmax
+score. This walkthrough uses the existing editable guidance unchanged.
+
+MedGemma keeps the upload in RGB and encodes a single 896 × 896 view.
+It starts with 64 × 64 = 4,096 patches. The app averages the final
+patch vectors, makes the result unit length, and passes it to the trained
+two-class linear classifier. The two logits become scores using softmax.
+The text generator is outside this prediction path.
+
+How the region tests work
+On each processed image, a 4 × 4 grid covers one region at a time.
+Each test uses either the image's mean color or blurred pixels from that
+same region. The rest of the input stays fixed. Red means the patch
+replacement lowered the Pneumonia-minus-Normal score. Blue means it raised
+the score. The map gives evidence about this particular change to pixels.
+The two replacements can rank regions differently. A strong response can
+come from a lung finding, an edge, a marker, or other image context.
+
+1. Original Chest_X-ray
+person1448_virus_2468.jpeg
+Dataset label: Pneumonia
+
+MedSigLIP chose Pneumonia.
+Final scores: Covid-19 0.16024, Normal 0.13371, Pneumonia 0.55534, Tuberculosis 0.15071
+Pneumonia minus Normal score: +0.42163.
+Probe Pneumonia minus Normal logit: +1.69440.
+Embedding contributions sum to +1.39107. The saved bias difference is +0.30333.
+Each contribution is the input feature times the difference between
+the Pneumonia and Normal classifier weights for that feature.
+Probe score: Pneumonia 0.84156, Normal 0.15460.
+Prompt score: Pneumonia 0.26912, Normal 0.11281.
+Largest measured drops in the Pneumonia-minus-Normal margin:
+  Image mean: row 4, column 4 (drop +0.07572).
+  Local blur: row 4, column 4 (drop +0.20386).
+
+MedGemma chose Pneumonia.
+Final scores: Normal 0.49595, Pneumonia 0.50405
+Pneumonia minus Normal score: +0.00810.
+Probe Pneumonia minus Normal logit: +0.01621.
+Embedding contributions sum to +0.03436. The saved bias difference is -0.01816.
+Each contribution is the input feature times the difference between
+the Pneumonia and Normal classifier weights for that feature.
+The 4,096 final patch contributions sum to +0.03436 before the bias.
+That patch sum is exact for this image at its original normalization scale.
+A final patch vector already contains information from other areas.
+Largest measured drops in the Pneumonia-minus-Normal margin:
+  Image mean: row 1, column 1 (drop +0.00178).
+  Local blur: row 1, column 1 (drop +0.00396).
+
+The original dataset supplies the Pneumonia label. It does not supply
+a marked lesion for this image. The maps show region sensitivity,
+and the specific radiographic feature behind a score remains unknown.
+
+2. IU_Indiana
+CXR1777_IM-0509-1001.png
+Dataset label: Pneumonia
+
+MedSigLIP chose Covid-19.
+Final scores: Covid-19 0.58168, Normal 0.05481, Pneumonia 0.17661, Tuberculosis 0.18690
+Pneumonia minus Normal score: +0.12180.
+Probe Pneumonia minus Normal logit: -3.60399.
+Embedding contributions sum to -3.90732. The saved bias difference is +0.30333.
+Each contribution is the input feature times the difference between
+the Pneumonia and Normal classifier weights for that feature.
+Probe score: Pneumonia 0.00155, Normal 0.05711.
+Prompt score: Pneumonia 0.35167, Normal 0.05251.
+Largest measured drops in the Pneumonia-minus-Normal margin:
+  Image mean: row 2, column 1 (drop +0.04393).
+  Local blur: row 2, column 1 (drop +0.04284).
+
+MedGemma chose Normal.
+Final scores: Normal 0.50873, Pneumonia 0.49127
+Pneumonia minus Normal score: -0.01746.
+Probe Pneumonia minus Normal logit: -0.03493.
+Embedding contributions sum to -0.01678. The saved bias difference is -0.01816.
+Each contribution is the input feature times the difference between
+the Pneumonia and Normal classifier weights for that feature.
+The 4,096 final patch contributions sum to -0.01678 before the bias.
+That patch sum is exact for this image at its original normalization scale.
+A final patch vector already contains information from other areas.
+Largest measured drops in the Pneumonia-minus-Normal margin:
+  Image mean: no cell lowered the margin. The smallest increase was 0.00081 at row 4, column 4.
+  Local blur: row 4, column 1 (drop +0.00179).
+
+The IU source report describes patchy right perihilar and upper-lobe
+opacities and notes rotation. This comes from the source report.
+There is no pixel-marked lesion in the selected files to compare with
+the region maps. The measurements cannot verify that a model detected
+those opacities or consolidation.
+
+Files in each image folder
+preprocessing.png shows what went into each model.
+feature_maps.png shows the patch embedding and four intermediate layers.
+occlusion_maps.png shows two region tests for each model.
+medgemma_patch_contributions.png shows the signed contributions from the final tokens.
+layer_outputs.csv shows shapes and measured numbers at the traced layers.
+intermediate_vectors.npz contains actual embedding vectors and patch maps.
+embedding_contributions.csv shows each of the 1,152 terms in the probe logit gap.
+occlusion_region_scores.csv has the scores from every masked run.
+measurements.json records the case, exact scores, prompts, and checksums.
+
+All predictions were checked against the current Streamlit scoring functions.
+The scores are uncalibrated. No weights, prompts, or decision rules were changed.
+
+Model documentation
+https://developers.google.com/health-ai-developer-foundations/medsiglip/model-card
+https://developers.google.com/health-ai-developer-foundations/medgemma/model-card

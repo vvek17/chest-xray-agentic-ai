@@ -1,0 +1,5 @@
+{
+  "observed_mean_probe_logit_gap_IU_minus_original": -10.540575283765794,
+  "embedding_centroid_shift_projected_onto_fixed_head": -10.540574073791504,
+  "classifier_bias_delta": 0
+}

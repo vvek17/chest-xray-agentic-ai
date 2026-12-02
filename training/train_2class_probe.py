@@ -15,6 +15,7 @@ Run it from the chest-xray-pneumonia folder (or with the Run button):
     python -m training.train_2class_probe
 """
 
+import argparse
 import sys
 from pathlib import Path
 
@@ -38,7 +39,7 @@ MAKE_NUMBERS_FROM_PHOTOS = False  # True  = step 1 runs: MedSigLIP looks at all 
                                   # False = reuse the numbers saved by your last run (seconds)
                                   # MedSigLIP is frozen, so the saved numbers never change.
                                   # Only set it back to True after the photos change.
-MEDSIGLIP_NAME = "google/medsiglip-448"
+MEDSIGLIP_NAME = config.MEDSIGLIP_NAME
 SAVE_PATH = config.MODEL_DIR / "probe_medsiglip-448_2class.pth"
 EPOCHS = 10
 LEARNING_RATE = 0.001
@@ -125,7 +126,7 @@ def get_numbers(split, medsiglip):
 # ============================================================
 # STEP 2: Train the linear probe
 # ============================================================
-def train_probe(train_X, train_y, val_X, val_y):
+def train_probe(train_X, train_y, val_X, val_y, activation="sigmoid"):
     torch.manual_seed(config.SEED)        # same result every run
 
     # Put all 1152 numbers on the same scale (using the Training numbers only)
@@ -134,20 +135,18 @@ def train_probe(train_X, train_y, val_X, val_y):
     train_X = (train_X - mean) / std
     val_X = (val_X - mean) / std
 
-    # Sigmoid needs one YES/NO answer per class, not one class number.
-    # Normal (class 0) becomes [1, 0]; Pneumonia (class 1) becomes [0, 1].
-    train_y_per_class = torch.zeros(len(train_y), len(CLASSES))
-    train_y_per_class[torch.arange(len(train_y)), train_y] = 1.0
-
-    # The linear probe: 1152 numbers in -> 2 scores out (Normal, Pneumonia)
     probe = nn.Linear(train_X.shape[1], len(CLASSES))
-    loss_function = nn.BCEWithLogitsLoss()
-    # The old way (softmax). CrossEntropyLoss does softmax inside itself, so the 2 scores
-    # were forced to add up to 1 and the probe could never say "none of these".
-    # loss_function = nn.CrossEntropyLoss()
+    if activation == "softmax":
+        targets = train_y
+        loss_function = nn.CrossEntropyLoss()
+        probabilities = lambda logits: torch.softmax(logits, dim=1)
+    else:
+        targets = torch.nn.functional.one_hot(train_y, num_classes=len(CLASSES)).float()
+        loss_function = nn.BCEWithLogitsLoss()
+        probabilities = torch.sigmoid
     optimizer = torch.optim.Adam(probe.parameters(), lr=LEARNING_RATE)
 
-    best_accuracy = 0
+    best_accuracy = -1.0
     best_epoch = 0
     best_weights = None
 
@@ -159,7 +158,7 @@ def train_probe(train_X, train_y, val_X, val_y):
             batch = order[start:start + BATCH_SIZE]
             optimizer.zero_grad()                          # 1. forget the old fixes
             guesses = probe(train_X[batch])                # 2. the probe guesses
-            loss = loss_function(guesses, train_y_per_class[batch])  # 3. how wrong?
+            loss = loss_function(guesses, targets[batch])  # 3. how wrong?
             loss.backward()                                # 4. find how to fix it
             optimizer.step()                               # 5. fix it a little
 
@@ -170,9 +169,7 @@ def train_probe(train_X, train_y, val_X, val_y):
         with torch.no_grad():
             val_scores = probe(val_X)
             predicted = val_scores.argmax(dim=1)
-            # New with sigmoid: how often does the probe say "I do not know"?
-            # (both classes below 50%). With softmax this was impossible.
-            unsure = (torch.sigmoid(val_scores).max(dim=1).values < 0.5).float().mean().item()
+            unsure = (probabilities(val_scores).max(dim=1).values < 0.5).float().mean().item()
         accuracy = (predicted == val_y).float().mean().item()
 
         if accuracy > best_accuracy:
@@ -222,6 +219,9 @@ def test_probe(probe, mean, std, test_X, test_y):
 # Run everything
 # ============================================================
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--activation", choices=("sigmoid", "softmax"), default="sigmoid")
+    activation = parser.parse_args().activation
     print("Classes:", CLASSES)
 
     # ---- STEP 1: numbers for every photo ----
@@ -234,16 +234,17 @@ def main():
 
     # ---- STEP 2 and 3: train and test the probe ----
 
-    probe, mean, std, best_epoch = train_probe(train_X, train_y, val_X, val_y)
+    probe, mean, std, best_epoch = train_probe(train_X, train_y, val_X, val_y, activation)
     test_probe(probe, mean, std, test_X, test_y)
 
     # ---- STEP 4: Save ----
+    save_path = SAVE_PATH.with_stem(f"{SAVE_PATH.stem}_softmax") if activation == "softmax" else SAVE_PATH
     config.MODEL_DIR.mkdir(parents=True, exist_ok=True)
     torch.save({"weights": probe.state_dict(), "mean": mean, "std": std,
-                "classes": CLASSES, "model_name": "google/medsiglip-448",
-                "best_epoch": best_epoch}, SAVE_PATH)
+                "classes": CLASSES, "model_name": MEDSIGLIP_NAME,
+                "best_epoch": best_epoch, "activation": activation}, save_path)
     print()
-    print("Saved:", SAVE_PATH)
+    print("Saved:", save_path)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,22 @@
+{
+  "dev": {
+    "expected": 200,
+    "completed": 200,
+    "class_counts": {
+      "Pneumonia": 100,
+      "Normal": 100
+    },
+    "siglip_nonfinite": 0,
+    "errors": 0
+  },
+  "validation": {
+    "expected": 200,
+    "completed": 200,
+    "class_counts": {
+      "Pneumonia": 100,
+      "Normal": 100
+    },
+    "siglip_nonfinite": 0,
+    "errors": 0
+  }
+}

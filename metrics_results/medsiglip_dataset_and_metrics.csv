@@ -1,0 +1,174 @@
+section,task,head,split,class,n_images,accuracy,precision,recall_sensitivity,f1,auc,loss,notes
+0_setup,,,,backbone = google/medsiglip-448,,,,,,,,"FROZEN - zero weights changed, eval() + no_grad()"
+0_setup,,,,trained_part = one nn.Linear layer,,,,,,,,1152 image features -> class scores
+0_setup,,,,input_image_size = 448 x 448,,,,,,,,resized by the MedSigLIP processor
+0_setup,,,,"optimizer = Adam, lr=0.001",,,,,,,,"batch size 32, 10 epochs, shuffled each epoch"
+0_setup,,,,epochs = 10,,,,,,,,best epoch picked on Validation accuracy
+0_setup,,,,feature_scaling = mean/std of Training only,,,,,,,,no Validation or Testing statistics used
+1_photo_counts,4class,,train,Covid-19,2699,,,,,,,25.04% of the train split
+1_photo_counts,4class,,train,Normal,2697,,,,,,,25.03% of the train split
+1_photo_counts,4class,,train,Pneumonia,2688,,,,,,,24.94% of the train split
+1_photo_counts,4class,,train,Tuberculosis,2693,,,,,,,24.99% of the train split
+1_photo_counts,4class,,train,ALL (total),10777,,,,,,,the probe learned from these photos
+1_photo_counts,2class,,train,Normal,2697,,,,,,,50.08% of the train split
+1_photo_counts,2class,,train,Pneumonia,2688,,,,,,,49.92% of the train split
+1_photo_counts,2class,,train,ALL (total),5385,,,,,,,the probe learned from these photos
+1_photo_counts,4class,,val,Covid-19,500,,,,,,,25.08% of the val split
+1_photo_counts,4class,,val,Normal,500,,,,,,,25.08% of the val split
+1_photo_counts,4class,,val,Pneumonia,494,,,,,,,24.77% of the val split
+1_photo_counts,4class,,val,Tuberculosis,500,,,,,,,25.08% of the val split
+1_photo_counts,4class,,val,ALL (total),1994,,,,,,,only used to pick the best epoch - never learned from
+1_photo_counts,2class,,val,Normal,500,,,,,,,50.3% of the val split
+1_photo_counts,2class,,val,Pneumonia,494,,,,,,,49.7% of the val split
+1_photo_counts,2class,,val,ALL (total),994,,,,,,,only used to pick the best epoch - never learned from
+1_photo_counts,4class,,test,Covid-19,700,,,,,,,25.08% of the test split
+1_photo_counts,4class,,test,Normal,700,,,,,,,25.08% of the test split
+1_photo_counts,4class,,test,Pneumonia,693,,,,,,,24.83% of the test split
+1_photo_counts,4class,,test,Tuberculosis,698,,,,,,,25.01% of the test split
+1_photo_counts,4class,,test,ALL (total),2791,,,,,,,scored once at the end - never seen during training
+1_photo_counts,2class,,test,Normal,700,,,,,,,50.25% of the test split
+1_photo_counts,2class,,test,Pneumonia,693,,,,,,,49.75% of the test split
+1_photo_counts,2class,,test,ALL (total),1393,,,,,,,scored once at the end - never seen during training
+1_photo_counts,4class,,ALL SPLITS,ALL (total),15562,,,,,,,train=10777 + val=1994 + test=2791
+1_photo_counts,2class,,ALL SPLITS,ALL (total),7772,,,,,,,train=5385 + val=994 + test=1393
+2_overall_metrics,4class,softmax,val,ALL (macro),1994,0.9619,0.9627,0.962,0.962,0.9973,0.1065,best epoch 7 of 10; unknown_at_0.5=6; mean_top_score=0.9522
+3_per_class_metrics,4class,softmax,val,Covid-19,500,,0.913,0.966,0.9388,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,softmax,val,Normal,500,,0.9518,0.908,0.9294,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,softmax,val,Pneumonia,494,,1.0,0.9858,0.9929,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,softmax,val,Tuberculosis,500,,0.986,0.988,0.987,,,support = how many photos of this class in this split
+4_confusion,4class,softmax,val,true Covid-19,500,,,,,,,"model said: Covid-19=483, Normal=13, Pneumonia=0, Tuberculosis=4"
+4_confusion,4class,softmax,val,true Normal,500,,,,,,,"model said: Covid-19=45, Normal=454, Pneumonia=0, Tuberculosis=1"
+4_confusion,4class,softmax,val,true Pneumonia,494,,,,,,,"model said: Covid-19=1, Normal=4, Pneumonia=487, Tuberculosis=2"
+4_confusion,4class,softmax,val,true Tuberculosis,500,,,,,,,"model said: Covid-19=0, Normal=6, Pneumonia=0, Tuberculosis=494"
+2_overall_metrics,4class,softmax,test,ALL (macro),2791,0.9563,0.9564,0.9564,0.9564,0.9961,0.1223,best epoch 7 of 10; unknown_at_0.5=10; mean_top_score=0.9448
+3_per_class_metrics,4class,softmax,test,Covid-19,700,,0.9317,0.9357,0.9337,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,softmax,test,Normal,700,,0.9254,0.9214,0.9234,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,softmax,test,Pneumonia,693,,0.9827,0.9812,0.9819,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,softmax,test,Tuberculosis,698,,0.9857,0.9871,0.9864,,,support = how many photos of this class in this split
+4_confusion,4class,softmax,test,true Covid-19,700,,,,,,,"model said: Covid-19=655, Normal=33, Pneumonia=5, Tuberculosis=7"
+4_confusion,4class,softmax,test,true Normal,700,,,,,,,"model said: Covid-19=46, Normal=645, Pneumonia=7, Tuberculosis=2"
+4_confusion,4class,softmax,test,true Pneumonia,693,,,,,,,"model said: Covid-19=1, Normal=11, Pneumonia=680, Tuberculosis=1"
+4_confusion,4class,softmax,test,true Tuberculosis,698,,,,,,,"model said: Covid-19=1, Normal=8, Pneumonia=0, Tuberculosis=689"
+5_epoch_history,4class,softmax,epoch_01 train,ALL,10777,0.9106,,,,,0.2821,
+5_epoch_history,4class,softmax,epoch_01 val,ALL,1994,0.8521,,,,,0.3045,
+5_epoch_history,4class,softmax,epoch_02 train,ALL,10777,0.9467,,,,,0.1749,
+5_epoch_history,4class,softmax,epoch_02 val,ALL,1994,0.9423,,,,,0.1632,
+5_epoch_history,4class,softmax,epoch_03 train,ALL,10777,0.9575,,,,,0.1513,
+5_epoch_history,4class,softmax,epoch_03 val,ALL,1994,0.9468,,,,,0.1538,
+5_epoch_history,4class,softmax,epoch_04 train,ALL,10777,0.9601,,,,,0.1323,
+5_epoch_history,4class,softmax,epoch_04 val,ALL,1994,0.9488,,,,,0.1442,
+5_epoch_history,4class,softmax,epoch_05 train,ALL,10777,0.9621,,,,,0.1217,
+5_epoch_history,4class,softmax,epoch_05 val,ALL,1994,0.9488,,,,,0.1478,
+5_epoch_history,4class,softmax,epoch_06 train,ALL,10777,0.9636,,,,,0.1167,
+5_epoch_history,4class,softmax,epoch_06 val,ALL,1994,0.9574,,,,,0.1242,
+5_epoch_history,4class,softmax,epoch_07 train,ALL,10777,0.963,,,,,0.1064,best epoch
+5_epoch_history,4class,softmax,epoch_07 val,ALL,1994,0.9619,,,,,0.1065,best epoch
+5_epoch_history,4class,softmax,epoch_08 train,ALL,10777,0.9692,,,,,0.1027,
+5_epoch_history,4class,softmax,epoch_08 val,ALL,1994,0.9549,,,,,0.1241,
+5_epoch_history,4class,softmax,epoch_09 train,ALL,10777,0.9719,,,,,0.0981,
+5_epoch_history,4class,softmax,epoch_09 val,ALL,1994,0.9559,,,,,0.1221,
+5_epoch_history,4class,softmax,epoch_10 train,ALL,10777,0.9697,,,,,0.0924,
+5_epoch_history,4class,softmax,epoch_10 val,ALL,1994,0.9504,,,,,0.1314,
+2_overall_metrics,4class,sigmoid,val,ALL (macro),1994,0.9534,0.9565,0.9535,0.9533,0.9913,0.1464,best epoch 7 of 10; unknown_at_0.5=20; mean_top_score=0.9431
+3_per_class_metrics,4class,sigmoid,val,Covid-19,500,,0.8717,0.978,0.9218,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,sigmoid,val,Normal,500,,0.9682,0.852,0.9064,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,sigmoid,val,Pneumonia,494,,1.0,0.9838,0.9918,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,sigmoid,val,Tuberculosis,500,,0.9862,1.0,0.993,,,support = how many photos of this class in this split
+4_confusion,4class,sigmoid,val,true Covid-19,500,,,,,,,"model said: Covid-19=489, Normal=8, Pneumonia=0, Tuberculosis=3"
+4_confusion,4class,sigmoid,val,true Normal,500,,,,,,,"model said: Covid-19=71, Normal=426, Pneumonia=0, Tuberculosis=3"
+4_confusion,4class,sigmoid,val,true Pneumonia,494,,,,,,,"model said: Covid-19=1, Normal=6, Pneumonia=486, Tuberculosis=1"
+4_confusion,4class,sigmoid,val,true Tuberculosis,500,,,,,,,"model said: Covid-19=0, Normal=0, Pneumonia=0, Tuberculosis=500"
+2_overall_metrics,4class,sigmoid,test,ALL (macro),2791,0.9452,0.946,0.9452,0.9455,0.9931,0.1264,best epoch 7 of 10; unknown_at_0.5=32; mean_top_score=0.938
+3_per_class_metrics,4class,sigmoid,test,Covid-19,700,,0.9203,0.9243,0.9223,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,sigmoid,test,Normal,700,,0.8911,0.9114,0.9011,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,sigmoid,test,Pneumonia,693,,0.9925,0.9582,0.975,,,support = how many photos of this class in this split
+3_per_class_metrics,4class,sigmoid,test,Tuberculosis,698,,0.9801,0.9871,0.9836,,,support = how many photos of this class in this split
+4_confusion,4class,sigmoid,test,true Covid-19,700,,,,,,,"model said: Covid-19=647, Normal=44, Pneumonia=0, Tuberculosis=9"
+4_confusion,4class,sigmoid,test,true Normal,700,,,,,,,"model said: Covid-19=54, Normal=638, Pneumonia=5, Tuberculosis=3"
+4_confusion,4class,sigmoid,test,true Pneumonia,693,,,,,,,"model said: Covid-19=2, Normal=25, Pneumonia=664, Tuberculosis=2"
+4_confusion,4class,sigmoid,test,true Tuberculosis,698,,,,,,,"model said: Covid-19=0, Normal=9, Pneumonia=0, Tuberculosis=689"
+5_epoch_history,4class,sigmoid,epoch_01 train,ALL,10777,0.9013,,,,,0.3149,
+5_epoch_history,4class,sigmoid,epoch_01 val,ALL,1994,0.8501,,,,,0.3114,
+5_epoch_history,4class,sigmoid,epoch_02 train,ALL,10777,0.9167,,,,,0.2179,
+5_epoch_history,4class,sigmoid,epoch_02 val,ALL,1994,0.9178,,,,,0.2366,
+5_epoch_history,4class,sigmoid,epoch_03 train,ALL,10777,0.9302,,,,,0.1846,
+5_epoch_history,4class,sigmoid,epoch_03 val,ALL,1994,0.9208,,,,,0.213,
+5_epoch_history,4class,sigmoid,epoch_04 train,ALL,10777,0.9373,,,,,0.162,
+5_epoch_history,4class,sigmoid,epoch_04 val,ALL,1994,0.9293,,,,,0.1932,
+5_epoch_history,4class,sigmoid,epoch_05 train,ALL,10777,0.9384,,,,,0.147,
+5_epoch_history,4class,sigmoid,epoch_05 val,ALL,1994,0.9388,,,,,0.1822,
+5_epoch_history,4class,sigmoid,epoch_06 train,ALL,10777,0.9425,,,,,0.1359,
+5_epoch_history,4class,sigmoid,epoch_06 val,ALL,1994,0.9408,,,,,0.1668,
+5_epoch_history,4class,sigmoid,epoch_07 train,ALL,10777,0.9434,,,,,0.1255,best epoch
+5_epoch_history,4class,sigmoid,epoch_07 val,ALL,1994,0.9534,,,,,0.1464,best epoch
+5_epoch_history,4class,sigmoid,epoch_08 train,ALL,10777,0.9512,,,,,0.1179,
+5_epoch_history,4class,sigmoid,epoch_08 val,ALL,1994,0.9519,,,,,0.1393,
+5_epoch_history,4class,sigmoid,epoch_09 train,ALL,10777,0.9522,,,,,0.1113,
+5_epoch_history,4class,sigmoid,epoch_09 val,ALL,1994,0.9353,,,,,0.1504,
+5_epoch_history,4class,sigmoid,epoch_10 train,ALL,10777,0.9507,,,,,0.1047,
+5_epoch_history,4class,sigmoid,epoch_10 val,ALL,1994,0.9443,,,,,0.1442,
+2_overall_metrics,2class,softmax,val,ALL (macro),994,0.994,0.994,0.9939,0.994,0.9999,0.0178,best epoch 9 of 10; unknown_at_0.5=0; mean_top_score=0.9904
+3_per_class_metrics,2class,softmax,val,Normal,500,,0.9901,0.998,0.994,,,support = how many photos of this class in this split
+3_per_class_metrics,2class,softmax,val,Pneumonia,494,,0.998,0.9899,0.9939,,,support = how many photos of this class in this split
+4_confusion,2class,softmax,val,true Normal,500,,,,,,,"model said: Normal=499, Pneumonia=1"
+4_confusion,2class,softmax,val,true Pneumonia,494,,,,,,,"model said: Normal=5, Pneumonia=489"
+2_overall_metrics,2class,softmax,test,ALL (macro),1393,0.9835,0.9835,0.9835,0.9835,0.9993,0.0342,best epoch 9 of 10; unknown_at_0.5=0; mean_top_score=0.9852
+3_per_class_metrics,2class,softmax,test,Normal,700,,0.9815,0.9857,0.9836,,,support = how many photos of this class in this split
+3_per_class_metrics,2class,softmax,test,Pneumonia,693,,0.9855,0.9812,0.9834,,,support = how many photos of this class in this split
+4_confusion,2class,softmax,test,true Normal,700,,,,,,,"model said: Normal=690, Pneumonia=10"
+4_confusion,2class,softmax,test,true Pneumonia,693,,,,,,,"model said: Normal=13, Pneumonia=680"
+5_epoch_history,2class,softmax,epoch_01 train,ALL,5385,0.9779,,,,,0.1122,
+5_epoch_history,2class,softmax,epoch_01 val,ALL,994,0.9809,,,,,0.0468,
+5_epoch_history,2class,softmax,epoch_02 train,ALL,5385,0.9824,,,,,0.0653,
+5_epoch_history,2class,softmax,epoch_02 val,ALL,994,0.9869,,,,,0.0318,
+5_epoch_history,2class,softmax,epoch_03 train,ALL,5385,0.9833,,,,,0.0564,
+5_epoch_history,2class,softmax,epoch_03 val,ALL,994,0.9899,,,,,0.0322,
+5_epoch_history,2class,softmax,epoch_04 train,ALL,5385,0.984,,,,,0.0522,
+5_epoch_history,2class,softmax,epoch_04 val,ALL,994,0.9869,,,,,0.0357,
+5_epoch_history,2class,softmax,epoch_05 train,ALL,5385,0.9851,,,,,0.0481,
+5_epoch_history,2class,softmax,epoch_05 val,ALL,994,0.9829,,,,,0.0369,
+5_epoch_history,2class,softmax,epoch_06 train,ALL,5385,0.9872,,,,,0.0453,
+5_epoch_history,2class,softmax,epoch_06 val,ALL,994,0.9899,,,,,0.0291,
+5_epoch_history,2class,softmax,epoch_07 train,ALL,5385,0.9879,,,,,0.0424,
+5_epoch_history,2class,softmax,epoch_07 val,ALL,994,0.9889,,,,,0.0248,
+5_epoch_history,2class,softmax,epoch_08 train,ALL,5385,0.9879,,,,,0.0403,
+5_epoch_history,2class,softmax,epoch_08 val,ALL,994,0.9879,,,,,0.0199,
+5_epoch_history,2class,softmax,epoch_09 train,ALL,5385,0.989,,,,,0.0381,best epoch
+5_epoch_history,2class,softmax,epoch_09 val,ALL,994,0.994,,,,,0.0178,best epoch
+5_epoch_history,2class,softmax,epoch_10 train,ALL,5385,0.9902,,,,,0.0366,
+5_epoch_history,2class,softmax,epoch_10 val,ALL,994,0.9879,,,,,0.0247,
+2_overall_metrics,2class,sigmoid,val,ALL (macro),994,0.9899,0.99,0.9899,0.9899,0.9998,0.0299,best epoch 7 of 10; unknown_at_0.5=1; mean_top_score=0.9822
+3_per_class_metrics,2class,sigmoid,val,Normal,500,,0.9842,0.996,0.9901,,,support = how many photos of this class in this split
+3_per_class_metrics,2class,sigmoid,val,Pneumonia,494,,0.9959,0.9838,0.9898,,,support = how many photos of this class in this split
+4_confusion,2class,sigmoid,val,true Normal,500,,,,,,,"model said: Normal=498, Pneumonia=2"
+4_confusion,2class,sigmoid,val,true Pneumonia,494,,,,,,,"model said: Normal=8, Pneumonia=486"
+2_overall_metrics,2class,sigmoid,test,ALL (macro),1393,0.9849,0.985,0.9849,0.9849,0.9992,0.0418,best epoch 7 of 10; unknown_at_0.5=1; mean_top_score=0.978
+3_per_class_metrics,2class,sigmoid,test,Normal,700,,0.9788,0.9914,0.9851,,,support = how many photos of this class in this split
+3_per_class_metrics,2class,sigmoid,test,Pneumonia,693,,0.9912,0.9784,0.9847,,,support = how many photos of this class in this split
+4_confusion,2class,sigmoid,test,true Normal,700,,,,,,,"model said: Normal=694, Pneumonia=6"
+4_confusion,2class,sigmoid,test,true Pneumonia,693,,,,,,,"model said: Normal=15, Pneumonia=678"
+5_epoch_history,2class,sigmoid,epoch_01 train,ALL,5385,0.9738,,,,,0.1341,
+5_epoch_history,2class,sigmoid,epoch_01 val,ALL,994,0.9708,,,,,0.0756,
+5_epoch_history,2class,sigmoid,epoch_02 train,ALL,5385,0.9781,,,,,0.0764,
+5_epoch_history,2class,sigmoid,epoch_02 val,ALL,994,0.9829,,,,,0.0441,
+5_epoch_history,2class,sigmoid,epoch_03 train,ALL,5385,0.9803,,,,,0.0659,
+5_epoch_history,2class,sigmoid,epoch_03 val,ALL,994,0.9799,,,,,0.0446,
+5_epoch_history,2class,sigmoid,epoch_04 train,ALL,5385,0.9822,,,,,0.0598,
+5_epoch_history,2class,sigmoid,epoch_04 val,ALL,994,0.9849,,,,,0.0384,
+5_epoch_history,2class,sigmoid,epoch_05 train,ALL,5385,0.9816,,,,,0.056,
+5_epoch_history,2class,sigmoid,epoch_05 val,ALL,994,0.9799,,,,,0.0446,
+5_epoch_history,2class,sigmoid,epoch_06 train,ALL,5385,0.984,,,,,0.0524,
+5_epoch_history,2class,sigmoid,epoch_06 val,ALL,994,0.9889,,,,,0.0317,
+5_epoch_history,2class,sigmoid,epoch_07 train,ALL,5385,0.9855,,,,,0.0497,best epoch
+5_epoch_history,2class,sigmoid,epoch_07 val,ALL,994,0.9899,,,,,0.0299,best epoch
+5_epoch_history,2class,sigmoid,epoch_08 train,ALL,5385,0.9857,,,,,0.0474,
+5_epoch_history,2class,sigmoid,epoch_08 val,ALL,994,0.9879,,,,,0.0263,
+5_epoch_history,2class,sigmoid,epoch_09 train,ALL,5385,0.9859,,,,,0.0452,
+5_epoch_history,2class,sigmoid,epoch_09 val,ALL,994,0.9899,,,,,0.023,
+5_epoch_history,2class,sigmoid,epoch_10 train,ALL,5385,0.9872,,,,,0.0434,
+5_epoch_history,2class,sigmoid,epoch_10 val,ALL,994,0.9869,,,,,0.0294,
+6_external_nih,,,nih_external,Normal,100,,,,,,,"NIH photos - different hospital, never used for training"
+6_external_nih,,,nih_external,Pneumonia,100,,,,,,,"NIH photos - different hospital, never used for training"
+6_external_nih,,,nih_external,ALL (total),200,,,,,,,scored with the already trained probes
+6_external_nih,4class,page_4class,nih_external,ALL,200,0.065,0.0,0.0,0.0,,,correct 13/200; TP=0 FP=1 FN=100 TN=99; precision/recall/f1 columns are for the Pneumonia class
+6_external_nih,2class,probe_2class,nih_external,ALL,200,0.67,0.7576,0.5,0.6024,,,correct 134/200; TP=50 FP=16 FN=50 TN=84; precision/recall/f1 columns are for the Pneumonia class

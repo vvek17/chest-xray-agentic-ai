@@ -1,0 +1,30 @@
+case,support,evidence
+15,Inconclusive,Lists supportive lower-lobe opacities and opposing signs without choosing a side.
+18,Inconclusive,Discusses pneumonia and non-pneumonia causes without preferring one.
+29,Normal,Says the absence of consolidation makes pneumonia less likely and reports no focal opacity.
+30,Inconclusive,Gives supportive and opposing explanations for the opacity without a clear preference.
+48,Normal,Describes relatively clear lungs and explicitly says pneumonia is less likely.
+52,Inconclusive,Lists a potentially supportive opacity and an opposing lack of consolidation without an overall preference.
+54,Inconclusive,Lists possible supportive right-lung opacity and opposing findings without a clear conclusion.
+60,Inconclusive,Describes an opacity that could fit pneumonia or several alternatives.
+61,Normal,Describes clear lungs and says lack of consolidation makes pneumonia less likely.
+63,Inconclusive,Discusses both pneumonia and non-pneumonia causes of left lower lung opacity.
+64,Normal,Describes clear lung fields and says the absence of consolidation makes pneumonia less likely.
+66,Inconclusive,Finds possible right-lung opacities with several competing causes.
+70,Inconclusive,Describes possible supportive opacity and opposing bilateral effusions without a final preference.
+75,Normal,Describes both lungs as clear and says lack of consolidation makes pneumonia less likely.
+76,Inconclusive,Describes a subtle opacity with several possible causes and ends before settling on a direction.
+81,Inconclusive,Says opacities could fit pneumonia and ends before completing the comparison.
+87,Inconclusive,Describes a possible focal opacity and negative consolidation findings without settling the cause.
+96,Normal,Reports clear lung fields and directly says pneumonia is less likely in the absence of consolidation.
+98,Normal,Reports clear lung fields and explicitly says pneumonia is less likely.
+99,Normal,Describes clear lungs and explicitly says pneumonia is less likely.
+103,Inconclusive,Describes a different abnormality and provides no support for either benchmark label.
+107,Inconclusive,Calls the potentially supportive opacity non-specific and raises other causes.
+113,Inconclusive,Lists a potentially supportive opacity and says other typical findings are absent without a final preference.
+114,Normal,Describes clear lungs and explicitly argues pneumonia is less likely.
+147,Inconclusive,Gives both possible supportive signs and opposing findings without a clear preference.
+153,Normal,Reports clear lungs and no significant opacities or infiltrates or consolidation.
+156,Inconclusive,Discusses opacity and several possible causes including edema and ends before a clear direction.
+170,Normal,Reports clear lungs and explicitly says pneumonia is less likely.
+174,Inconclusive,Lists several possibilities for the right-lung opacity and ends before making a clear comparison.

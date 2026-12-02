@@ -1,0 +1,553 @@
+section,task,head,split,metric,class,value,n,notes
+0_config,4class,softmax,,backbone,,google/medsiglip-448,,FROZEN; eval() + torch.no_grad(); zero weights updated
+0_config,4class,softmax,,trained_part,,one nn.Linear layer,,input 1152 features -> 4 classes
+0_config,4class,softmax,,train_images,,10777,10777,full Training split; probe learned from these features only
+0_config,4class,softmax,,val_images,,1994,1994,used only to choose the best of 10 epochs
+0_config,4class,softmax,,test_images,,2791,2791,scored once at the end
+0_config,4class,softmax,,optimizer,,Adam lr=0.001,,"10 epochs, batch shuffled each epoch"
+0_config,4class,softmax,,feature_scaling,,mean/std from Training only,,no test statistics used
+0_config,4class,softmax,,best_epoch,,7,,selected on validation accuracy out of 10
+1_epoch_history,4class,softmax,epoch_01,train_acc,,0.91055,,
+1_epoch_history,4class,softmax,epoch_01,val_acc,,0.852056,,
+1_epoch_history,4class,softmax,epoch_01,train_loss,,0.282104,,
+1_epoch_history,4class,softmax,epoch_01,val_loss,,0.30453,,
+1_epoch_history,4class,softmax,epoch_02,train_acc,,0.946738,,
+1_epoch_history,4class,softmax,epoch_02,val_acc,,0.942327,,
+1_epoch_history,4class,softmax,epoch_02,train_loss,,0.174907,,
+1_epoch_history,4class,softmax,epoch_02,val_loss,,0.16324,,
+1_epoch_history,4class,softmax,epoch_03,train_acc,,0.957502,,
+1_epoch_history,4class,softmax,epoch_03,val_acc,,0.946841,,
+1_epoch_history,4class,softmax,epoch_03,train_loss,,0.15125,,
+1_epoch_history,4class,softmax,epoch_03,val_loss,,0.153812,,
+1_epoch_history,4class,softmax,epoch_04,train_acc,,0.9601,,
+1_epoch_history,4class,softmax,epoch_04,val_acc,,0.948847,,
+1_epoch_history,4class,softmax,epoch_04,train_loss,,0.132269,,
+1_epoch_history,4class,softmax,epoch_04,val_loss,,0.144239,,
+1_epoch_history,4class,softmax,epoch_05,train_acc,,0.962142,,
+1_epoch_history,4class,softmax,epoch_05,val_acc,,0.948847,,
+1_epoch_history,4class,softmax,epoch_05,train_loss,,0.121736,,
+1_epoch_history,4class,softmax,epoch_05,val_loss,,0.147769,,
+1_epoch_history,4class,softmax,epoch_06,train_acc,,0.963626,,
+1_epoch_history,4class,softmax,epoch_06,val_acc,,0.957372,,
+1_epoch_history,4class,softmax,epoch_06,train_loss,,0.116684,,
+1_epoch_history,4class,softmax,epoch_06,val_loss,,0.124205,,
+1_epoch_history,4class,softmax,epoch_07,train_acc,,0.962977,,
+1_epoch_history,4class,softmax,epoch_07,val_acc,,0.961886,,"BEST EPOCH, kept"
+1_epoch_history,4class,softmax,epoch_07,train_loss,,0.106386,,
+1_epoch_history,4class,softmax,epoch_07,val_loss,,0.106457,,
+1_epoch_history,4class,softmax,epoch_08,train_acc,,0.969194,,
+1_epoch_history,4class,softmax,epoch_08,val_acc,,0.954865,,
+1_epoch_history,4class,softmax,epoch_08,train_loss,,0.102664,,
+1_epoch_history,4class,softmax,epoch_08,val_loss,,0.124081,,
+1_epoch_history,4class,softmax,epoch_09,train_acc,,0.971885,,
+1_epoch_history,4class,softmax,epoch_09,val_acc,,0.955868,,
+1_epoch_history,4class,softmax,epoch_09,train_loss,,0.098069,,
+1_epoch_history,4class,softmax,epoch_09,val_loss,,0.122097,,
+1_epoch_history,4class,softmax,epoch_10,train_acc,,0.969658,,
+1_epoch_history,4class,softmax,epoch_10,val_acc,,0.950351,,
+1_epoch_history,4class,softmax,epoch_10,train_loss,,0.092357,,
+1_epoch_history,4class,softmax,epoch_10,val_loss,,0.131438,,
+2_headline,4class,softmax,val,accuracy,ALL,0.961886,1994,
+2_headline,4class,softmax,val,precision_macro,ALL (macro),0.962713,1994,
+2_headline,4class,softmax,val,recall_macro,ALL (macro),0.961957,1994,
+2_headline,4class,softmax,val,f1_macro,ALL (macro),0.962007,1994,
+2_headline,4class,softmax,val,auc,ALL,0.997257,1994,one-vs-rest macro AUC
+2_headline,4class,softmax,val,loss,ALL,0.106457,1994,
+2_headline,4class,softmax,val,unknown_at_0.5,ALL,6,1994,cases where no class passed 0.5
+2_headline,4class,softmax,val,mean_top_score,ALL,0.952188,1994,
+3_per_class,4class,softmax,val,precision,Covid-19,0.913043,500,
+3_per_class,4class,softmax,val,recall_sensitivity,Covid-19,0.966,500,
+3_per_class,4class,softmax,val,f1,Covid-19,0.938776,500,
+3_per_class,4class,softmax,val,support,Covid-19,500,500,
+3_per_class,4class,softmax,val,specificity,Covid-19,0.96921,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,tp,Covid-19,483,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,fn,Covid-19,17,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,fp,Covid-19,46,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,tn,Covid-19,1448,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,precision,Normal,0.951782,500,
+3_per_class,4class,softmax,val,recall_sensitivity,Normal,0.908,500,
+3_per_class,4class,softmax,val,f1,Normal,0.929376,500,
+3_per_class,4class,softmax,val,support,Normal,500,500,
+3_per_class,4class,softmax,val,specificity,Normal,0.984605,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,tp,Normal,454,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,fn,Normal,46,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,fp,Normal,23,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,tn,Normal,1471,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,precision,Pneumonia,1.0,494,
+3_per_class,4class,softmax,val,recall_sensitivity,Pneumonia,0.98583,494,
+3_per_class,4class,softmax,val,f1,Pneumonia,0.992864,494,
+3_per_class,4class,softmax,val,support,Pneumonia,494,494,
+3_per_class,4class,softmax,val,specificity,Pneumonia,1.0,494,derived from the confusion matrix
+3_per_class,4class,softmax,val,tp,Pneumonia,487,494,derived from the confusion matrix
+3_per_class,4class,softmax,val,fn,Pneumonia,7,494,derived from the confusion matrix
+3_per_class,4class,softmax,val,fp,Pneumonia,0,494,derived from the confusion matrix
+3_per_class,4class,softmax,val,tn,Pneumonia,1500,494,derived from the confusion matrix
+3_per_class,4class,softmax,val,precision,Tuberculosis,0.986028,500,
+3_per_class,4class,softmax,val,recall_sensitivity,Tuberculosis,0.988,500,
+3_per_class,4class,softmax,val,f1,Tuberculosis,0.987013,500,
+3_per_class,4class,softmax,val,support,Tuberculosis,500,500,
+3_per_class,4class,softmax,val,specificity,Tuberculosis,0.995315,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,tp,Tuberculosis,494,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,fn,Tuberculosis,6,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,fp,Tuberculosis,7,500,derived from the confusion matrix
+3_per_class,4class,softmax,val,tn,Tuberculosis,1487,500,derived from the confusion matrix
+4_confusion,4class,softmax,val,actual_Covid-19__predicted_Covid-19,Covid-19,483,1994,diagonal = correct
+4_confusion,4class,softmax,val,actual_Covid-19__predicted_Normal,Covid-19,13,1994,
+4_confusion,4class,softmax,val,actual_Covid-19__predicted_Pneumonia,Covid-19,0,1994,
+4_confusion,4class,softmax,val,actual_Covid-19__predicted_Tuberculosis,Covid-19,4,1994,
+4_confusion,4class,softmax,val,actual_Normal__predicted_Covid-19,Normal,45,1994,
+4_confusion,4class,softmax,val,actual_Normal__predicted_Normal,Normal,454,1994,diagonal = correct
+4_confusion,4class,softmax,val,actual_Normal__predicted_Pneumonia,Normal,0,1994,
+4_confusion,4class,softmax,val,actual_Normal__predicted_Tuberculosis,Normal,1,1994,
+4_confusion,4class,softmax,val,actual_Pneumonia__predicted_Covid-19,Pneumonia,1,1994,
+4_confusion,4class,softmax,val,actual_Pneumonia__predicted_Normal,Pneumonia,4,1994,
+4_confusion,4class,softmax,val,actual_Pneumonia__predicted_Pneumonia,Pneumonia,487,1994,diagonal = correct
+4_confusion,4class,softmax,val,actual_Pneumonia__predicted_Tuberculosis,Pneumonia,2,1994,
+4_confusion,4class,softmax,val,actual_Tuberculosis__predicted_Covid-19,Tuberculosis,0,1994,
+4_confusion,4class,softmax,val,actual_Tuberculosis__predicted_Normal,Tuberculosis,6,1994,
+4_confusion,4class,softmax,val,actual_Tuberculosis__predicted_Pneumonia,Tuberculosis,0,1994,
+4_confusion,4class,softmax,val,actual_Tuberculosis__predicted_Tuberculosis,Tuberculosis,494,1994,diagonal = correct
+2_headline,4class,softmax,test,accuracy,ALL,0.956288,2791,
+2_headline,4class,softmax,test,precision_macro,ALL (macro),0.956367,2791,
+2_headline,4class,softmax,test,recall_macro,ALL (macro),0.956372,2791,
+2_headline,4class,softmax,test,f1_macro,ALL (macro),0.956367,2791,
+2_headline,4class,softmax,test,auc,ALL,0.996058,2791,one-vs-rest macro AUC
+2_headline,4class,softmax,test,loss,ALL,0.122341,2791,
+2_headline,4class,softmax,test,unknown_at_0.5,ALL,10,2791,cases where no class passed 0.5
+2_headline,4class,softmax,test,mean_top_score,ALL,0.944823,2791,
+3_per_class,4class,softmax,test,precision,Covid-19,0.931721,700,
+3_per_class,4class,softmax,test,recall_sensitivity,Covid-19,0.935714,700,
+3_per_class,4class,softmax,test,f1,Covid-19,0.933713,700,
+3_per_class,4class,softmax,test,support,Covid-19,700,700,
+3_per_class,4class,softmax,test,specificity,Covid-19,0.977044,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,tp,Covid-19,655,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,fn,Covid-19,45,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,fp,Covid-19,48,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,tn,Covid-19,2043,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,precision,Normal,0.925395,700,
+3_per_class,4class,softmax,test,recall_sensitivity,Normal,0.921429,700,
+3_per_class,4class,softmax,test,f1,Normal,0.923407,700,
+3_per_class,4class,softmax,test,support,Normal,700,700,
+3_per_class,4class,softmax,test,specificity,Normal,0.975132,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,tp,Normal,645,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,fn,Normal,55,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,fp,Normal,52,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,tn,Normal,2039,700,derived from the confusion matrix
+3_per_class,4class,softmax,test,precision,Pneumonia,0.982659,693,
+3_per_class,4class,softmax,test,recall_sensitivity,Pneumonia,0.981241,693,
+3_per_class,4class,softmax,test,f1,Pneumonia,0.981949,693,
+3_per_class,4class,softmax,test,support,Pneumonia,693,693,
+3_per_class,4class,softmax,test,specificity,Pneumonia,0.99428,693,derived from the confusion matrix
+3_per_class,4class,softmax,test,tp,Pneumonia,680,693,derived from the confusion matrix
+3_per_class,4class,softmax,test,fn,Pneumonia,13,693,derived from the confusion matrix
+3_per_class,4class,softmax,test,fp,Pneumonia,12,693,derived from the confusion matrix
+3_per_class,4class,softmax,test,tn,Pneumonia,2086,693,derived from the confusion matrix
+3_per_class,4class,softmax,test,precision,Tuberculosis,0.985694,698,
+3_per_class,4class,softmax,test,recall_sensitivity,Tuberculosis,0.987106,698,
+3_per_class,4class,softmax,test,f1,Tuberculosis,0.986399,698,
+3_per_class,4class,softmax,test,support,Tuberculosis,698,698,
+3_per_class,4class,softmax,test,specificity,Tuberculosis,0.995222,698,derived from the confusion matrix
+3_per_class,4class,softmax,test,tp,Tuberculosis,689,698,derived from the confusion matrix
+3_per_class,4class,softmax,test,fn,Tuberculosis,9,698,derived from the confusion matrix
+3_per_class,4class,softmax,test,fp,Tuberculosis,10,698,derived from the confusion matrix
+3_per_class,4class,softmax,test,tn,Tuberculosis,2083,698,derived from the confusion matrix
+4_confusion,4class,softmax,test,actual_Covid-19__predicted_Covid-19,Covid-19,655,2791,diagonal = correct
+4_confusion,4class,softmax,test,actual_Covid-19__predicted_Normal,Covid-19,33,2791,
+4_confusion,4class,softmax,test,actual_Covid-19__predicted_Pneumonia,Covid-19,5,2791,
+4_confusion,4class,softmax,test,actual_Covid-19__predicted_Tuberculosis,Covid-19,7,2791,
+4_confusion,4class,softmax,test,actual_Normal__predicted_Covid-19,Normal,46,2791,
+4_confusion,4class,softmax,test,actual_Normal__predicted_Normal,Normal,645,2791,diagonal = correct
+4_confusion,4class,softmax,test,actual_Normal__predicted_Pneumonia,Normal,7,2791,
+4_confusion,4class,softmax,test,actual_Normal__predicted_Tuberculosis,Normal,2,2791,
+4_confusion,4class,softmax,test,actual_Pneumonia__predicted_Covid-19,Pneumonia,1,2791,
+4_confusion,4class,softmax,test,actual_Pneumonia__predicted_Normal,Pneumonia,11,2791,
+4_confusion,4class,softmax,test,actual_Pneumonia__predicted_Pneumonia,Pneumonia,680,2791,diagonal = correct
+4_confusion,4class,softmax,test,actual_Pneumonia__predicted_Tuberculosis,Pneumonia,1,2791,
+4_confusion,4class,softmax,test,actual_Tuberculosis__predicted_Covid-19,Tuberculosis,1,2791,
+4_confusion,4class,softmax,test,actual_Tuberculosis__predicted_Normal,Tuberculosis,8,2791,
+4_confusion,4class,softmax,test,actual_Tuberculosis__predicted_Pneumonia,Tuberculosis,0,2791,
+4_confusion,4class,softmax,test,actual_Tuberculosis__predicted_Tuberculosis,Tuberculosis,689,2791,diagonal = correct
+0_config,4class,sigmoid,,backbone,,google/medsiglip-448,,FROZEN; eval() + torch.no_grad(); zero weights updated
+0_config,4class,sigmoid,,trained_part,,one nn.Linear layer,,input 1152 features -> 4 classes
+0_config,4class,sigmoid,,train_images,,10777,10777,full Training split; probe learned from these features only
+0_config,4class,sigmoid,,val_images,,1994,1994,used only to choose the best of 10 epochs
+0_config,4class,sigmoid,,test_images,,2791,2791,scored once at the end
+0_config,4class,sigmoid,,optimizer,,Adam lr=0.001,,"10 epochs, batch shuffled each epoch"
+0_config,4class,sigmoid,,feature_scaling,,mean/std from Training only,,no test statistics used
+0_config,4class,sigmoid,,best_epoch,,7,,selected on validation accuracy out of 10
+1_epoch_history,4class,sigmoid,epoch_01,train_acc,,0.901271,,
+1_epoch_history,4class,sigmoid,epoch_01,val_acc,,0.85005,,
+1_epoch_history,4class,sigmoid,epoch_01,train_loss,,0.314921,,
+1_epoch_history,4class,sigmoid,epoch_01,val_loss,,0.311434,,
+1_epoch_history,4class,sigmoid,epoch_02,train_acc,,0.916674,,
+1_epoch_history,4class,sigmoid,epoch_02,val_acc,,0.917753,,
+1_epoch_history,4class,sigmoid,epoch_02,train_loss,,0.21791,,
+1_epoch_history,4class,sigmoid,epoch_02,val_loss,,0.236633,,
+1_epoch_history,4class,sigmoid,epoch_03,train_acc,,0.930222,,
+1_epoch_history,4class,sigmoid,epoch_03,val_acc,,0.920762,,
+1_epoch_history,4class,sigmoid,epoch_03,train_loss,,0.184623,,
+1_epoch_history,4class,sigmoid,epoch_03,val_loss,,0.213008,,
+1_epoch_history,4class,sigmoid,epoch_04,train_acc,,0.937274,,
+1_epoch_history,4class,sigmoid,epoch_04,val_acc,,0.929288,,
+1_epoch_history,4class,sigmoid,epoch_04,train_loss,,0.162034,,
+1_epoch_history,4class,sigmoid,epoch_04,val_loss,,0.193224,,
+1_epoch_history,4class,sigmoid,epoch_05,train_acc,,0.938387,,
+1_epoch_history,4class,sigmoid,epoch_05,val_acc,,0.938816,,
+1_epoch_history,4class,sigmoid,epoch_05,train_loss,,0.14698,,
+1_epoch_history,4class,sigmoid,epoch_05,val_loss,,0.182246,,
+1_epoch_history,4class,sigmoid,epoch_06,train_acc,,0.94247,,
+1_epoch_history,4class,sigmoid,epoch_06,val_acc,,0.940822,,
+1_epoch_history,4class,sigmoid,epoch_06,train_loss,,0.135884,,
+1_epoch_history,4class,sigmoid,epoch_06,val_loss,,0.166815,,
+1_epoch_history,4class,sigmoid,epoch_07,train_acc,,0.943398,,
+1_epoch_history,4class,sigmoid,epoch_07,val_acc,,0.95336,,"BEST EPOCH, kept"
+1_epoch_history,4class,sigmoid,epoch_07,train_loss,,0.125497,,
+1_epoch_history,4class,sigmoid,epoch_07,val_loss,,0.146375,,
+1_epoch_history,4class,sigmoid,epoch_08,train_acc,,0.951192,,
+1_epoch_history,4class,sigmoid,epoch_08,val_acc,,0.951856,,
+1_epoch_history,4class,sigmoid,epoch_08,train_loss,,0.117918,,
+1_epoch_history,4class,sigmoid,epoch_08,val_loss,,0.139312,,
+1_epoch_history,4class,sigmoid,epoch_09,train_acc,,0.952213,,
+1_epoch_history,4class,sigmoid,epoch_09,val_acc,,0.935306,,
+1_epoch_history,4class,sigmoid,epoch_09,train_loss,,0.111267,,
+1_epoch_history,4class,sigmoid,epoch_09,val_loss,,0.15038,,
+1_epoch_history,4class,sigmoid,epoch_10,train_acc,,0.950728,,
+1_epoch_history,4class,sigmoid,epoch_10,val_acc,,0.944333,,
+1_epoch_history,4class,sigmoid,epoch_10,train_loss,,0.104711,,
+1_epoch_history,4class,sigmoid,epoch_10,val_loss,,0.144231,,
+2_headline,4class,sigmoid,val,accuracy,ALL,0.95336,1994,
+2_headline,4class,sigmoid,val,precision_macro,ALL (macro),0.956508,1994,
+2_headline,4class,sigmoid,val,recall_macro,ALL (macro),0.953451,1994,
+2_headline,4class,sigmoid,val,f1_macro,ALL (macro),0.95326,1994,
+2_headline,4class,sigmoid,val,auc,ALL,0.991278,1994,one-vs-rest macro AUC
+2_headline,4class,sigmoid,val,loss,ALL,0.146375,1994,
+2_headline,4class,sigmoid,val,unknown_at_0.5,ALL,20,1994,cases where no class passed 0.5
+2_headline,4class,sigmoid,val,mean_top_score,ALL,0.943082,1994,
+3_per_class,4class,sigmoid,val,precision,Covid-19,0.871658,500,
+3_per_class,4class,sigmoid,val,recall_sensitivity,Covid-19,0.978,500,
+3_per_class,4class,sigmoid,val,f1,Covid-19,0.921772,500,
+3_per_class,4class,sigmoid,val,support,Covid-19,500,500,
+3_per_class,4class,sigmoid,val,specificity,Covid-19,0.951807,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tp,Covid-19,489,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fn,Covid-19,11,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fp,Covid-19,72,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tn,Covid-19,1422,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,precision,Normal,0.968182,500,
+3_per_class,4class,sigmoid,val,recall_sensitivity,Normal,0.852,500,
+3_per_class,4class,sigmoid,val,f1,Normal,0.906383,500,
+3_per_class,4class,sigmoid,val,support,Normal,500,500,
+3_per_class,4class,sigmoid,val,specificity,Normal,0.990629,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tp,Normal,426,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fn,Normal,74,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fp,Normal,14,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tn,Normal,1480,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,precision,Pneumonia,1.0,494,
+3_per_class,4class,sigmoid,val,recall_sensitivity,Pneumonia,0.983806,494,
+3_per_class,4class,sigmoid,val,f1,Pneumonia,0.991837,494,
+3_per_class,4class,sigmoid,val,support,Pneumonia,494,494,
+3_per_class,4class,sigmoid,val,specificity,Pneumonia,1.0,494,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tp,Pneumonia,486,494,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fn,Pneumonia,8,494,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fp,Pneumonia,0,494,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tn,Pneumonia,1500,494,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,precision,Tuberculosis,0.986193,500,
+3_per_class,4class,sigmoid,val,recall_sensitivity,Tuberculosis,1.0,500,
+3_per_class,4class,sigmoid,val,f1,Tuberculosis,0.993049,500,
+3_per_class,4class,sigmoid,val,support,Tuberculosis,500,500,
+3_per_class,4class,sigmoid,val,specificity,Tuberculosis,0.995315,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tp,Tuberculosis,500,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fn,Tuberculosis,0,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,fp,Tuberculosis,7,500,derived from the confusion matrix
+3_per_class,4class,sigmoid,val,tn,Tuberculosis,1487,500,derived from the confusion matrix
+4_confusion,4class,sigmoid,val,actual_Covid-19__predicted_Covid-19,Covid-19,489,1994,diagonal = correct
+4_confusion,4class,sigmoid,val,actual_Covid-19__predicted_Normal,Covid-19,8,1994,
+4_confusion,4class,sigmoid,val,actual_Covid-19__predicted_Pneumonia,Covid-19,0,1994,
+4_confusion,4class,sigmoid,val,actual_Covid-19__predicted_Tuberculosis,Covid-19,3,1994,
+4_confusion,4class,sigmoid,val,actual_Normal__predicted_Covid-19,Normal,71,1994,
+4_confusion,4class,sigmoid,val,actual_Normal__predicted_Normal,Normal,426,1994,diagonal = correct
+4_confusion,4class,sigmoid,val,actual_Normal__predicted_Pneumonia,Normal,0,1994,
+4_confusion,4class,sigmoid,val,actual_Normal__predicted_Tuberculosis,Normal,3,1994,
+4_confusion,4class,sigmoid,val,actual_Pneumonia__predicted_Covid-19,Pneumonia,1,1994,
+4_confusion,4class,sigmoid,val,actual_Pneumonia__predicted_Normal,Pneumonia,6,1994,
+4_confusion,4class,sigmoid,val,actual_Pneumonia__predicted_Pneumonia,Pneumonia,486,1994,diagonal = correct
+4_confusion,4class,sigmoid,val,actual_Pneumonia__predicted_Tuberculosis,Pneumonia,1,1994,
+4_confusion,4class,sigmoid,val,actual_Tuberculosis__predicted_Covid-19,Tuberculosis,0,1994,
+4_confusion,4class,sigmoid,val,actual_Tuberculosis__predicted_Normal,Tuberculosis,0,1994,
+4_confusion,4class,sigmoid,val,actual_Tuberculosis__predicted_Pneumonia,Tuberculosis,0,1994,
+4_confusion,4class,sigmoid,val,actual_Tuberculosis__predicted_Tuberculosis,Tuberculosis,500,1994,diagonal = correct
+2_headline,4class,sigmoid,test,accuracy,ALL,0.945181,2791,
+2_headline,4class,sigmoid,test,precision_macro,ALL (macro),0.946004,2791,
+2_headline,4class,sigmoid,test,recall_macro,ALL (macro),0.945243,2791,
+2_headline,4class,sigmoid,test,f1_macro,ALL (macro),0.945515,2791,
+2_headline,4class,sigmoid,test,auc,ALL,0.993125,2791,one-vs-rest macro AUC
+2_headline,4class,sigmoid,test,loss,ALL,0.126354,2791,
+2_headline,4class,sigmoid,test,unknown_at_0.5,ALL,32,2791,cases where no class passed 0.5
+2_headline,4class,sigmoid,test,mean_top_score,ALL,0.938041,2791,
+3_per_class,4class,sigmoid,test,precision,Covid-19,0.920341,700,
+3_per_class,4class,sigmoid,test,recall_sensitivity,Covid-19,0.924286,700,
+3_per_class,4class,sigmoid,test,f1,Covid-19,0.922309,700,
+3_per_class,4class,sigmoid,test,support,Covid-19,700,700,
+3_per_class,4class,sigmoid,test,specificity,Covid-19,0.973219,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tp,Covid-19,647,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fn,Covid-19,53,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fp,Covid-19,56,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tn,Covid-19,2035,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,precision,Normal,0.891061,700,
+3_per_class,4class,sigmoid,test,recall_sensitivity,Normal,0.911429,700,
+3_per_class,4class,sigmoid,test,f1,Normal,0.90113,700,
+3_per_class,4class,sigmoid,test,support,Normal,700,700,
+3_per_class,4class,sigmoid,test,specificity,Normal,0.962697,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tp,Normal,638,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fn,Normal,62,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fp,Normal,78,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tn,Normal,2013,700,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,precision,Pneumonia,0.992526,693,
+3_per_class,4class,sigmoid,test,recall_sensitivity,Pneumonia,0.958153,693,
+3_per_class,4class,sigmoid,test,f1,Pneumonia,0.975037,693,
+3_per_class,4class,sigmoid,test,support,Pneumonia,693,693,
+3_per_class,4class,sigmoid,test,specificity,Pneumonia,0.997617,693,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tp,Pneumonia,664,693,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fn,Pneumonia,29,693,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fp,Pneumonia,5,693,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tn,Pneumonia,2093,693,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,precision,Tuberculosis,0.980085,698,
+3_per_class,4class,sigmoid,test,recall_sensitivity,Tuberculosis,0.987106,698,
+3_per_class,4class,sigmoid,test,f1,Tuberculosis,0.983583,698,
+3_per_class,4class,sigmoid,test,support,Tuberculosis,698,698,
+3_per_class,4class,sigmoid,test,specificity,Tuberculosis,0.993311,698,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tp,Tuberculosis,689,698,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fn,Tuberculosis,9,698,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,fp,Tuberculosis,14,698,derived from the confusion matrix
+3_per_class,4class,sigmoid,test,tn,Tuberculosis,2079,698,derived from the confusion matrix
+4_confusion,4class,sigmoid,test,actual_Covid-19__predicted_Covid-19,Covid-19,647,2791,diagonal = correct
+4_confusion,4class,sigmoid,test,actual_Covid-19__predicted_Normal,Covid-19,44,2791,
+4_confusion,4class,sigmoid,test,actual_Covid-19__predicted_Pneumonia,Covid-19,0,2791,
+4_confusion,4class,sigmoid,test,actual_Covid-19__predicted_Tuberculosis,Covid-19,9,2791,
+4_confusion,4class,sigmoid,test,actual_Normal__predicted_Covid-19,Normal,54,2791,
+4_confusion,4class,sigmoid,test,actual_Normal__predicted_Normal,Normal,638,2791,diagonal = correct
+4_confusion,4class,sigmoid,test,actual_Normal__predicted_Pneumonia,Normal,5,2791,
+4_confusion,4class,sigmoid,test,actual_Normal__predicted_Tuberculosis,Normal,3,2791,
+4_confusion,4class,sigmoid,test,actual_Pneumonia__predicted_Covid-19,Pneumonia,2,2791,
+4_confusion,4class,sigmoid,test,actual_Pneumonia__predicted_Normal,Pneumonia,25,2791,
+4_confusion,4class,sigmoid,test,actual_Pneumonia__predicted_Pneumonia,Pneumonia,664,2791,diagonal = correct
+4_confusion,4class,sigmoid,test,actual_Pneumonia__predicted_Tuberculosis,Pneumonia,2,2791,
+4_confusion,4class,sigmoid,test,actual_Tuberculosis__predicted_Covid-19,Tuberculosis,0,2791,
+4_confusion,4class,sigmoid,test,actual_Tuberculosis__predicted_Normal,Tuberculosis,9,2791,
+4_confusion,4class,sigmoid,test,actual_Tuberculosis__predicted_Pneumonia,Tuberculosis,0,2791,
+4_confusion,4class,sigmoid,test,actual_Tuberculosis__predicted_Tuberculosis,Tuberculosis,689,2791,diagonal = correct
+0_config,2class,softmax,,backbone,,google/medsiglip-448,,FROZEN; eval() + torch.no_grad(); zero weights updated
+0_config,2class,softmax,,trained_part,,one nn.Linear layer,,input 1152 features -> 2 classes
+0_config,2class,softmax,,train_images,,10777,10777,full Training split; probe learned from these features only
+0_config,2class,softmax,,val_images,,1994,1994,used only to choose the best of 10 epochs
+0_config,2class,softmax,,test_images,,1393,1393,scored once at the end
+0_config,2class,softmax,,optimizer,,Adam lr=0.001,,"10 epochs, batch shuffled each epoch"
+0_config,2class,softmax,,feature_scaling,,mean/std from Training only,,no test statistics used
+0_config,2class,softmax,,best_epoch,,9,,selected on validation accuracy out of 10
+1_epoch_history,2class,softmax,epoch_01,train_acc,,0.977902,,
+1_epoch_history,2class,softmax,epoch_01,val_acc,,0.980885,,
+1_epoch_history,2class,softmax,epoch_01,train_loss,,0.112249,,
+1_epoch_history,2class,softmax,epoch_01,val_loss,,0.046782,,
+1_epoch_history,2class,softmax,epoch_02,train_acc,,0.982358,,
+1_epoch_history,2class,softmax,epoch_02,val_acc,,0.986922,,
+1_epoch_history,2class,softmax,epoch_02,train_loss,,0.065271,,
+1_epoch_history,2class,softmax,epoch_02,val_loss,,0.031775,,
+1_epoch_history,2class,softmax,epoch_03,train_acc,,0.983287,,
+1_epoch_history,2class,softmax,epoch_03,val_acc,,0.98994,,
+1_epoch_history,2class,softmax,epoch_03,train_loss,,0.056388,,
+1_epoch_history,2class,softmax,epoch_03,val_loss,,0.032177,,
+1_epoch_history,2class,softmax,epoch_04,train_acc,,0.98403,,
+1_epoch_history,2class,softmax,epoch_04,val_acc,,0.986922,,
+1_epoch_history,2class,softmax,epoch_04,train_loss,,0.052236,,
+1_epoch_history,2class,softmax,epoch_04,val_loss,,0.035716,,
+1_epoch_history,2class,softmax,epoch_05,train_acc,,0.985144,,
+1_epoch_history,2class,softmax,epoch_05,val_acc,,0.982897,,
+1_epoch_history,2class,softmax,epoch_05,train_loss,,0.048092,,
+1_epoch_history,2class,softmax,epoch_05,val_loss,,0.036893,,
+1_epoch_history,2class,softmax,epoch_06,train_acc,,0.987187,,
+1_epoch_history,2class,softmax,epoch_06,val_acc,,0.98994,,
+1_epoch_history,2class,softmax,epoch_06,train_loss,,0.045336,,
+1_epoch_history,2class,softmax,epoch_06,val_loss,,0.02911,,
+1_epoch_history,2class,softmax,epoch_07,train_acc,,0.987929,,
+1_epoch_history,2class,softmax,epoch_07,val_acc,,0.988934,,
+1_epoch_history,2class,softmax,epoch_07,train_loss,,0.042376,,
+1_epoch_history,2class,softmax,epoch_07,val_loss,,0.024804,,
+1_epoch_history,2class,softmax,epoch_08,train_acc,,0.987929,,
+1_epoch_history,2class,softmax,epoch_08,val_acc,,0.987928,,
+1_epoch_history,2class,softmax,epoch_08,train_loss,,0.04027,,
+1_epoch_history,2class,softmax,epoch_08,val_loss,,0.019856,,
+1_epoch_history,2class,softmax,epoch_09,train_acc,,0.989044,,
+1_epoch_history,2class,softmax,epoch_09,val_acc,,0.993964,,"BEST EPOCH, kept"
+1_epoch_history,2class,softmax,epoch_09,train_loss,,0.038142,,
+1_epoch_history,2class,softmax,epoch_09,val_loss,,0.017806,,
+1_epoch_history,2class,softmax,epoch_10,train_acc,,0.990158,,
+1_epoch_history,2class,softmax,epoch_10,val_acc,,0.987928,,
+1_epoch_history,2class,softmax,epoch_10,train_loss,,0.036649,,
+1_epoch_history,2class,softmax,epoch_10,val_loss,,0.024737,,
+2_headline,2class,softmax,val,accuracy,ALL,0.993964,994,
+2_headline,2class,softmax,val,precision_macro,ALL (macro),0.994019,994,
+2_headline,2class,softmax,val,recall_macro,ALL (macro),0.993939,994,
+2_headline,2class,softmax,val,f1_macro,ALL (macro),0.993963,994,
+2_headline,2class,softmax,val,auc,ALL,0.999887,994,one-vs-rest macro AUC
+2_headline,2class,softmax,val,loss,ALL,0.017806,994,
+2_headline,2class,softmax,val,unknown_at_0.5,ALL,0,994,cases where no class passed 0.5
+2_headline,2class,softmax,val,mean_top_score,ALL,0.990386,994,
+3_per_class,2class,softmax,val,precision,Normal,0.990079,500,
+3_per_class,2class,softmax,val,recall_sensitivity,Normal,0.998,500,
+3_per_class,2class,softmax,val,f1,Normal,0.994024,500,
+3_per_class,2class,softmax,val,support,Normal,500,500,
+3_per_class,2class,softmax,val,specificity,Normal,0.989879,500,derived from the confusion matrix
+3_per_class,2class,softmax,val,tp,Normal,499,500,derived from the confusion matrix
+3_per_class,2class,softmax,val,fn,Normal,1,500,derived from the confusion matrix
+3_per_class,2class,softmax,val,fp,Normal,5,500,derived from the confusion matrix
+3_per_class,2class,softmax,val,tn,Normal,489,500,derived from the confusion matrix
+3_per_class,2class,softmax,val,precision,Pneumonia,0.997959,494,
+3_per_class,2class,softmax,val,recall_sensitivity,Pneumonia,0.989879,494,
+3_per_class,2class,softmax,val,f1,Pneumonia,0.993902,494,
+3_per_class,2class,softmax,val,support,Pneumonia,494,494,
+3_per_class,2class,softmax,val,specificity,Pneumonia,0.998,494,derived from the confusion matrix
+3_per_class,2class,softmax,val,tp,Pneumonia,489,494,derived from the confusion matrix
+3_per_class,2class,softmax,val,fn,Pneumonia,5,494,derived from the confusion matrix
+3_per_class,2class,softmax,val,fp,Pneumonia,1,494,derived from the confusion matrix
+3_per_class,2class,softmax,val,tn,Pneumonia,499,494,derived from the confusion matrix
+4_confusion,2class,softmax,val,actual_Normal__predicted_Normal,Normal,499,994,diagonal = correct
+4_confusion,2class,softmax,val,actual_Normal__predicted_Pneumonia,Normal,1,994,
+4_confusion,2class,softmax,val,actual_Pneumonia__predicted_Normal,Pneumonia,5,994,
+4_confusion,2class,softmax,val,actual_Pneumonia__predicted_Pneumonia,Pneumonia,489,994,diagonal = correct
+2_headline,2class,softmax,test,accuracy,ALL,0.983489,1393,
+2_headline,2class,softmax,test,precision_macro,ALL (macro),0.983508,1393,
+2_headline,2class,softmax,test,recall_macro,ALL (macro),0.983478,1393,
+2_headline,2class,softmax,test,f1_macro,ALL (macro),0.983488,1393,
+2_headline,2class,softmax,test,auc,ALL,0.999347,1393,one-vs-rest macro AUC
+2_headline,2class,softmax,test,loss,ALL,0.034175,1393,
+2_headline,2class,softmax,test,unknown_at_0.5,ALL,0,1393,cases where no class passed 0.5
+2_headline,2class,softmax,test,mean_top_score,ALL,0.985231,1393,
+3_per_class,2class,softmax,test,precision,Normal,0.981508,700,
+3_per_class,2class,softmax,test,recall_sensitivity,Normal,0.985714,700,
+3_per_class,2class,softmax,test,f1,Normal,0.983607,700,
+3_per_class,2class,softmax,test,support,Normal,700,700,
+3_per_class,2class,softmax,test,specificity,Normal,0.981241,700,derived from the confusion matrix
+3_per_class,2class,softmax,test,tp,Normal,690,700,derived from the confusion matrix
+3_per_class,2class,softmax,test,fn,Normal,10,700,derived from the confusion matrix
+3_per_class,2class,softmax,test,fp,Normal,13,700,derived from the confusion matrix
+3_per_class,2class,softmax,test,tn,Normal,680,700,derived from the confusion matrix
+3_per_class,2class,softmax,test,precision,Pneumonia,0.985507,693,
+3_per_class,2class,softmax,test,recall_sensitivity,Pneumonia,0.981241,693,
+3_per_class,2class,softmax,test,f1,Pneumonia,0.983369,693,
+3_per_class,2class,softmax,test,support,Pneumonia,693,693,
+3_per_class,2class,softmax,test,specificity,Pneumonia,0.985714,693,derived from the confusion matrix
+3_per_class,2class,softmax,test,tp,Pneumonia,680,693,derived from the confusion matrix
+3_per_class,2class,softmax,test,fn,Pneumonia,13,693,derived from the confusion matrix
+3_per_class,2class,softmax,test,fp,Pneumonia,10,693,derived from the confusion matrix
+3_per_class,2class,softmax,test,tn,Pneumonia,690,693,derived from the confusion matrix
+4_confusion,2class,softmax,test,actual_Normal__predicted_Normal,Normal,690,1393,diagonal = correct
+4_confusion,2class,softmax,test,actual_Normal__predicted_Pneumonia,Normal,10,1393,
+4_confusion,2class,softmax,test,actual_Pneumonia__predicted_Normal,Pneumonia,13,1393,
+4_confusion,2class,softmax,test,actual_Pneumonia__predicted_Pneumonia,Pneumonia,680,1393,diagonal = correct
+0_config,2class,sigmoid,,backbone,,google/medsiglip-448,,FROZEN; eval() + torch.no_grad(); zero weights updated
+0_config,2class,sigmoid,,trained_part,,one nn.Linear layer,,input 1152 features -> 2 classes
+0_config,2class,sigmoid,,train_images,,10777,10777,full Training split; probe learned from these features only
+0_config,2class,sigmoid,,val_images,,1994,1994,used only to choose the best of 10 epochs
+0_config,2class,sigmoid,,test_images,,1393,1393,scored once at the end
+0_config,2class,sigmoid,,optimizer,,Adam lr=0.001,,"10 epochs, batch shuffled each epoch"
+0_config,2class,sigmoid,,feature_scaling,,mean/std from Training only,,no test statistics used
+0_config,2class,sigmoid,,best_epoch,,7,,selected on validation accuracy out of 10
+1_epoch_history,2class,sigmoid,epoch_01,train_acc,,0.973816,,
+1_epoch_history,2class,sigmoid,epoch_01,val_acc,,0.970825,,
+1_epoch_history,2class,sigmoid,epoch_01,train_loss,,0.134075,,
+1_epoch_history,2class,sigmoid,epoch_01,val_loss,,0.075571,,
+1_epoch_history,2class,sigmoid,epoch_02,train_acc,,0.978087,,
+1_epoch_history,2class,sigmoid,epoch_02,val_acc,,0.982897,,
+1_epoch_history,2class,sigmoid,epoch_02,train_loss,,0.076401,,
+1_epoch_history,2class,sigmoid,epoch_02,val_loss,,0.044147,,
+1_epoch_history,2class,sigmoid,epoch_03,train_acc,,0.980316,,
+1_epoch_history,2class,sigmoid,epoch_03,val_acc,,0.979879,,
+1_epoch_history,2class,sigmoid,epoch_03,train_loss,,0.06594,,
+1_epoch_history,2class,sigmoid,epoch_03,val_loss,,0.044551,,
+1_epoch_history,2class,sigmoid,epoch_04,train_acc,,0.982173,,
+1_epoch_history,2class,sigmoid,epoch_04,val_acc,,0.984909,,
+1_epoch_history,2class,sigmoid,epoch_04,train_loss,,0.059812,,
+1_epoch_history,2class,sigmoid,epoch_04,val_loss,,0.038374,,
+1_epoch_history,2class,sigmoid,epoch_05,train_acc,,0.981616,,
+1_epoch_history,2class,sigmoid,epoch_05,val_acc,,0.979879,,
+1_epoch_history,2class,sigmoid,epoch_05,train_loss,,0.056017,,
+1_epoch_history,2class,sigmoid,epoch_05,val_loss,,0.044647,,
+1_epoch_history,2class,sigmoid,epoch_06,train_acc,,0.98403,,
+1_epoch_history,2class,sigmoid,epoch_06,val_acc,,0.988934,,
+1_epoch_history,2class,sigmoid,epoch_06,train_loss,,0.052415,,
+1_epoch_history,2class,sigmoid,epoch_06,val_loss,,0.031728,,
+1_epoch_history,2class,sigmoid,epoch_07,train_acc,,0.985515,,
+1_epoch_history,2class,sigmoid,epoch_07,val_acc,,0.98994,,"BEST EPOCH, kept"
+1_epoch_history,2class,sigmoid,epoch_07,train_loss,,0.04967,,
+1_epoch_history,2class,sigmoid,epoch_07,val_loss,,0.029894,,
+1_epoch_history,2class,sigmoid,epoch_08,train_acc,,0.985701,,
+1_epoch_history,2class,sigmoid,epoch_08,val_acc,,0.987928,,
+1_epoch_history,2class,sigmoid,epoch_08,train_loss,,0.047358,,
+1_epoch_history,2class,sigmoid,epoch_08,val_loss,,0.02627,,
+1_epoch_history,2class,sigmoid,epoch_09,train_acc,,0.985887,,
+1_epoch_history,2class,sigmoid,epoch_09,val_acc,,0.98994,,
+1_epoch_history,2class,sigmoid,epoch_09,train_loss,,0.045158,,
+1_epoch_history,2class,sigmoid,epoch_09,val_loss,,0.022996,,
+1_epoch_history,2class,sigmoid,epoch_10,train_acc,,0.987187,,
+1_epoch_history,2class,sigmoid,epoch_10,val_acc,,0.986922,,
+1_epoch_history,2class,sigmoid,epoch_10,train_loss,,0.04341,,
+1_epoch_history,2class,sigmoid,epoch_10,val_loss,,0.02945,,
+2_headline,2class,sigmoid,val,accuracy,ALL,0.98994,994,
+2_headline,2class,sigmoid,val,precision_macro,ALL (macro),0.990046,994,
+2_headline,2class,sigmoid,val,recall_macro,ALL (macro),0.989903,994,
+2_headline,2class,sigmoid,val,f1_macro,ALL (macro),0.989938,994,
+2_headline,2class,sigmoid,val,auc,ALL,0.999781,994,one-vs-rest macro AUC
+2_headline,2class,sigmoid,val,loss,ALL,0.029894,994,
+2_headline,2class,sigmoid,val,unknown_at_0.5,ALL,1,994,cases where no class passed 0.5
+2_headline,2class,sigmoid,val,mean_top_score,ALL,0.982236,994,
+3_per_class,2class,sigmoid,val,precision,Normal,0.98419,500,
+3_per_class,2class,sigmoid,val,recall_sensitivity,Normal,0.996,500,
+3_per_class,2class,sigmoid,val,f1,Normal,0.99006,500,
+3_per_class,2class,sigmoid,val,support,Normal,500,500,
+3_per_class,2class,sigmoid,val,specificity,Normal,0.983806,500,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,tp,Normal,498,500,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,fn,Normal,2,500,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,fp,Normal,8,500,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,tn,Normal,486,500,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,precision,Pneumonia,0.995902,494,
+3_per_class,2class,sigmoid,val,recall_sensitivity,Pneumonia,0.983806,494,
+3_per_class,2class,sigmoid,val,f1,Pneumonia,0.989817,494,
+3_per_class,2class,sigmoid,val,support,Pneumonia,494,494,
+3_per_class,2class,sigmoid,val,specificity,Pneumonia,0.996,494,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,tp,Pneumonia,486,494,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,fn,Pneumonia,8,494,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,fp,Pneumonia,2,494,derived from the confusion matrix
+3_per_class,2class,sigmoid,val,tn,Pneumonia,498,494,derived from the confusion matrix
+4_confusion,2class,sigmoid,val,actual_Normal__predicted_Normal,Normal,498,994,diagonal = correct
+4_confusion,2class,sigmoid,val,actual_Normal__predicted_Pneumonia,Normal,2,994,
+4_confusion,2class,sigmoid,val,actual_Pneumonia__predicted_Normal,Pneumonia,8,994,
+4_confusion,2class,sigmoid,val,actual_Pneumonia__predicted_Pneumonia,Pneumonia,486,994,diagonal = correct
+2_headline,2class,sigmoid,test,accuracy,ALL,0.984925,1393,
+2_headline,2class,sigmoid,test,precision_macro,ALL (macro),0.985036,1393,
+2_headline,2class,sigmoid,test,recall_macro,ALL (macro),0.984892,1393,
+2_headline,2class,sigmoid,test,f1_macro,ALL (macro),0.984923,1393,
+2_headline,2class,sigmoid,test,auc,ALL,0.999219,1393,one-vs-rest macro AUC
+2_headline,2class,sigmoid,test,loss,ALL,0.041809,1393,
+2_headline,2class,sigmoid,test,unknown_at_0.5,ALL,1,1393,cases where no class passed 0.5
+2_headline,2class,sigmoid,test,mean_top_score,ALL,0.978004,1393,
+3_per_class,2class,sigmoid,test,precision,Normal,0.978843,700,
+3_per_class,2class,sigmoid,test,recall_sensitivity,Normal,0.991429,700,
+3_per_class,2class,sigmoid,test,f1,Normal,0.985096,700,
+3_per_class,2class,sigmoid,test,support,Normal,700,700,
+3_per_class,2class,sigmoid,test,specificity,Normal,0.978355,700,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,tp,Normal,694,700,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,fn,Normal,6,700,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,fp,Normal,15,700,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,tn,Normal,678,700,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,precision,Pneumonia,0.991228,693,
+3_per_class,2class,sigmoid,test,recall_sensitivity,Pneumonia,0.978355,693,
+3_per_class,2class,sigmoid,test,f1,Pneumonia,0.984749,693,
+3_per_class,2class,sigmoid,test,support,Pneumonia,693,693,
+3_per_class,2class,sigmoid,test,specificity,Pneumonia,0.991429,693,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,tp,Pneumonia,678,693,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,fn,Pneumonia,15,693,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,fp,Pneumonia,6,693,derived from the confusion matrix
+3_per_class,2class,sigmoid,test,tn,Pneumonia,694,693,derived from the confusion matrix
+4_confusion,2class,sigmoid,test,actual_Normal__predicted_Normal,Normal,694,1393,diagonal = correct
+4_confusion,2class,sigmoid,test,actual_Normal__predicted_Pneumonia,Normal,6,1393,
+4_confusion,2class,sigmoid,test,actual_Pneumonia__predicted_Normal,Pneumonia,15,1393,
+4_confusion,2class,sigmoid,test,actual_Pneumonia__predicted_Pneumonia,Pneumonia,678,1393,diagonal = correct
