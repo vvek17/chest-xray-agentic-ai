@@ -1,0 +1,20 @@
+{
+  "checking": 3,
+  "title": "Current dashboard failure and route regression checks",
+  "tests": {
+    "tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "runtime_s": 5.391,
+    "scope": "Current dashboard routing, invalid inputs, saved UI behavior, dataset separation and audit runner parity. Test doubles are used only in regression tests.",
+    "passed": 38
+  },
+  "rules": {
+    "agreement": "Accept matching labels regardless of initial score.",
+    "disagreement": "Run the existing three additional analysis steps.",
+    "resolution": "Combined score must exceed 0.70 and extra analysis must not contradict the candidate.",
+    "error": "Return human review when classifier or generation fails.",
+    "scope": "Legacy scope checker is intentionally not part of this workflow."
+  }
+}

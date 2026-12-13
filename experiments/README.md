@@ -30,6 +30,7 @@ these paths. See `results/README.md`.
 | `results/unseen_external_evaluation/` | 30 Nov 2026 | Current | 100 CheXpert images the models had never seen. |
 | `results/capstone_answers/` | 1 Dec 2026 | Current | The CSVs answering the five capstone questions. |
 | `experiments/current/hybrid_pipeline/` | 2 Dec 2026 | Current | Three CSVs splitting the hybrid by the route each image takes. |
+| `experiments/current/threshold_validation/` | 2 Dec 2026 | Current | Tests the 0.7 deciding line on all 8 test sets. It was rejected. The line stays at 0.5. |
 
 Also current, but not under `results/`:
 

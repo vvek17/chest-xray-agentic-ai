@@ -1,0 +1,2267 @@
+{
+  "checking": 2,
+  "title": "Current dashboard validation results",
+  "phase": "validation",
+  "workflow": "frontend.agent_review.analyze_case",
+  "complete": true,
+  "summary": {
+    "individual_models": {
+      "MedSigLIP": {
+        "n": 40,
+        "answered": 40,
+        "correct": 35,
+        "incorrect": 5,
+        "needs_review_or_failed": 0,
+        "coverage": 1.0,
+        "correct_fraction_all": 0.875,
+        "accuracy_among_answered": 0.875
+      },
+      "MedGemma": {
+        "n": 40,
+        "answered": 40,
+        "correct": 30,
+        "incorrect": 10,
+        "needs_review_or_failed": 0,
+        "coverage": 1.0,
+        "correct_fraction_all": 0.75,
+        "accuracy_among_answered": 0.75
+      }
+    },
+    "current_dashboard_workflow": {
+      "n": 40,
+      "answered": 33,
+      "correct": 30,
+      "incorrect": 3,
+      "needs_review_or_failed": 7,
+      "coverage": 0.825,
+      "correct_fraction_all": 0.75,
+      "accuracy_among_answered": 0.9090909090909091
+    },
+    "additional_analysis_routes": {
+      "skipped": 31,
+      "finished": 9
+    },
+    "per_source": {
+      "Guangzhou": {
+        "n": 20,
+        "answered": 16,
+        "correct": 16,
+        "incorrect": 0,
+        "needs_review_or_failed": 4,
+        "coverage": 0.8,
+        "correct_fraction_all": 0.8,
+        "accuracy_among_answered": 1.0
+      },
+      "NIH": {
+        "n": 20,
+        "answered": 17,
+        "correct": 14,
+        "incorrect": 3,
+        "needs_review_or_failed": 3,
+        "coverage": 0.85,
+        "correct_fraction_all": 0.7,
+        "accuracy_among_answered": 0.8235294117647058
+      }
+    },
+    "failures": 0,
+    "interpretation": "Matches to dataset labels, not verified diagnoses. Reviewed cases are not counted as correct."
+  },
+  "results": [
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__IM-0005-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G0005",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.5516902208328247,
+              "Pneumonia": -1.9576685428619385
+            },
+            "raw_scores": {
+              "Normal": 0.970952884592663,
+              "Pneumonia": 0.02904711540733694
+            },
+            "calibrated_scores": {
+              "Normal": 0.9274604259453467,
+              "Pneumonia": 0.07253957405465328
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.015352676622569561,
+              "Pneumonia": -0.015542528592050076
+            },
+            "raw_scores": {
+              "Normal": 0.5077231869894419,
+              "Pneumonia": 0.49227681301055815
+            },
+            "calibrated_scores": {
+              "Normal": 0.9088442908699115,
+              "Pneumonia": 0.09115570913008851
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.090200457983883
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__IM-0225-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G0225",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 3.1326370239257812,
+              "Pneumonia": -2.408268690109253
+            },
+            "raw_scores": {
+              "Normal": 0.9960923574350536,
+              "Pneumonia": 0.003907642564946303
+            },
+            "calibrated_scores": {
+              "Normal": 0.982086660958046,
+              "Pneumonia": 0.01791333904195405
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.016886312514543533,
+              "Pneumonia": -0.016653098165988922
+            },
+            "raw_scores": {
+              "Normal": 0.5083840667540179,
+              "Pneumonia": 0.4916159332459821
+            },
+            "calibrated_scores": {
+              "Normal": 0.9272489233153967,
+              "Pneumonia": 0.0727510766846034
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1127525829942897
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__IM-0318-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G0318",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.6043245792388916,
+              "Pneumonia": -1.5538512468338013
+            },
+            "raw_scores": {
+              "Normal": 0.8964303091773409,
+              "Pneumonia": 0.10356969082265906
+            },
+            "calibrated_scores": {
+              "Normal": 0.829212143559785,
+              "Pneumonia": 0.170787856440215
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.008102986961603165,
+              "Pneumonia": -0.007803496439009905
+            },
+            "raw_scores": {
+              "Normal": 0.5039765370064786,
+              "Pneumonia": 0.49602346299352146
+            },
+            "calibrated_scores": {
+              "Normal": 0.7125018576053586,
+              "Pneumonia": 0.2874981423946414
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1121689999999944
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-0932-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G0932",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.658370852470398,
+              "Pneumonia": -1.0794093608856201
+            },
+            "raw_scores": {
+              "Normal": 0.9392195009129146,
+              "Pneumonia": 0.060780499087085334
+            },
+            "calibrated_scores": {
+              "Normal": 0.8803133727845697,
+              "Pneumonia": 0.11968662721543034
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.007242689840495586,
+              "Pneumonia": -0.008085791952908039
+            },
+            "raw_scores": {
+              "Normal": 0.5038320454164438,
+              "Pneumonia": 0.4961679545835562
+            },
+            "calibrated_scores": {
+              "Normal": 0.70138162625784,
+              "Pneumonia": 0.29861837374216005
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1115364170109387
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1011-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G1011",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.7230533957481384,
+              "Pneumonia": -1.35226309299469
+            },
+            "raw_scores": {
+              "Normal": 0.8884808222164211,
+              "Pneumonia": 0.11151917778357893
+            },
+            "calibrated_scores": {
+              "Normal": 0.8206380705163578,
+              "Pneumonia": 0.1793619294836422
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.006483703851699829,
+              "Pneumonia": -0.007166821509599686
+            },
+            "raw_scores": {
+              "Normal": 0.5034125783497332,
+              "Pneumonia": 0.49658742165026676
+            },
+            "calibrated_scores": {
+              "Normal": 0.6677552657022028,
+              "Pneumonia": 0.33224473429779716
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1368503330159
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1148-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G1148",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.9370546340942383,
+              "Pneumonia": -2.1381442546844482
+            },
+            "raw_scores": {
+              "Normal": 0.983294963661379,
+              "Pneumonia": 0.016705036338621002
+            },
+            "calibrated_scores": {
+              "Normal": 0.9504428529346289,
+              "Pneumonia": 0.04955714706537107
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.012687437236309052,
+              "Pneumonia": -0.012516062706708908
+            },
+            "raw_scores": {
+              "Normal": 0.5063005414720076,
+              "Pneumonia": 0.4936994585279923
+            },
+            "calibrated_scores": {
+              "Normal": 0.8545822769233815,
+              "Pneumonia": 0.14541772307661852
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1388041660247836
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1155-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G1155",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.4619874954223633,
+              "Pneumonia": -1.9800517559051514
+            },
+            "raw_scores": {
+              "Normal": 0.9689928452304502,
+              "Pneumonia": 0.031007154769549808
+            },
+            "calibrated_scores": {
+              "Normal": 0.9241471747756509,
+              "Pneumonia": 0.0758528252243491
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.011581873521208763,
+              "Pneumonia": -0.009103055112063885
+            },
+            "raw_scores": {
+              "Normal": 0.5051710477832212,
+              "Pneumonia": 0.49482895221677875
+            },
+            "calibrated_scores": {
+              "Normal": 0.7943505406000388,
+              "Pneumonia": 0.20564945939996118
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1609879579918925
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1240-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G1240",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.747983455657959,
+              "Pneumonia": -1.8330801725387573
+            },
+            "raw_scores": {
+              "Normal": 0.9729083317075016,
+              "Pneumonia": 0.02709166829249838
+            },
+            "calibrated_scores": {
+              "Normal": 0.9308423923561164,
+              "Pneumonia": 0.06915760764388361
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.013409716077148914,
+              "Pneumonia": -0.012301802635192871
+            },
+            "raw_scores": {
+              "Normal": 0.5064275255884267,
+              "Pneumonia": 0.49357247441157326
+            },
+            "calibrated_scores": {
+              "Normal": 0.8603479893400939,
+              "Pneumonia": 0.13965201065990604
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1712823340203613
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1385-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G1385",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 2.7436394691467285,
+              "Pneumonia": -1.597988486289978
+            },
+            "raw_scores": {
+              "Normal": 0.9871518995893515,
+              "Pneumonia": 0.01284810041064852
+            },
+            "calibrated_scores": {
+              "Normal": 0.9587004024198406,
+              "Pneumonia": 0.041299597580159414
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.009071633219718933,
+              "Pneumonia": -0.006494469940662384
+            },
+            "raw_scores": {
+              "Normal": 0.5038914472144507,
+              "Pneumonia": 0.4961085527855493
+            },
+            "calibrated_scores": {
+              "Normal": 0.7059831291733476,
+              "Pneumonia": 0.2940168708266524
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1844510420050938
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1419-0001.png",
+      "actual_label": "Normal",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|G1419",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.6274945735931396,
+              "Pneumonia": -0.9778728485107422
+            },
+            "raw_scores": {
+              "Normal": 0.8327672201163333,
+              "Pneumonia": 0.16723277988366672
+            },
+            "calibrated_scores": {
+              "Normal": 0.7656498801718663,
+              "Pneumonia": 0.23435011982813367
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.002797557972371578,
+              "Pneumonia": -0.0021622872445732355
+            },
+            "raw_scores": {
+              "Normal": 0.5012399587623151,
+              "Pneumonia": 0.49876004123768497
+            },
+            "calibrated_scores": {
+              "Normal": 0.47275840020120574,
+              "Pneumonia": 0.5272415997987943
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1946928329998627
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00001467_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|1467",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 2.3282837867736816,
+              "Pneumonia": -1.4522303342819214
+            },
+            "raw_scores": {
+              "Normal": 0.9776977743800739,
+              "Pneumonia": 0.022302225619926137
+            },
+            "calibrated_scores": {
+              "Normal": 0.9394957146528043,
+              "Pneumonia": 0.06050428534719568
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.017973756417632103,
+              "Pneumonia": -0.017266547307372093
+            },
+            "raw_scores": {
+              "Normal": 0.5088091642904369,
+              "Pneumonia": 0.4911908357095631
+            },
+            "calibrated_scores": {
+              "Normal": 0.9372119309125305,
+              "Pneumonia": 0.06278806908746944
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.2091024999972433
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00005419_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|5419",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.8795205354690552,
+              "Pneumonia": -1.938828945159912
+            },
+            "raw_scores": {
+              "Normal": 0.9785080271480171,
+              "Pneumonia": 0.02149197285198294
+            },
+            "calibrated_scores": {
+              "Normal": 0.9410186717655077,
+              "Pneumonia": 0.05898132823449227
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.022836368530988693,
+              "Pneumonia": -0.024637915194034576
+            },
+            "raw_scores": {
+              "Normal": 0.5118663423105805,
+              "Pneumonia": 0.4881336576894196
+            },
+            "calibrated_scores": {
+              "Normal": 0.9789451240123188,
+              "Pneumonia": 0.021054875987681132
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.204686583019793
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00007826_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|7826",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.1713488101959229,
+              "Pneumonia": -1.9524668455123901
+            },
+            "raw_scores": {
+              "Normal": 0.9578644977404501,
+              "Pneumonia": 0.04213550225954989
+            },
+            "calibrated_scores": {
+              "Normal": 0.906534429176643,
+              "Pneumonia": 0.09346557082335703
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.013695655390620232,
+              "Pneumonia": -0.012321621179580688
+            },
+            "raw_scores": {
+              "Normal": 0.5065039522702969,
+              "Pneumonia": 0.4934960477297031
+            },
+            "calibrated_scores": {
+              "Normal": 0.863725022735031,
+              "Pneumonia": 0.136274977264969
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.2218386250024196
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00011510_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|11510",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.5866235494613647,
+              "Pneumonia": -1.552883267402649
+            },
+            "raw_scores": {
+              "Normal": 0.9584932643727224,
+              "Pneumonia": 0.041506735627277594
+            },
+            "calibrated_scores": {
+              "Normal": 0.907482815763629,
+              "Pneumonia": 0.09251718423637106
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.021289749071002007,
+              "Pneumonia": -0.022799601778388023
+            },
+            "raw_scores": {
+              "Normal": 0.5110205525592683,
+              "Pneumonia": 0.48897944744073174
+            },
+            "calibrated_scores": {
+              "Normal": 0.9713901349746882,
+              "Pneumonia": 0.028609865025311872
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.2042861660011113
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00014750_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|14750",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 2.119546413421631,
+              "Pneumonia": -2.171476125717163
+            },
+            "raw_scores": {
+              "Normal": 0.9864939910326326,
+              "Pneumonia": 0.013506008967367412
+            },
+            "calibrated_scores": {
+              "Normal": 0.9572404391088828,
+              "Pneumonia": 0.042759560891117175
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.020192770287394524,
+              "Pneumonia": -0.019320935010910034
+            },
+            "raw_scores": {
+              "Normal": 0.5098771412325478,
+              "Pneumonia": 0.49012285876745226
+            },
+            "calibrated_scores": {
+              "Normal": 0.9568937933176889,
+              "Pneumonia": 0.0431062066823111
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.2453939160041045
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00014998_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|14998",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.5703864097595215,
+              "Pneumonia": -1.292816400527954
+            },
+            "raw_scores": {
+              "Normal": 0.9459971539272511,
+              "Pneumonia": 0.054002846072748814
+            },
+            "calibrated_scores": {
+              "Normal": 0.889464167947551,
+              "Pneumonia": 0.11053583205244895
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.02196553163230419,
+              "Pneumonia": -0.02280331403017044
+            },
+            "raw_scores": {
+              "Normal": 0.5111903424581532,
+              "Pneumonia": 0.48880965754184674
+            },
+            "calibrated_scores": {
+              "Normal": 0.9730927307033094,
+              "Pneumonia": 0.02690726929669062
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.240181417000713
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00020755_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|20755",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.9529253840446472,
+              "Pneumonia": -0.3873959183692932
+            },
+            "raw_scores": {
+              "Normal": 0.7925427745392015,
+              "Pneumonia": 0.2074572254607985
+            },
+            "calibrated_scores": {
+              "Normal": 0.7298724353565789,
+              "Pneumonia": 0.2701275646434211
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.014702919870615005,
+              "Pneumonia": -0.01627347059547901
+            },
+            "raw_scores": {
+              "Normal": 0.5077434784470696,
+              "Pneumonia": 0.49225652155293037
+            },
+            "calibrated_scores": {
+              "Normal": 0.9094670188675769,
+              "Pneumonia": 0.09053298113242314
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.301332084025489
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00025142_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|25142",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.469107985496521,
+              "Pneumonia": -1.1969830989837646
+            },
+            "raw_scores": {
+              "Normal": 0.9349958565467997,
+              "Pneumonia": 0.06500414345320024
+            },
+            "calibrated_scores": {
+              "Normal": 0.874794027133506,
+              "Pneumonia": 0.12520597286649401
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.021477393805980682,
+              "Pneumonia": -0.024763477966189384
+            },
+            "raw_scores": {
+              "Normal": 0.5115581585276677,
+              "Pneumonia": 0.48844184147233227
+            },
+            "calibrated_scores": {
+              "Normal": 0.9764499026351907,
+              "Pneumonia": 0.023550097364809328
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.4004440419957973
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00028110_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|28110",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 1.4155333042144775,
+              "Pneumonia": -0.784392237663269
+            },
+            "raw_scores": {
+              "Normal": 0.9002428243171681,
+              "Pneumonia": 0.09975717568283192
+            },
+            "calibrated_scores": {
+              "Normal": 0.833407483196317,
+              "Pneumonia": 0.1665925168036831
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.026490390300750732,
+              "Pneumonia": -0.028391536325216293
+            },
+            "raw_scores": {
+              "Normal": 0.5137170388230033,
+              "Pneumonia": 0.48628296117699665
+            },
+            "calibrated_scores": {
+              "Normal": 0.989305874319336,
+              "Pneumonia": 0.010694125680663994
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.2254358750069514
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00028281_000.png",
+      "actual_label": "Normal",
+      "source": "NIH",
+      "patient_id": "NIH|28281",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.9616262912750244,
+              "Pneumonia": -0.0316375195980072
+            },
+            "raw_scores": {
+              "Normal": 0.7297321038816316,
+              "Pneumonia": 0.2702678961183684
+            },
+            "calibrated_scores": {
+              "Normal": 0.6781477161852335,
+              "Pneumonia": 0.3218522838147665
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.024440741166472435,
+              "Pneumonia": -0.023951996117830276
+            },
+            "raw_scores": {
+              "Normal": 0.5120958238557027,
+              "Pneumonia": 0.4879041761442973
+            },
+            "calibrated_scores": {
+              "Normal": 0.9806332792805805,
+              "Pneumonia": 0.0193667207194195
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.218432458001189
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1035_virus_1729.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person1035",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -2.049774169921875,
+              "Pneumonia": 1.0102766752243042
+            },
+            "raw_scores": {
+              "Normal": 0.04478552785505252,
+              "Pneumonia": 0.9552144721449475
+            },
+            "calibrated_scores": {
+              "Normal": 0.10346055887125427,
+              "Pneumonia": 0.8965394411287457
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.004395607393234968,
+              "Pneumonia": 0.0038246503099799156
+            },
+            "raw_scores": {
+              "Normal": 0.4979449471462949,
+              "Pneumonia": 0.5020550528537051
+            },
+            "calibrated_scores": {
+              "Normal": 0.20864008897020248,
+              "Pneumonia": 0.7913599110297975
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.259917499992298
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1214_bacteria_3166.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person1214",
+      "result": {
+        "decision": "Uncertain",
+        "status": "needs_review",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.705933153629303,
+              "Pneumonia": -0.2237163782119751
+            },
+            "raw_scores": {
+              "Normal": 0.3817288028088949,
+              "Pneumonia": 0.6182711971911051
+            },
+            "calibrated_scores": {
+              "Normal": 0.4226110550869274,
+              "Pneumonia": 0.5773889449130726
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 28,
+              "predicted_count": 33,
+              "actual_count": 32,
+              "precision": 0.8484848484848485,
+              "recall": 0.875
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": -0.0005647733341902494,
+              "Pneumonia": -0.004380497150123119
+            },
+            "raw_scores": {
+              "Normal": 0.5009539297965686,
+              "Pneumonia": 0.49904607020343134
+            },
+            "calibrated_scores": {
+              "Normal": 0.44637412221121264,
+              "Pneumonia": 0.5536258777887874
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 32,
+              "predicted_count": 38,
+              "actual_count": 32,
+              "precision": 0.8421052631578947,
+              "recall": 1.0
+            }
+          }
+        },
+        "reasons": [
+          "Neither class exceeded the 70% combined research score needed for a final answer."
+        ],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:\n\n**Visible Lung Abnormalities:**\n\n*   **Lung Fields:** The lung fields appear relatively clear, with no obvious consolidation or infiltrates.\n*   **Heart Size:** The heart size appears within normal limits.\n*   **Mediastinum:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, etc.) appears normal in width and alignment.\n*   **Bones:** The ribs and clavicles appear intact.\n\n**Findings that may support or oppose pneumonia:**\n\n*   **No Consolidation:** The absence of consolidation (dense, opaque areas) in the lung fields is a key finding that makes pneumonia less likely.\n*   **No Pleural Effusion:** There is no visible pleural effusion (fluid in the pleural space).\n*   **No",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.5631835470204307,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.6980392156862745,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.4368164529795693,
+            "Pneumonia": 0.5631835470204307
+          },
+          "candidate": "Pneumonia",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 26.888744832976954
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1341_bacteria_3406.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person1341",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -1.1661536693572998,
+              "Pneumonia": 0.5063109993934631
+            },
+            "raw_scores": {
+              "Normal": 0.1580958510975129,
+              "Pneumonia": 0.8419041489024871
+            },
+            "calibrated_scores": {
+              "Normal": 0.23775975276012995,
+              "Pneumonia": 0.76224024723987
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.0083778603002429,
+              "Pneumonia": 0.005926885642111301
+            },
+            "raw_scores": {
+              "Normal": 0.49642387449481906,
+              "Pneumonia": 0.5035761255051809
+            },
+            "calibrated_scores": {
+              "Normal": 0.13030970793611474,
+              "Pneumonia": 0.8696902920638853
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 3.3595682500163093
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1420_bacteria_3647.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person1420",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -1.5297259092330933,
+              "Pneumonia": 2.4556539058685303
+            },
+            "raw_scores": {
+              "Normal": 0.018246270037788226,
+              "Pneumonia": 0.9817537299622118
+            },
+            "calibrated_scores": {
+              "Normal": 0.05612317257223287,
+              "Pneumonia": 0.9438768274277671
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.017498835921287537,
+              "Pneumonia": 0.01618853211402893
+            },
+            "raw_scores": {
+              "Normal": 0.49157895435352883,
+              "Pneumonia": 0.5084210456464712
+            },
+            "calibrated_scores": {
+              "Normal": 0.024166284070017197,
+              "Pneumonia": 0.9758337159299828
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.947324624983594
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1647_virus_2848.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person1647",
+      "result": {
+        "decision": "Uncertain",
+        "status": "needs_review",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.5333051085472107,
+              "Pneumonia": -0.1562466025352478
+            },
+            "raw_scores": {
+              "Normal": 0.4068365450902297,
+              "Pneumonia": 0.5931634549097703
+            },
+            "calibrated_scores": {
+              "Normal": 0.4410980305146922,
+              "Pneumonia": 0.5589019694853078
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 28,
+              "predicted_count": 33,
+              "actual_count": 32,
+              "precision": 0.8484848484848485,
+              "recall": 0.875
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.0008674373384565115,
+              "Pneumonia": -0.003740370739251375
+            },
+            "raw_scores": {
+              "Normal": 0.5011519499812543,
+              "Pneumonia": 0.49884805001874566
+            },
+            "calibrated_scores": {
+              "Normal": 0.4646170060464734,
+              "Pneumonia": 0.5353829939535266
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 32,
+              "predicted_count": 38,
+              "actual_count": 32,
+              "precision": 0.8421052631578947,
+              "recall": 1.0
+            }
+          }
+        },
+        "reasons": [
+          "Neither class exceeded the 70% combined research score needed for a final answer."
+        ],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the provided chest X-ray, here's a description of the visible lung abnormalities and findings that may support or oppose pneumonia:\n\n**Visible Lung Abnormalities:**\n\n*   **Increased Lung Markings:** There appears to be increased prominence of the lung markings, particularly in the lower lung fields. This could be due to various factors, including mild pulmonary edema, atelectasis, or simply the normal appearance of the lung tissue.\n*   **No Obvious Consolidation:** There is no clear evidence of consolidation, which is a hallmark of pneumonia. Consolidation appears as a dense, opaque area within the lung.\n\n**Findings that may support or oppose pneumonia:**\n\n*   **Supportive of Pneumonia:** The increased lung markings could be a sign of inflammation or fluid accumulation in the lungs, which can occur in pneumonia.\n*   **Opposing Pneumonia:** The absence of consolidation is a key finding that makes pneumonia less likely",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.5448424878658319,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.8588235294117647,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.4551575121341681,
+            "Pneumonia": 0.5448424878658319
+          },
+          "candidate": "Pneumonia",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 21.446367208001902
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1724_bacteria_4549.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person1724",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -1.3700954914093018,
+              "Pneumonia": 1.23209810256958
+            },
+            "raw_scores": {
+              "Normal": 0.06899737772670533,
+              "Pneumonia": 0.9310026222732947
+            },
+            "calibrated_scores": {
+              "Normal": 0.13808952867891477,
+              "Pneumonia": 0.8619104713210852
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.008372016251087189,
+              "Pneumonia": 0.007216853089630604
+            },
+            "raw_scores": {
+              "Normal": 0.49610286158572614,
+              "Pneumonia": 0.5038971384142739
+            },
+            "calibrated_scores": {
+              "Normal": 0.11737952622509873,
+              "Pneumonia": 0.8826204737749013
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 3.0500628750014585
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1944_bacteria_4869.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person1944",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -1.2861950397491455,
+              "Pneumonia": 0.3989497423171997
+            },
+            "raw_scores": {
+              "Normal": 0.15641541616877697,
+              "Pneumonia": 0.843584583831223
+            },
+            "calibrated_scores": {
+              "Normal": 0.23611690858871448,
+              "Pneumonia": 0.7638830914112855
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.002520799869671464,
+              "Pneumonia": 0.00048135488759726286
+            },
+            "raw_scores": {
+              "Normal": 0.49924946187439523,
+              "Pneumonia": 0.5007505381256048
+            },
+            "calibrated_scores": {
+              "Normal": 0.29974248223848365,
+              "Pneumonia": 0.7002575177615163
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.917083250009455
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person454_virus_938.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person454",
+      "result": {
+        "decision": "Uncertain",
+        "status": "needs_review",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.8898390531539917,
+              "Pneumonia": -0.05687432736158371
+            },
+            "raw_scores": {
+              "Normal": 0.30301855967207003,
+              "Pneumonia": 0.69698144032793
+            },
+            "calibrated_scores": {
+              "Normal": 0.3627584771905541,
+              "Pneumonia": 0.6372415228094459
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 28,
+              "predicted_count": 33,
+              "actual_count": 32,
+              "precision": 0.8484848484848485,
+              "recall": 0.875
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.010785830207169056,
+              "Pneumonia": -0.010793786495923996
+            },
+            "raw_scores": {
+              "Normal": 0.5053946948273385,
+              "Pneumonia": 0.4946053051726616
+            },
+            "calibrated_scores": {
+              "Normal": 0.8075927377218908,
+              "Pneumonia": 0.19240726227810923
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 32,
+              "predicted_count": 38,
+              "actual_count": 32,
+              "precision": 0.8421052631578947,
+              "recall": 1.0
+            }
+          }
+        },
+        "reasons": [
+          "Neither class exceeded the 70% combined research score needed for a final answer."
+        ],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the chest X-ray provided, here's a description of the visible findings:\n\n**Visible Lung Abnormalities:**\n\n*   **Cardiomegaly:** The heart appears enlarged, which is evident from the increased size of the cardiac silhouette.\n*   **Possible Opacities:** There are some areas of increased density or haziness in the lower lung fields, particularly on the left side. These could represent consolidation, atelectasis, or other infiltrates.\n*   **No Obvious Pleural Effusion:** There is no clear evidence of fluid accumulation in the pleural space.\n\n**Findings that may support or oppose pneumonia:**\n\n*   **Supportive of Pneumonia:** The opacities in the lower lung fields could be indicative of pneumonia. However, it's important to note that these findings could also be due to other conditions like atelectasis or pulmonary edema.\n*   **Opposing Pneumonia:**",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.37132266502577155,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.9450980392156862,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.6286773349742285,
+            "Pneumonia": 0.37132266502577155
+          },
+          "candidate": "Normal",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 23.157553791999817
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person627_virus_1204.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person627",
+      "result": {
+        "decision": "Uncertain",
+        "status": "needs_review",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": -0.12282810360193253,
+              "Pneumonia": -0.37703460454940796
+            },
+            "raw_scores": {
+              "Normal": 0.5632115918883385,
+              "Pneumonia": 0.43678840811166153
+            },
+            "calibrated_scores": {
+              "Normal": 0.553707131637194,
+              "Pneumonia": 0.44629286836280607
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 27,
+              "predicted_count": 31,
+              "actual_count": 32,
+              "precision": 0.8709677419354839,
+              "recall": 0.84375
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.0026329290121793747,
+              "Pneumonia": -3.869575448334217e-05
+            },
+            "raw_scores": {
+              "Normal": 0.49935144204931137,
+              "Pneumonia": 0.5006485579506886
+            },
+            "calibrated_scores": {
+              "Normal": 0.3077541773393373,
+              "Pneumonia": 0.6922458226606627
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 26,
+              "predicted_count": 26,
+              "actual_count": 32,
+              "precision": 1.0,
+              "recall": 0.8125
+            }
+          }
+        },
+        "reasons": [
+          "Neither class exceeded the 70% combined research score needed for a final answer."
+        ],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the provided chest X-ray, here's a description of the visible findings:\n\n**Visible Lung Abnormalities:**\n\n*   **Heart Size:** The heart appears enlarged (cardiomegaly).\n*   **Lung Fields:** The lung fields are relatively clear, with no obvious consolidation or infiltrates.\n*   **Mediastinum:** The mediastinum appears normal in width.\n*   **Bones:** The ribs and clavicles are visible.\n\n**Findings that may support or oppose pneumonia:**\n\n*   **Supportive of Pneumonia:** The presence of pneumonia would typically show consolidation (dense opacities) in the lung fields. However, in this image, there is no obvious consolidation.\n*   **Opposing Pneumonia:** The absence of consolidation is a finding that does not support pneumonia.\n\n**Limitations or Uncertainty:**\n\n*   **Image Quality:** The image quality is adequate, but it is difficult to",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.5933218507916422,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.7490196078431373,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.40667814920835776,
+            "Pneumonia": 0.5933218507916422
+          },
+          "candidate": "Pneumonia",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 21.59388795902487
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person711_virus_1309.png",
+      "actual_label": "Pneumonia",
+      "source": "Guangzhou",
+      "patient_id": "Guangzhou|person711",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -1.0453293323516846,
+              "Pneumonia": 1.2868421077728271
+            },
+            "raw_scores": {
+              "Normal": 0.08849335336251796,
+              "Pneumonia": 0.911506646637482
+            },
+            "calibrated_scores": {
+              "Normal": 0.16277144884164063,
+              "Pneumonia": 0.8372285511583594
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.014227645471692085,
+              "Pneumonia": 0.012904918752610683
+            },
+            "raw_scores": {
+              "Normal": 0.4932172750454529,
+              "Pneumonia": 0.5067827249545471
+            },
+            "calibrated_scores": {
+              "Normal": 0.04353939615790681,
+              "Pneumonia": 0.9564606038420932
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.1496041670034174
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00001255_031.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|1255",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -2.0312280654907227,
+              "Pneumonia": 1.6547706127166748
+            },
+            "raw_scores": {
+              "Normal": 0.024458887004107033,
+              "Pneumonia": 0.975541112995893
+            },
+            "calibrated_scores": {
+              "Normal": 0.06863114387675973,
+              "Pneumonia": 0.9313688561232403
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.02264634519815445,
+              "Pneumonia": 0.023312965407967567
+            },
+            "raw_scores": {
+              "Normal": 0.4885121943782852,
+              "Pneumonia": 0.5114878056217148
+            },
+            "calibrated_scores": {
+              "Normal": 0.007860149224829582,
+              "Pneumonia": 0.9921398507751704
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.424337833013851
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00004641_000.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|4641",
+      "result": {
+        "decision": "Uncertain",
+        "status": "needs_review",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -2.1178641319274902,
+              "Pneumonia": 1.7031276226043701
+            },
+            "raw_scores": {
+              "Normal": 0.021436475852129155,
+              "Pneumonia": 0.9785635241478708
+            },
+            "calibrated_scores": {
+              "Normal": 0.06269978345888605,
+              "Pneumonia": 0.937300216541114
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 28,
+              "predicted_count": 33,
+              "actual_count": 32,
+              "precision": 0.8484848484848485,
+              "recall": 0.875
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.006373385898768902,
+              "Pneumonia": -0.005268095061182976
+            },
+            "raw_scores": {
+              "Normal": 0.5029103373716629,
+              "Pneumonia": 0.4970896626283371
+            },
+            "calibrated_scores": {
+              "Normal": 0.6251498696790232,
+              "Pneumonia": 0.37485013032097675
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 32,
+              "predicted_count": 38,
+              "actual_count": 32,
+              "precision": 0.8421052631578947,
+              "recall": 1.0
+            }
+          }
+        },
+        "reasons": [
+          "Neither class exceeded the 70% combined research score needed for a final answer."
+        ],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the chest X-ray provided, here's a description of the visible lung abnormalities and potential findings:\n\n**Visible Lung Abnormalities:**\n\n*   **Increased Opacities in the Lower Lung Fields:** There appears to be increased opacity (whiteness) in the lower lung fields, particularly in the right lower lung. This could be due to various factors, including fluid accumulation (pleural effusion), consolidation (pneumonia), or atelectasis (lung collapse).\n*   **Possible Interstitial Pattern:** There is a subtle increase in interstitial markings (the lines between the air sacs) in the lower lung fields. This could be related to inflammation or fluid in the lung tissue.\n\n**Findings that May Support or Oppose Pneumonia:**\n\n*   **Supportive Findings:** The increased opacity in the lower lung fields is a common finding in pneumonia.\n*   **Opposing Findings:** The X-ray does not show a clear",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.6010714280720393,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.788235294117647,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.3989285719279607,
+            "Pneumonia": 0.6010714280720393
+          },
+          "candidate": "Pneumonia",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 21.994512958975974
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00008006_000.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|8006",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.2983480989933014,
+              "Pneumonia": -1.0233573913574219
+            },
+            "raw_scores": {
+              "Normal": 0.7894653157287363,
+              "Pneumonia": 0.2105346842712637
+            },
+            "calibrated_scores": {
+              "Normal": 0.7272342527084414,
+              "Pneumonia": 0.2727657472915586
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.014574413187801838,
+              "Pneumonia": -0.017142262309789658
+            },
+            "raw_scores": {
+              "Normal": 0.5079285042472854,
+              "Pneumonia": 0.4920714957527145
+            },
+            "calibrated_scores": {
+              "Normal": 0.9149707329353827,
+              "Pneumonia": 0.08502926706461736
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.898001249996014
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00009245_001.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|9245",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.8209013938903809,
+              "Pneumonia": 0.5204958915710449
+            },
+            "raw_scores": {
+              "Normal": 0.5745416422304115,
+              "Pneumonia": 0.42545835776958846
+            },
+            "calibrated_scores": {
+              "Normal": 0.5618729776827438,
+              "Pneumonia": 0.43812702231725625
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.01860402338206768,
+              "Pneumonia": -0.021018896251916885
+            },
+            "raw_scores": {
+              "Normal": 0.5099044341322757,
+              "Pneumonia": 0.4900955658677243
+            },
+            "calibrated_scores": {
+              "Normal": 0.957310238798383,
+              "Pneumonia": 0.04268976120161709
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 3.166410250007175
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00014524_005.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|14524",
+      "result": {
+        "decision": "Uncertain",
+        "status": "needs_review",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -1.3376437425613403,
+              "Pneumonia": 0.4269094467163086
+            },
+            "raw_scores": {
+              "Normal": 0.14622100161894658,
+              "Pneumonia": 0.8537789983810534
+            },
+            "calibrated_scores": {
+              "Normal": 0.2260078261798829,
+              "Pneumonia": 0.7739921738201171
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 28,
+              "predicted_count": 33,
+              "actual_count": 32,
+              "precision": 0.8484848484848485,
+              "recall": 0.875
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.008649477735161781,
+              "Pneumonia": -0.007530014496296644
+            },
+            "raw_scores": {
+              "Normal": 0.5040447848226274,
+              "Pneumonia": 0.4959552151773726
+            },
+            "calibrated_scores": {
+              "Normal": 0.7176675383901844,
+              "Pneumonia": 0.2823324616098156
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 32,
+              "predicted_count": 38,
+              "actual_count": 32,
+              "precision": 0.8421052631578947,
+              "recall": 1.0
+            }
+          }
+        },
+        "reasons": [
+          "Neither class exceeded the 70% combined research score needed for a final answer."
+        ],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the provided chest X-ray, here's a description of the visible lung abnormalities and potential findings related to pneumonia:\n\n**Visible Lung Abnormalities:**\n\n*   **Increased Opacities:** There appears to be increased opacity (whiteness) in the lower lung fields, particularly in the right lower lobe. This could represent consolidation, which is a hallmark of pneumonia.\n*   **Possible Infiltrates:** The increased opacity could be due to infiltrates, which are areas of inflammation and fluid accumulation in the lung tissue.\n\n**Findings that may support or oppose pneumonia:**\n\n*   **Supportive:** The increased opacity in the lower lung fields is suggestive of pneumonia.\n*   **Opposing:** The X-ray is a single image, and it's difficult to definitively rule out other conditions without additional information.\n\n**Limitations and Uncertainty:**\n\n*   **Single Image:** A single chest X-ray is not sufficient",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.48008138346631696,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.8862745098039215,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.5199186165336831,
+            "Pneumonia": 0.48008138346631696
+          },
+          "candidate": "Normal",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 22.72538504199474
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00014717_002.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|14717",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": -0.209483802318573,
+              "Pneumonia": -0.48843222856521606
+            },
+            "raw_scores": {
+              "Normal": 0.5692883977919176,
+              "Pneumonia": 0.4307116022080823
+            },
+            "calibrated_scores": {
+              "Normal": 0.5580842518718947,
+              "Pneumonia": 0.44191574812810525
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 27,
+              "predicted_count": 31,
+              "actual_count": 32,
+              "precision": 0.8709677419354839,
+              "recall": 0.84375
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.012852284125983715,
+              "Pneumonia": 0.011285006999969482
+            },
+            "raw_scores": {
+              "Normal": 0.49396597017225174,
+              "Pneumonia": 0.5060340298277483
+            },
+            "calibrated_scores": {
+              "Normal": 0.05671149692707245,
+              "Pneumonia": 0.9432885030729276
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 26,
+              "predicted_count": 26,
+              "actual_count": 32,
+              "precision": 1.0,
+              "recall": 0.8125
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the provided chest X-ray, here's a description of the visible lung abnormalities and potential findings:\n\n**Visible Lung Abnormalities:**\n\n*   **Right Lung:** There appears to be some increased opacity in the right lung, particularly in the upper and mid zones. This could be due to various factors, including atelectasis (lung collapse), consolidation (fluid or inflammatory material), or potentially a mass.\n*   **Left Lung:** The left lung appears relatively clear, although there is some increased opacity in the lower lung field. This could be due to atelectasis, consolidation, or other infiltrates.\n*   **Overall:** The lung fields are not fully expanded, which could be due to the patient's position (portable X-ray) or underlying lung disease.\n\n**Findings that may support or oppose pneumonia:**\n\n*   **Supportive of Pneumonia:** The increased opacity in both lungs could be suggestive of",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.7416329285438636,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.8392156862745098,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.25836707145613635,
+            "Pneumonia": 0.7416329285438636
+          },
+          "candidate": "Pneumonia",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 23.42695333302254
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00017605_000.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|17605",
+      "result": {
+        "decision": "Uncertain",
+        "status": "needs_review",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.9348963499069214,
+              "Pneumonia": 1.797672986984253
+            },
+            "raw_scores": {
+              "Normal": 0.061078650088636,
+              "Pneumonia": 0.938921349911364
+            },
+            "calibrated_scores": {
+              "Normal": 0.12734092296014998,
+              "Pneumonia": 0.87265907703985
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 28,
+              "predicted_count": 33,
+              "actual_count": 32,
+              "precision": 0.8484848484848485,
+              "recall": 0.875
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.001942246570251882,
+              "Pneumonia": -0.00324301328510046
+            },
+            "raw_scores": {
+              "Normal": 0.5012963120593529,
+              "Pneumonia": 0.4987036879406471
+            },
+            "calibrated_scores": {
+              "Normal": 0.47797935067139863,
+              "Pneumonia": 0.5220206493286014
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 32,
+              "predicted_count": 38,
+              "actual_count": 32,
+              "precision": 0.8421052631578947,
+              "recall": 1.0
+            }
+          }
+        },
+        "reasons": [
+          "Neither class exceeded the 70% combined research score needed for a final answer."
+        ],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the chest X-ray provided, here's a description of the visible lung abnormalities and potential findings related to pneumonia:\n\n**Visible Lung Abnormalities:**\n\n*   **Right Lower Lung Opacity:** There appears to be increased opacity (whiteness) in the right lower lung field. This could represent consolidation, fluid, or other infiltrates.\n*   **Left Lower Lung Opacity:** There is also some increased opacity in the left lower lung field. This could also represent consolidation, fluid, or other infiltrates.\n*   **Possible Atelectasis:** The lung fields may show some areas of increased density, which could be due to atelectasis (lung collapse).\n\n**Findings that may support or oppose pneumonia:**\n\n*   **Supportive of Pneumonia:** The opacities in the lower lung fields are suggestive of pneumonia. However, other conditions can cause similar findings.\n*   **Opposing Pneumonia:**",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.6630498394764806,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.9098039215686274,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.33695016052351945,
+            "Pneumonia": 0.6630498394764806
+          },
+          "candidate": "Pneumonia",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 22.07131883400143
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00017930_003.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|17930",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": 0.621475338935852,
+              "Pneumonia": 0.6430296897888184
+            },
+            "raw_scores": {
+              "Normal": 0.4946116209007485,
+              "Pneumonia": 0.5053883790992515
+            },
+            "calibrated_scores": {
+              "Normal": 0.5045121260415208,
+              "Pneumonia": 0.49548787395847915
+            }
+          },
+          "MedGemma": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -0.005708692595362663,
+              "Pneumonia": 0.0025982786901295185
+            },
+            "raw_scores": {
+              "Normal": 0.49792326912081475,
+              "Pneumonia": 0.5020767308791853
+            },
+            "calibrated_scores": {
+              "Normal": 0.20731353351684756,
+              "Pneumonia": 0.7926864664831524
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.50423095797305
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00021670_004.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|21670",
+      "result": {
+        "decision": "Normal",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.5840836763381958,
+              "Pneumonia": 0.34740152955055237
+            },
+            "raw_scores": {
+              "Normal": 0.5588958552272838,
+              "Pneumonia": 0.4411041447727162
+            },
+            "calibrated_scores": {
+              "Normal": 0.5506017925695286,
+              "Pneumonia": 0.44939820743047143
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.008997702971100807,
+              "Pneumonia": -0.009685364551842213
+            },
+            "raw_scores": {
+              "Normal": 0.5046706310218172,
+              "Pneumonia": 0.49532936897818286
+            },
+            "calibrated_scores": {
+              "Normal": 0.7623187245017868,
+              "Pneumonia": 0.2376812754982132
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "skipped",
+        "additional_analysis": ""
+      },
+      "time_s": 2.9695099579985254
+    },
+    {
+      "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00026525_001.png",
+      "actual_label": "Pneumonia",
+      "source": "NIH",
+      "patient_id": "NIH|26525",
+      "result": {
+        "decision": "Pneumonia",
+        "status": "accepted",
+        "predictions": {
+          "MedSigLIP": {
+            "label": "Pneumonia",
+            "logits": {
+              "Normal": -2.8074541091918945,
+              "Pneumonia": 1.8495981693267822
+            },
+            "raw_scores": {
+              "Normal": 0.009405112091974033,
+              "Pneumonia": 0.990594887908026
+            },
+            "calibrated_scores": {
+              "Normal": 0.035442064371908555,
+              "Pneumonia": 0.9645579356280914
+            },
+            "validation_reliability": {
+              "class": "Pneumonia",
+              "correct": 28,
+              "predicted_count": 33,
+              "actual_count": 32,
+              "precision": 0.8484848484848485,
+              "recall": 0.875
+            }
+          },
+          "MedGemma": {
+            "label": "Normal",
+            "logits": {
+              "Normal": 0.0024902611039578915,
+              "Pneumonia": -0.0010994334006682038
+            },
+            "raw_scores": {
+              "Normal": 0.5008974226624814,
+              "Pneumonia": 0.49910257733751856
+            },
+            "calibrated_scores": {
+              "Normal": 0.4411925415200856,
+              "Pneumonia": 0.5588074584799144
+            },
+            "validation_reliability": {
+              "class": "Normal",
+              "correct": 32,
+              "predicted_count": 38,
+              "actual_count": 32,
+              "precision": 0.8421052631578947,
+              "recall": 1.0
+            }
+          }
+        },
+        "reasons": [],
+        "additional_analysis_status": "finished",
+        "additional_analysis": "Based on the chest X-ray provided, here's a description of the visible lung abnormalities and potential findings:\n\n**Visible Lung Abnormalities:**\n\n*   **Bilateral Pulmonary Edema:** There is a significant amount of fluid in both lungs, appearing as increased opacity (whiteness) in the lung fields. This is most prominent in the lower lung zones.\n*   **Pleural Effusions:** There are likely bilateral pleural effusions, indicated by the blunting of the costophrenic angles (the angles where the ribs meet the diaphragm). This is suggested by the increased density in the lower lung fields.\n*   **Increased Lung Markings:** The lung markings appear more prominent and widespread than normal, suggesting fluid or inflammation in the lung tissue.\n\n**Findings that may support or oppose pneumonia:**\n\n*   **Supportive of Pneumonia:** The bilateral pulmonary edema and pleural effusions could be caused by pneumonia, especially if the",
+        "reliability_check": {
+          "models_agree": false,
+          "combined_pneumonia_score": 0.7220030944170169,
+          "final_cutoff": 0.7,
+          "validation_weights": {
+            "MedSigLIP": 0.4022068860747261,
+            "MedGemma": 0.5977931139252738
+          },
+          "image_contrast": 0.8509803921568627,
+          "minimum_contrast": 0.28627450980392155,
+          "image_check": "passed"
+        },
+        "disagreement_resolution": {
+          "weighted_scores": {
+            "Normal": 0.27799690558298307,
+            "Pneumonia": 0.7220030944170169
+          },
+          "candidate": "Pneumonia",
+          "cutoff": 0.7,
+          "analysis_label": null,
+          "analysis_conflicts": false
+        }
+      },
+      "time_s": 21.334789792017546
+    }
+  ]
+}

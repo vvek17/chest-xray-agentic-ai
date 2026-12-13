@@ -1,0 +1,100 @@
+{
+  "phase": "exploration",
+  "seed": 42,
+  "per_class": 5,
+  "purpose": "debugging only",
+  "mode": "offline_all_prompts",
+  "cases": [
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Normal/NORMAL2-IM-0173-0001-0001.jpeg",
+      "true_label": "Normal",
+      "patient_id": "guangzhou_paediatric:NORMAL2-IM-0173-0001-0001",
+      "source": "guangzhou_paediatric",
+      "sha256": "409f0f6c0f8a5b8ed4e0645633b07812aff5991aaee75bbe48044711a55c7c2c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Normal/Normal-1436.png",
+      "true_label": "Normal",
+      "patient_id": "tb_database:Normal-1436",
+      "source": "tb_database",
+      "sha256": "b9ebf3646a4f00faeb1e7fe0affa726f2091791be2816657c169135db7bf0e34"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Normal/Normal-234.png",
+      "true_label": "Normal",
+      "patient_id": "tb_database:Normal-234",
+      "source": "tb_database",
+      "sha256": "77ebb7915ed965fd70e2502640ae7d33b6798dd5549b872935902d881455807c"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Normal/Normal-2636.png",
+      "true_label": "Normal",
+      "patient_id": "tb_database:Normal-2636",
+      "source": "tb_database",
+      "sha256": "1cb6034437df345dad224f60d29359e8a2babc4117a871fcb43b3b8d97c28b67"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Normal/Normal-407.png",
+      "true_label": "Normal",
+      "patient_id": "tb_database:Normal-407",
+      "source": "tb_database",
+      "sha256": "0fa9f25a16dcf5d1dd23e56747e2db8c81854f755dd89618d6afe6b93099b06d"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Pneumonia/person1050_bacteria_2984.jpeg",
+      "true_label": "Pneumonia",
+      "patient_id": "guangzhou:person1050",
+      "source": "guangzhou_paediatric",
+      "sha256": "e11de6872837a0e41798927febdbd9615351258ccec627f11f3c8ae1a9ab695b"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Pneumonia/person262_bacteria_1226.jpeg",
+      "true_label": "Pneumonia",
+      "patient_id": "guangzhou:person262",
+      "source": "guangzhou_paediatric",
+      "sha256": "d166f41183a533cf8271b7de4ffc495378f89b4d7a76ed3e25aa570a9e6ecdfa"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Pneumonia/person491_bacteria_2071.jpeg",
+      "true_label": "Pneumonia",
+      "patient_id": "guangzhou:person491",
+      "source": "guangzhou_paediatric",
+      "sha256": "f6bd5bf720068b4a6b76299d667c14f42fec0c25f3c5c5af44fc35f27e29f7a0"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Pneumonia/person494_virus_1000.jpeg",
+      "true_label": "Pneumonia",
+      "patient_id": "guangzhou:person494",
+      "source": "guangzhou_paediatric",
+      "sha256": "2a882a481e1ba05f055e1d8ea134d323005c7660c29bbd1b609cf322c0390480"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Pneumonia/person500_bacteria_2106.jpeg",
+      "true_label": "Pneumonia",
+      "patient_id": "guangzhou:person500",
+      "source": "guangzhou_paediatric",
+      "sha256": "c5d77548dc95ff230af77668f2b67ad48466d89d6eebe38c204035799efb9e82"
+    }
+  ],
+  "examples": [
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Normal/CHNCXR_0002_0.png",
+      "label": "Normal",
+      "patient_id": "shenzhen:CHNCXR_0002_0"
+    },
+    {
+      "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed/Training/Pneumonia/person1000_bacteria_2931.jpeg",
+      "label": "Pneumonia",
+      "patient_id": "guangzhou:person1000"
+    }
+  ],
+  "original_train_val_patient_overlap": 0,
+  "selected_training_patient_overlap": null,
+  "test_set": "not read or evaluated",
+  "limitations": [
+    "Patient IDs inferred from filenames; independence is not established for all sources.",
+    "Pneumonia source and age are confounded with class.",
+    "Source/pretraining overlap is unverified.",
+    "Offline generations are not current-dashboard evaluations."
+  ]
+}

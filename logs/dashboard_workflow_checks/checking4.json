@@ -1,0 +1,442 @@
+{
+  "checking": 4,
+  "title": "Current model dataset separation",
+  "manifest": {
+    "seed": 42,
+    "workflow": "frontend.agent_review.analyze_case",
+    "cohorts": {
+      "exploration": [
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Normal/Guangzhou__IM-0637-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G0637",
+          "sha256": "a58f30773e8bb01e9992e7423291362062558831b90545ba2963e7d308286b5a",
+          "source_sha256": "ec1e654fd0b52afc0b5906c3be29d2617dbd69585e7d74020f0f7b5640e83ddf"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Normal/Guangzhou__NORMAL2-IM-0403-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G0403",
+          "sha256": "a743b7c7e9c3ad7b404b2b3421f2526a8e8d475bcc4d27034d93d3dfb4b3f8ac",
+          "source_sha256": "7dd57ae04cc345e05ea0fe634f1e229b208a818d531a53c19498698d9defefc8"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Normal/Guangzhou__NORMAL2-IM-0476-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G0476",
+          "sha256": "fbf3e2d58c353a8da8fadfc5cff9f0e11c1435a84ea37028c51eeb881d442ee2",
+          "source_sha256": "b61bbbd11eeb95007b9191cc0550e5f67dcaeed297ea8d13cf4ccf11ee721e9d"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Normal/NIH__00001112_001.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|1112",
+          "sha256": "804ba4aa2ae5917309ccc4c57f7c36e4cdc20b956289e44cee3d55d82d9bd7e3",
+          "source_sha256": "4e9072770eaf1bf5865eec65b5be256b6eef157c6a4b7c704f07137cd0759bfa"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Normal/NIH__00011161_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|11161",
+          "sha256": "f00f81fc81c388510558f046f2ebeb15e59beb6fcb8bee8ecea9f349dc0778aa",
+          "source_sha256": "efdd6da2a59feab1a48442fe4f54c5c627476719f05df4b9683081d939893c3f"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Pneumonia/Guangzhou__person1108_bacteria_3049.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1108",
+          "sha256": "09c1a9d76457558d4a17ebd65a2faa02e14e2bbf9c980060635567dc2971ef84",
+          "source_sha256": "fcc053bebcbcbcb08afa60b2d7fe7f8b4db7bb7f4f213916dd44bbe8ef63be3f"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Pneumonia/Guangzhou__person1314_virus_2266.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1314",
+          "sha256": "16944fd5eb1f33248d9d34f139b4c36658ef816926a705f2e8c78763e2cc2061",
+          "source_sha256": "0eeed9b00fe6c7aac420621f8cf9835da4e3fdd1bba142d9f10284a3513cb355"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Pneumonia/Guangzhou__person142_bacteria_683.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person142",
+          "sha256": "34000e9c6663876d642b90c6968e6df251b657080c157259c6cdd7508d332210",
+          "source_sha256": "5d776a77b2672593c84ac741226191e1615b82faa28b428300a3de53143afed7"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Pneumonia/NIH__00012848_010.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|12848",
+          "sha256": "4d7483461f8e2b61252313c08a58723184b6e22511aec0052983d8a36114ed69",
+          "source_sha256": "f83d6f54a44471b8f86885a4f30fac140b3511d642bdad0f18d893bb0081fd1b"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/train/Pneumonia/NIH__00014647_009.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|14647",
+          "sha256": "0e741e4b71c9d0d1e9cb3dd9d1e9cbfd851d374482243e0e4291e94914d2033c",
+          "source_sha256": "e1cb363b603fc971086837ac242b3fa27f293c2073380d2f9dbcbb68b7ff9422"
+        }
+      ],
+      "validation": [
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__IM-0005-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G0005",
+          "sha256": "45f4e3875e8b2df1fc1acbdf526f6a8ca677b06a4be40bb018a2e2ad4a55092c",
+          "source_sha256": "1d48d33c762a63fc1029606c7ce3364bc106a5dd3a30121b8da0373701e2ce49"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__IM-0225-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G0225",
+          "sha256": "4c94e2b23378fb3ad46096f6d419a520dec66c0c54665390828d268ab71467ad",
+          "source_sha256": "77396e7078470d15478486b2aa15649a09cddcc52a548b16bf95b7e1f6fbd558"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__IM-0318-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G0318",
+          "sha256": "bdf367a82e02164288749c4347ad877a4cdd2250336d3fa3ea0d93e2af25eed5",
+          "source_sha256": "23544cbcb7b37f53defba975e1fb4b897b9afd8a84bfa97fcfce37a6dc29f742"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-0932-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G0932",
+          "sha256": "7eba68dd7f6c7c3120367a7dbb9db4b64a2a261a2e04cdb904937d945b13e423",
+          "source_sha256": "87f8bf6b9737768786a56329b0c876d9abaeef90ac0fb9834c04b91c80791c9e"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1011-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G1011",
+          "sha256": "cae36929d420266de876976367426d3ddd6594c571f7b088f44891cddc7b58be",
+          "source_sha256": "fc3f4df15364e10191061e6aa646d5ff7bd62d26bd77479d4e26138e9c2f121c"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1148-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G1148",
+          "sha256": "9a7b8d3944c6307671c8bb08b3f9d7eb63d283dad85f275ca5645e4407b35f21",
+          "source_sha256": "feabdff26fe013d7b436eb8bfe4f4e6e8a003698b31ee5fe89d47db4943ebee6"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1155-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G1155",
+          "sha256": "2598c06bd995ae0ab41bcb21505d9f98409e9e47517d00001293bc70e588417c",
+          "source_sha256": "f578f74da1e67922e3416f15e1d4c30152db01d261add6e63bc2a2900019a7d5"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1240-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G1240",
+          "sha256": "4ac8b7bde9628f1764dd50b05182cd6a3991fc8b1f727a902f216d96e8715bf3",
+          "source_sha256": "32a70e6446e9ebf84456293df9dc920a398c6081a1b5a50f26c913f5bc0be2e7"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1385-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G1385",
+          "sha256": "6286e536296b6951a20a81580f08cbefecd8ae6c4595e78f31e440da75318394",
+          "source_sha256": "380103df82659fdd923a778ad47ffc874e6910e85a3bfd5332568a6ecd7860cb"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/Guangzhou__NORMAL2-IM-1419-0001.png",
+          "label": "Normal",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|G1419",
+          "sha256": "89e5ad77605a1a1d07aa28861a6c18b25b097aa52b5d7916cd2f8fba81f868b6",
+          "source_sha256": "f263b7f0a26a7d173bbe88dc782713aab53ed0e337eaa8fe39ba06269ddf7c4f"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00001467_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|1467",
+          "sha256": "38381b1f727464ba982b7b852df3ab7c8a7e3df7694f8a4ce03b5bd86d2d6450",
+          "source_sha256": "60d2b77d1e66f4108e5cb2498243c91e2dd24deaca9f05c2d509935e867b4a0c"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00005419_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|5419",
+          "sha256": "330a8fa567f4fe5eb0d27c39b157a0efff2f8372229c01281467fc76af222105",
+          "source_sha256": "ef993401e881258ddf0047f20bb0177d37634aa2eef2a29a00380450c3893d16"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00007826_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|7826",
+          "sha256": "85e490b118e35cc555c5fb18849e1ef4e21d70518ab0e1560e6c93443a418fd2",
+          "source_sha256": "fdd68acb18bdc9f92802fffc660cf0fb180f896486607f03f1314a061217c3cb"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00011510_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|11510",
+          "sha256": "6db7e3d77faff95d862b3398db0ad1d041eecf64a34b8ecdcce7223c7e80d4b6",
+          "source_sha256": "7870c06ff99a7f7e501c688f7787dd219158619b28c1e2be764922d8a4626d94"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00014750_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|14750",
+          "sha256": "254b9298f74e748f26289bba130b375c3aa60bd1641d38cd4ef525fa3de3ceed",
+          "source_sha256": "b3353b3b1e10c663da4ac5aed95dc3ebbe2be630ab9e83942305f7f5069f3731"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00014998_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|14998",
+          "sha256": "840f39393add0ab4bfb2bc7d825c314158a6806f7238db1e2859106e5f2b01ae",
+          "source_sha256": "e8978ac6c4d82648928ecfb483a3f592fd9fa7b4a9afbf072ca8f9cfbc265493"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00020755_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|20755",
+          "sha256": "48355f8e85cfe27b2cf777fc130a11ee946e274d6b4a9e18166b3a2fd99a2358",
+          "source_sha256": "e46c8c4d7de23edb694bdba636b0ed8270661bce477e92fb477a1ec92f8c459a"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00025142_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|25142",
+          "sha256": "c3e9cc6e6e6f5053237fa5ee29ef98336f1f23d07706dc2d8fef57a9258cae12",
+          "source_sha256": "d6fe38024ad7254d372df69a8da2a7644407941852fd8637d049392aa0b29743"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00028110_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|28110",
+          "sha256": "6f7fb3365cb071ad907df3c1ac186f11eddc26ef6f715802ba4bbd0ec48887ac",
+          "source_sha256": "2179ecdb01048f9df236afedaec83661f81d4eb15d937f6206aedd6a260b947a"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Normal/NIH__00028281_000.png",
+          "label": "Normal",
+          "source": "NIH",
+          "patient_id": "NIH|28281",
+          "sha256": "f48492a617a332bb87d3bc8935e54c50ea5440b39c5f74f0b8cf94f6a4392aac",
+          "source_sha256": "624bbd1fe4068551b0ef7d314e27fe2165070dc20b9dfb1a4cbd4f4ebb718708"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1035_virus_1729.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1035",
+          "sha256": "1b9a0b818c5fa2f4ff527a1eecadc5818bf9d905004d1226563dc0b8294c1a0b",
+          "source_sha256": "ed2706eb1846680208b0e76d26789087a19d0ea6666bcb5f48ccd0ecd7c62c0a"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1214_bacteria_3166.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1214",
+          "sha256": "c0804c9611f7443cc1b9daab8aa5d4f8355cfe729b6a42db2d5896c6161a585a",
+          "source_sha256": "461b46cb4ac87667ebed187ac91325d4fdce4c02d14e2532b18a3dd12694e7b6"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1341_bacteria_3406.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1341",
+          "sha256": "a847a543345dfd4546907ede8bfe83c7cf781c203f79ef833d38f29002784f31",
+          "source_sha256": "e7e72244a8ca38f95697e0d7e5765d5b811bc6ff28625b9d6bc035c410b08084"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1420_bacteria_3647.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1420",
+          "sha256": "827be03fcd99da21f1055e5179d8974f2e56e0b9507c742207b92a7b80d0966a",
+          "source_sha256": "904a4402197a4dd87b44a495f3aaef5a61f13c43b959a86c4c3f7ac25a1cbeea"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1647_virus_2848.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1647",
+          "sha256": "c065e8494ddb84159bb5917b888c94d85b992a446823c7be777bc8226e6ee999",
+          "source_sha256": "8f7fbff3f9d8b2f584b291ed8a89ff9a7f4d649021f792b1a002c1000fd48a10"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1724_bacteria_4549.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1724",
+          "sha256": "67809ff6365e52065ebc70e2dfc3aeb3b7d749536a9c188fbf41c21f804b5e58",
+          "source_sha256": "5e25c801a3d99ccf48291f0c0893229699be88c1ab886f347e4b1e06fb124959"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person1944_bacteria_4869.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person1944",
+          "sha256": "9353c91c43e27f09b76a6fdc72b8076fa57838f967f924b699601ec9b9784beb",
+          "source_sha256": "fb8448df2f67f09c34f4fc1151996cc0090aea3d6ea0ed1b51c0f1cb91e86d73"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person454_virus_938.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person454",
+          "sha256": "08936e8f82ab19b1fa612f3647ca34fec07da9609532e12dde72f0191052e288",
+          "source_sha256": "1629cf278cacaecaacabcb476cc0d9e72246bee8e097a727d099ca952b40f4d6"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person627_virus_1204.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person627",
+          "sha256": "8bc8fea483f77948493bfd1f85543262a794a07f022f510506267e1ab876869b",
+          "source_sha256": "22934db880d4a040e40ea173c644ebdcc867ac38ede5ebd6067a09a03575f9d0"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/Guangzhou__person711_virus_1309.png",
+          "label": "Pneumonia",
+          "source": "Guangzhou",
+          "patient_id": "Guangzhou|person711",
+          "sha256": "6c16ef607ca41ea23dd77a3d2c69cbd0a5fd9047cfe76b7d6a72b4ea3ed7ad5a",
+          "source_sha256": "e93a448776e94e9bd8b3bebb05b244e75b70b7a1ce69ddc16c50e5ad94f29444"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00001255_031.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|1255",
+          "sha256": "197d77464f80ee4a22feda9b7cfb86b341c4359f0b1531c484e0db853ee8b924",
+          "source_sha256": "576a87d8de557116d291bb3a8c98cd2ca6c9c9210e6912489fccd742181abcc8"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00004641_000.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|4641",
+          "sha256": "d4709ae887bdeeb59a20073ef431cb50550b61f970270c84dc79467539f38184",
+          "source_sha256": "0d9e5b8897636d4584e5c98468d211afdc0dc347adea3b5057417db8142cce3e"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00008006_000.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|8006",
+          "sha256": "11456bfb4b8411f1d92fa5977923e97a95e8fe2bcfa13ab3fa6e8d3bca5e7ab6",
+          "source_sha256": "18a9b3ce65ed0f3efd1b176a658db0f07ad8d72b3fa8a6d76aa2cff1cdd36f2e"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00009245_001.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|9245",
+          "sha256": "eba1e6ec43aa19d5d760aef55450f903287395903ae781c7439465121b48a11a",
+          "source_sha256": "609ec7dc7f644d9aa7cf443ca3c9ec78f8544bb42d6c8d5001e8a68328a7e888"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00014524_005.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|14524",
+          "sha256": "9e443120f7e6120a74ebc90e34ca381ef45b1ae879aacde4024495c97b989954",
+          "source_sha256": "e7c0783c0ae876ad6d44cb12ef2bb0d41aa0603a708bff2cacc3f4bead980058"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00014717_002.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|14717",
+          "sha256": "0edc6b12b881948374652cbbfeaec9596c2e9a97bf57bc7882cd87e0c58a7b0e",
+          "source_sha256": "2cb06aaa40e4ebfeb778e31eb8deb421e1b1b48e422edb97482fdfc3554bee98"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00017605_000.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|17605",
+          "sha256": "07328ea7b8c17995b9798f1aac718f581fa1c0ed432c5dff989bfb8edf63dcf7",
+          "source_sha256": "8d53bf15136b5f7f159dacbfdcc2c0e2c65e7bed80db16d483362d5c6ba70350"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00017930_003.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|17930",
+          "sha256": "772acde2e8d7679d166306bea280e12d1fdd0017d69474f653a6a94acc0e7a39",
+          "source_sha256": "f014436d41df66dbdeca82da762ef91c8e36cf88a9c6d0ea701ba1ad8d866989"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00021670_004.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|21670",
+          "sha256": "913c7d5e4e7b38b38808ff4750fa87eb8385e7719e7687802fc841edd2f5ca9c",
+          "source_sha256": "23034b466ef9e8a471fe9ee90a3b4510e089f3e9e0a6f15b59861774c325daa6"
+        },
+        {
+          "path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2/val/Pneumonia/NIH__00026525_001.png",
+          "label": "Pneumonia",
+          "source": "NIH",
+          "patient_id": "NIH|26525",
+          "sha256": "a858704287b3b1b94540a4651e85b2bbd6b7964a50374604d5d5d5033e389ba0",
+          "source_sha256": "7ea8ecb0d8dddfda0179220a8597405e9da417ec75e1e17935b53c95eed95153"
+        }
+      ]
+    },
+    "cohort_sources": {
+      "exploration": {
+        "Guangzhou/Normal": 3,
+        "NIH/Normal": 2,
+        "Guangzhou/Pneumonia": 3,
+        "NIH/Pneumonia": 2
+      },
+      "validation": {
+        "Guangzhou/Normal": 10,
+        "NIH/Normal": 10,
+        "Guangzhou/Pneumonia": 10,
+        "NIH/Pneumonia": 10
+      }
+    },
+    "validation_training_group_overlap": 0,
+    "validation_prior_gemma_validation_or_controller_calibration_group_overlap": 0,
+    "test_images_read": false,
+    "limitations": [
+      "Validation uses the existing MedSigLIP validation partition; it is not a pristine final test.",
+      "Patient groups come from the existing audited manifests, not independently verified clinical IDs.",
+      "Guangzhou age/source differences and public-data pretraining overlap remain limitations."
+    ]
+  },
+  "checkpoint_sha256": {
+    "MedSigLIP": "ba0386ce16d0415a3b5cb86e5026789fac72b35e060918e4b8cc27498f15058a",
+    "MedGemma": "92746cfb158342f02d7aaa8bc50bf78cc8f04859853be9d13a3a604dfc5c1be2"
+  },
+  "policy_sha256": "3dd2456b0aefe23c3045d032d8f5e2cb3477fbb7f265515087691e7aefbce501",
+  "final_test_performed": false
+}

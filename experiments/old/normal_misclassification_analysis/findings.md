@@ -90,6 +90,11 @@ we would be picking the line using the very pictures we are scoring. It has to
 be chosen on separate data. This table shows the size of the opportunity, not a
 decision.
 
+**Followed up on 2 December 2026, and the warning was right.** 0.7 was measured
+on the seven other test sets it was not chosen from. It was worse on every one
+of them, including both unseen-hospital sets. The line stays at 0.5. See
+[experiments/current/threshold_validation/findings.md](../../current/threshold_validation/findings.md).
+
 ## Looking at the pictures, and reading every label
 
 ![examples](figures/example_comparison.png)
@@ -235,7 +240,7 @@ Read the conclusions with these in mind.
 | Idea | Why it might work | How to test it without cheating |
 |---|---|---|
 | Add healthy X-rays from more hospitals, especially portable films | Widens the model's idea of healthy, which is the measured problem | Train again, test on CheXpert and Indiana, both untouched |
-| Choose the deciding line on a validation set from a new hospital | The ranking is good (AUC 0.876); only the line is misplaced | Pick the line on one hospital, report it on another |
+| ~~Choose the deciding line on a validation set from a new hospital~~ **Tested 2 Dec 2026. Rejected.** | The ranking is good (AUC 0.876); only the line is misplaced | Done: 0.7 was measured on 7 other test sets and was worse on all 7. [threshold_validation](../../current/threshold_validation/findings.md) |
 | Add a third answer, "not sure", for pictures far from the training data | Distance from training normals already predicts the mistakes | Measure how many false alarms become "not sure" instead |
 | Calibrate the scores | 0.9 should mean 90% | Check on held-out data from a hospital not used for fitting |
 

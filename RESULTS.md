@@ -84,6 +84,34 @@ Source: `metrics_results/evaluations/nih_external_metrics.csv` and
 
 Source: `results/unseen_external_evaluation/metrics.json`
 
+Specificity of 60% means 20 of 50 healthy chests were called pneumonia. That was
+investigated, and the cause was measured: those images are further from the training
+normals (p = 0.005), not more pneumonia-like (p = 0.94). The model's idea of healthy is
+too narrow.
+
+## A fix that was tested and rejected
+
+Moving the deciding line from 0.5 to 0.7 would raise CheXpert balanced accuracy from
+0.7500 to 0.8200. It was measured on the seven other test sets it was not chosen from and
+was **worse on every one**, including both unseen-hospital sets.
+
+| Test set | Images | Balanced at 0.5 | Balanced at 0.7 | Change |
+|---|---:|---:|---:|---:|
+| chexpert_unseen | 100 | 0.7500 | **0.8200** | **+0.0700** |
+| nih_existing_eval | 600 | **0.6767** | 0.6683 | -0.0083 |
+| original_internal_test | 1400 | **0.9164** | 0.9021 | -0.0143 |
+| new_test_nih | 150 | **0.8333** | 0.8133 | -0.0200 |
+| new_test_all | 300 | **0.8967** | 0.8667 | -0.0300 |
+| new_test_guangzhou | 150 | **0.9600** | 0.9200 | -0.0400 |
+| indiana_80 | 80 | **0.8875** | 0.8250 | -0.0625 |
+| indiana_40 | 40 | **0.9000** | 0.8000 | -0.1000 |
+
+Across the 2,380 distinct images in the non-overlapping test sets, the move would remove
+54 false alarms and miss 93 extra pneumonia cases. **The line stays at 0.5.** Nothing in
+the project was changed.
+
+Source: `experiments/current/threshold_validation/` (findings, CSVs and the script)
+
 ## Honest limits
 
 - **Agreement is not proof.** On the Bangladesh set, 171 images took the direct path because
@@ -93,7 +121,9 @@ Source: `results/unseen_external_evaluation/metrics.json`
   written analysis supported the correct answer 8 times, the wrong answer 3 times, and was
   inconclusive 18 times.
 - **Specificity is the weak side.** The models find pneumonia well and call too many healthy
-  chests sick. On Bangladesh, specificity was 23% for MedSigLIP and 29% for MedGemma.
+  chests sick. On Bangladesh, specificity was 23% for MedSigLIP and 29% for MedGemma. Raising
+  the deciding line was tested as a fix and rejected, because it costs about two missed
+  pneumonia cases for every false alarm it removes.
 - **Training data is frozen.** No model is trained on new data. New datasets are used for
   testing only.
 
@@ -109,5 +139,6 @@ decisions about a real patient.
 | Every experiment, current and old | `experiments/README.md` |
 | Old and superseded experiments | `experiments/old/README.md` |
 | The hybrid split three ways | `experiments/current/hybrid_pipeline/README.md` |
+| The 0.5 against 0.7 threshold test | `experiments/current/threshold_validation/findings.md` |
 | Summary CSVs made for other people | `reports/` |
 | How to run the thing | `docs/USAGE.md` |

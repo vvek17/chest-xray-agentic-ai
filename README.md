@@ -74,7 +74,7 @@ Everything below is in this repository. Nothing is hidden on a laptop.
 | Page | What it gives you |
 |---|---|
 | [RESULTS.md](RESULTS.md) | Every main number, with the file each one came from |
-| [experiments/README.md](experiments/README.md) | Index of all 20 experiments, current and old |
+| [experiments/README.md](experiments/README.md) | Index of every experiment folder, current and old |
 | [experiments/old/README.md](experiments/old/README.md) | The old and superseded experiments, and why each was replaced |
 | [docs/USAGE.md](docs/USAGE.md) | Every command: training, external evaluation, dataset auditing |
 
@@ -100,6 +100,7 @@ Everything below is in this repository. Nothing is hidden on a laptop.
 | Where | What is in it |
 |---|---|
 | [experiments/current/hybrid_pipeline/](experiments/current/hybrid_pipeline/) | The hybrid split three ways: full pipeline, the cases where MedGemma ran extra analysis, and the cases answered directly. Has its own README. |
+| [experiments/current/threshold_validation/](experiments/current/threshold_validation/) | The 0.5 against 0.7 deciding line, measured on all 8 test sets. 0.7 won only on the set it was chosen from, so it was rejected. |
 | `results/multisource_corrected/` | The live head. Per-image predictions, 7 test sets, patient overlap audit, cross-source transfer |
 | `results/medgemma_multisource_15_35_60/` | The live MedGemma head, its splits and its metrics |
 | `results/hybrid_tested/` and `results/hybrid_rule_update/` | 200 Bangladesh X-rays through the whole pipeline, then re-decided with the fixed rule |
