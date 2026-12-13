@@ -49,3 +49,6 @@ Hybrid_Tested_Dataset_Bangladesh/
 # The capstone presentation is kept locally, not on GitHub.
 Capstone_Final_Presentation/
 Workflow_Presentation
+
+# The app's local review database. The app creates this folder when it saves a review.
+app_data/
