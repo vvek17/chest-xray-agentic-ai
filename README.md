@@ -100,7 +100,7 @@ Start with [research/README.md](research/README.md). [RESULTS.md](RESULTS.md) li
 | [training/](training/), [prompt_engineering/](prompt_engineering/) | Code shared by several experiments |
 | [models/](models/) | The initial probe checkpoints from Section IV. The app's legacy upload check still uses them. |
 | [tests/](tests/) | Automatic tests. Run them with `python -m pytest`. |
-| [app_data/](app_data/) | The app's local review database. It is not committed. |
+| `app_data/` | The app's local review database. The app creates it on first use, and it is not on GitHub. |
 | [reports/](reports/), [docs/](docs/) | The results register, summary tables and guides |
 | Presentation folders | The capstone and workflow slide decks |
 
