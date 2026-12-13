@@ -45,3 +45,6 @@ Hybrid_Tested_Dataset_Bangladesh/
 # Run locks left behind by the experiment scripts
 .run.lock
 .bangladesh.lock
+
+# The capstone presentation is kept locally, not on GitHub.
+Capstone_Final_Presentation/
