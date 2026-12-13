@@ -136,7 +136,7 @@ exec.forEach((r, i) => {
   txt(s, r[1], { x: 1.3, y: y + 0.08, w: 11.4, h: 0.33, fontSize: 15, bold: true, color: INK });
   txt(s, r[2], { x: 1.3, y: y + 0.44, w: 11.4, h: 0.45, fontSize: 12, color: MUTED });
 });
-src(s, "Sources: results/multisource_corrected, results/unseen_external_evaluation, results/hybrid_evaluation, results/hybrid_tested");
+src(s, "Sources: research/03_medsiglip_model, research/06_chexpert_check/chexpert_test, research/05_hybrid_model, research/08_final_test_bangladesh/first_run");
 s.addNotes("This is the whole deck in five lines. Say them plainly and do not soften point five.\n\nPoints one and two are the success story: we diagnosed a real defect and fixed a large part of it. Points three, four and five are the open problems, and they are the reason this is still a research prototype.\n\nIf the professor only remembers one thing, it should be point one - because it explains why the original 95.63% was never what it appeared to be.");
 
 // =====================================================================
@@ -160,7 +160,7 @@ probs.forEach((p, i) => {
 card(s, 9.0, 3.25, 3.75, 1.7, { fill: "FDF3E7", line: HUMAN, lw: 1.5 });
 txt(s, "Why a human stays in the loop", { x: 9.22, y: 3.45, w: 3.3, h: 0.3, fontSize: 13, bold: true, color: HUMAN });
 txt(s, "A wrong confident answer is worse than no answer. The system must be able to say “I do not know” and escalate.", { x: 9.22, y: 3.8, w: 3.3, h: 0.95, fontSize: 11, color: MUTED });
-src(s, "Verified in: results/pneumonia_external_investigation/findings.txt, results/normal_misclassification_analysis/findings.md");
+src(s, "Verified in: research/02_finding_the_cause/pneumonia_external_investigation/findings.txt, research/06_chexpert_check/normal_misclassification_analysis/findings.md");
 s.addNotes("Spend most of the time on the fourth box - the hidden source problem. That is the defect we actually found in our own data, and everything in Parts 3 and 4 follows from it.\n\nThe fifth box matters for scope: we deliberately narrowed the final work to Normal versus Pneumonia because COVID versus other viral pneumonia is not reliably separable on a plain film. If a model appears to do it well, that is a warning sign, not a success.\n\nThe orange box is the argument for the agent: the value is not only accuracy, it is knowing when to stop.");
 
 // =====================================================================
@@ -200,7 +200,7 @@ txt(s, "Why a single prediction is not enough", { x: 0.85, y: 4.2, w: 11.6, h: 0
 txt(s, "A classifier always returns a class. It cannot say “this image is unlike anything I was trained on”. Our CheXpert investigation showed exactly that failure: the 20 misclassified healthy images were not more pneumonia-like (p = 0.94) — they were further from the training normals (p = 0.005). A second model and an explicit uncertainty path are attempts to catch that case.",
   { x: 0.85, y: 4.6, w: 11.6, h: 1.0, fontSize: 12, color: MUTED });
 txt(s, "Both backbones are FROZEN throughout. Only small linear heads (21 KB) were ever trained.", { x: 0.85, y: 5.72, w: 11.6, h: 0.35, fontSize: 12, bold: true, color: SIGLIP });
-src(s, "Backbone comparison: README.md | Embedding distances: results/normal_misclassification_analysis/group_comparison.csv");
+src(s, "Backbone comparison: README.md | Embedding distances: research/06_chexpert_check/normal_misclassification_analysis/group_comparison.csv");
 s.addNotes("Explain the colour code here, because it runs through the whole deck: blue is MedSigLIP, green is MedGemma, purple is the agent controller, orange is human review, red is an incorrect prediction.\n\nThe key sentence is in the grey box. A two-class classifier has no way to express 'this is unfamiliar'. Its score must go somewhere, so an unfamiliar healthy chest gets pushed toward pneumonia. We measured that, and it is the single most useful explanatory result in the project.\n\nStress that nothing was fine-tuned. The entire project trains only a 1,152-to-2 linear layer.");
 
 // =====================================================================
@@ -288,7 +288,7 @@ ext.forEach((e, i) => {
 });
 txt(s, "Mean confidence when wrong on NIH: 91%. 155 of 200 were wrong AND over 80% sure.",
   { x: 8.75, y: 5.2, w: 3.75, h: 0.9, fontSize: 11, color: WRONG, bold: true });
-src(s, "Sources: outputs/softmax_vs_sigmoid_metrics.csv, outputs/nih_external_metrics.csv, outputs/iu_pipeline_test/pipeline_results.csv");
+src(s, "Sources: outputs/softmax_vs_sigmoid_metrics.csv, outputs/nih_external_metrics.csv, research/01_old_experiment/indiana_pipeline_test/pipeline_results.csv");
 s.addNotes("Give the left side about twenty seconds. The internal numbers are genuinely good and nobody disputes them.\n\nThen move to the red panel and slow down. The same model, same weights, no changes - 6.5% on NIH. It answered COVID-19 for 179 of 200 images, and when it was wrong it was on average 91% confident.\n\nThat combination - high accuracy at home, near-zero accuracy away, high confidence while wrong - is the signature of shortcut learning. Part 3 is how we proved it.");
 
 // =====================================================================
@@ -334,7 +334,7 @@ card(s, 7.5, 3.45, 5.25, 2.2, { fill: "FBE9E7", line: WRONG, lw: 1.5 });
 txt(s, "And it explains the Indiana failure", { x: 7.75, y: 3.63, w: 4.75, h: 0.3, fontSize: 13, bold: true, color: WRONG });
 txt(s, "Indiana images are square PNGs — the signature of our Tuberculosis and COVID-19 classes.\n\nOf 20 Indiana pneumonia cases the model called 10 Tuberculosis and 8 COVID-19. 18 of 20 went to the two square-PNG classes, and Pneumonia was never chosen.",
   { x: 7.75, y: 3.98, w: 4.75, h: 1.55, fontSize: 11, color: MUTED });
-src(s, "Verified: outputs/new_distribution_audit/image_inventory.csv (15,600 images) | 3,900 of 3,900 pneumonia images are JPEG; 0 of 3,900 tuberculosis images are");
+src(s, "Verified: research/02_finding_the_cause/original_pool_audit/image_inventory.csv (15,600 images) | 3,900 of 3,900 pneumonia images are JPEG; 0 of 3,900 tuberculosis images are");
 s.addNotes("This is the most important slide in Part 3 and probably the strongest single result in the project.\n\nThe argument is simple: if a model that never sees a pixel can score 98.00% on our data, then our data can be separated without looking at lungs. That does not by itself prove the neural model used that route - say so - but combined with the Indiana prediction pattern on the right it is very hard to explain any other way.\n\nThe model does not read file extensions. But JPEG compression leaves visible texture, and a 1.49 ratio image is squashed differently when everything is resized to 448 square. Both are in the pixels.");
 
 // =====================================================================
@@ -375,7 +375,7 @@ tbl(s, [
   ["Byte-identical duplicates in Kermany", "3 image pairs", "Skipped; kept selecting until the quota was met"],
   ["Bootstrap resampled images, not patients", "all intervals", "Resample patient groups — one patient can give 3 images"],
 ], { x: 0.55, y: 4.4, w: 12.2, colW: [3.9, 2.9, 5.4], rowH: 0.36 });
-src(s, "Corrected run: results/multisource_corrected/patient_overlap_report.json | Flawed run preserved at results/multisource_rebuild/ with its fault documented");
+src(s, "Corrected run: research/03_medsiglip_model/patient_overlap_report.json | Flawed run preserved at research/02_finding_the_cause/first_rebuild_with_leak/ with its fault documented");
 s.addNotes("The three columns are the honesty of this project: what we proved, what we eliminated, and what we still cannot separate.\n\nThe middle column contains an experiment that failed and is worth describing. We tried converting external images to look like training images - resize, re-encode, match brightness. It moved under one point of a forty-one point gap. You can edit a file; you cannot edit a patient's anatomy.\n\nThe bottom table is self-criticism and you should present it as a strength. An independent review found that our first corrected dataset had test images in its training data. We fixed it, kept both runs, and documented the fault.");
 
 // =====================================================================
@@ -384,7 +384,7 @@ s.addNotes("The three columns are the honesty of this project: what we proved, w
 pres.addSection({ title: "Corrected MedSigLIP" });
 s = pres.addSlide({ masterName: "SECTION", sectionTitle: "Corrected MedSigLIP" });
 s.addText("Part 4 — The corrected MedSigLIP model", { placeholder: "title" });
-s.addText("results/multisource_corrected — construction, training, and performance on four external datasets", { placeholder: "body" });
+s.addText("research/03_medsiglip_model — construction, training, and performance on four external datasets", { placeholder: "body" });
 s.addNotes("Transition: this is the fix, and the evidence for whether it worked.");
 
 // =====================================================================
@@ -422,7 +422,7 @@ tbl(s, [
   ["Testing", "75", "75", "75", "75", "300"],
 ], { x: 0.55, y: 5.0, w: 12.2, colW: [1.8, 2.3, 2.5, 2.0, 2.2, 1.4], rowH: 0.31 });
 txt(s, "No patient group appears in two splits or in two classes. Verified, zero violations.", { x: 0.55, y: 6.28, w: 12.2, h: 0.25, fontSize: 10.5, bold: true, color: SIGLIP });
-src(s, "Scripts: results/multisource_corrected/scripts/ | Manifest: dataset_manifest.csv (2,700 rows with before/after SHA-256)");
+src(s, "Scripts: research/03_medsiglip_model/scripts/ | Manifest: dataset_manifest.csv (2,700 rows with before/after SHA-256)");
 s.addNotes("Walk the top row first - that is data selection and the exclusion gates. Then the second row - that is what happens to each image.\n\nThe important design decision is in the third box of row two: MedSigLIP is frozen. We extract an embedding once and never touch the backbone. Standardisation statistics come from training data only, which matters because computing them on the test set would leak information.\n\nSpend a moment on the grey gate band. Gates A and B are diagnostics we expected to fail; Gate C is a hard stop and it did stop us once, on three duplicate images hidden in the source dataset.");
 
 // =====================================================================
@@ -450,7 +450,7 @@ card(s, 0.55, 5.6, 12.2, 0.9, { fill: PANEL, line: PANEL });
 txt(s, "The finding that surprised us: mixing hospitals was not what helped.", { x: 0.85, y: 5.72, w: 11.6, h: 0.28, fontSize: 12, bold: true, color: INK });
 txt(s, "The best external score came from a single-hospital probe trained on 700 images. What both corrected probes share is that source no longer predicts class. With 80 test images the top three cannot be separated — which is not the same as saying they perform equally.",
   { x: 0.85, y: 6.0, w: 11.6, h: 0.45, fontSize: 11, color: MUTED });
-src(s, "results/multisource_corrected/results.csv, cross_source_results.csv | results/unseen_external_evaluation/metrics.json");
+src(s, "research/03_medsiglip_model/results.csv, cross_source_results.csv | research/06_chexpert_check/chexpert_test/metrics.json");
 s.addNotes("Read the Indiana rows first - that is the headline. 0.650 to 0.900 balanced accuracy, and 12 of 40 pneumonia cases found becoming 33 of 40.\n\nThen be honest about the first row: internal accuracy fell from 0.985 to about 0.92. Frame it correctly - the old number was partly earned by file properties, so a lower honest number that transfers is worth more.\n\nThe grey box at the bottom is where a careful professor will push. Our control probe, trained on one hospital, did as well as the two-hospital probe. So the mechanism is not diversity of hospitals - it is that source stopped predicting class. Do not claim the two are statistically equivalent; say the study cannot separate them.");
 
 // =====================================================================
@@ -488,7 +488,7 @@ tbl(s, [
 ], { x: 7.0, y: 4.75, w: 5.5, colW: [1.5, 1.3, 1.5, 1.2], rowH: 0.3 });
 txt(s, "We did NOT move the threshold. Choosing 0.7 from this table would use the images being scored.",
   { x: 7.0, y: 5.95, w: 5.5, h: 0.3, fontSize: 10.5, bold: true, color: WRONG });
-src(s, "results/unseen_external_evaluation/ — metrics.json, individual_predictions.csv, roc_points.csv | Source: CheXpert via HF danjacobellis/chexpert");
+src(s, "research/06_chexpert_check/chexpert_test/ — metrics.json, individual_predictions.csv, roc_points.csv | Source: CheXpert via HF danjacobellis/chexpert");
 s.addNotes("Read the four stat cards left to right, then stop on specificity. Two false alarms for every five healthy patients would be unacceptable in a clinic.\n\nThe orange panel is the insight. Accuracy and AUC disagree, and that disagreement is informative: the model's ranking is good, its decision point is wrong for this hospital. A threshold of 0.7 would cut false alarms from 20 to 9 while still finding 41 of 50 pneumonia cases.\n\nBe emphatic about the red line at the bottom. We did not move the threshold, because choosing it from this table would be fitting to the test set. It must be chosen on separate validation data from another hospital.");
 
 // =====================================================================
@@ -529,7 +529,7 @@ s.addText([
   { text: "CheXpert labels are machine-made; some of the 20 may not be truly healthy", options: { bullet: true, breakLine: true } },
   { text: "No clinician reviewed these images. Region maps show score sensitivity, NOT abnormality", options: { bullet: true } },
 ], { x: 0.55, y: 4.82, w: 7.5, h: 1.5, fontSize: 9.5, color: MUTED, isTextBox: true, paraSpaceAfter: 2 });
-src(s, "results/normal_misclassification_analysis/ — group_comparison.csv, burned_in_text_readings.csv, findings.md");
+src(s, "research/06_chexpert_check/normal_misclassification_analysis/ — group_comparison.csv, burned_in_text_readings.csv, findings.md");
 s.addNotes("The third row of the table is the one to dwell on. The wrong images are no closer to pneumonia than the right ones, with a p-value of 0.94. That rules out the obvious explanation.\n\nWhat IS different is distance from the training normals. That is a dataset-shift problem, not a disease-recognition problem.\n\nThe orange box is a hypothesis I formed and then disproved. I thought portable bedside films were the cause, based on the six worst errors. Reading all fifty showed 25 percent versus 17 percent, nowhere near significant. Present this as the method working - the cheap check killed a wrong idea before it reached a conclusion.\n\nDo not skip the limitations list. The professor will ask about multiple comparisons, and we have already accounted for it.");
 
 // =====================================================================
@@ -538,7 +538,7 @@ s.addNotes("The third row of the table is the one to dwell on. The wrong images 
 pres.addSection({ title: "MedGemma" });
 s = pres.addSlide({ masterName: "SECTION", sectionTitle: "MedGemma" });
 s.addText("Part 5 — MedGemma as a second opinion", { placeholder: "title" });
-s.addText("results/medgemma_multisource_15_35_60 — architecture, results, and why calibration became necessary", { placeholder: "body" });
+s.addText("research/04_medgemma_model — architecture, results, and why calibration became necessary", { placeholder: "body" });
 s.addNotes("Transition: one model was not enough, so we built a second with a different architecture.");
 
 // =====================================================================
@@ -594,7 +594,7 @@ tbl(s, [
   [{ text: "MedGemma", options: { color: GEMMA, bold: true } }, { text: "0.029", options: { bold: true, color: HUMAN } }],
 ], { x: 7.0, y: 5.22, w: 5.5, colW: [2.6, 2.9], rowH: 0.26 });
 txt(s, "About 107× narrower — raw scores cannot be compared or averaged directly.", { x: 7.0, y: 6.04, w: 5.5, h: 0.24, fontSize: 9.5, color: MUTED, italic: true });
-src(s, "results/medgemma_multisource_15_35_60/findings.md, evaluation_metrics.json | Calibration: results/hybrid_evaluation/controller_validation_policy.json");
+src(s, "research/04_medgemma_model/findings.md, evaluation_metrics.json | Calibration: research/05_hybrid_model/controller_validation_policy.json");
 s.addNotes("The architecture is deliberately the same shape as MedSigLIP's: frozen backbone, 1,152 numbers, one linear layer. Only the backbone differs. That makes the comparison fair.\n\nNote the small training set - 15 images per class. That was a deliberate low-data test.\n\nThe two coloured boxes at the bottom are the setup for the whole hybrid section. MedGemma is cautious: 98.33% specificity but only 80% sensitivity, and twelve of its thirteen errors were missed pneumonia. MedSigLIP on CheXpert was the mirror image. Two models failing in opposite directions is exactly the situation where combining them should help.\n\nThe orange box explains a technical necessity: MedGemma's raw scores span a range about 107 times narrower, so you cannot simply average the two models' outputs. They must be calibrated first.");
 
 // =====================================================================
@@ -642,7 +642,7 @@ tbl(s, [
 ], { x: 7.1, y: 4.55, w: 5.4, colW: [1.8, 1.8, 1.8], rowH: 0.3 });
 txt(s, "Selection rule, taken verbatim from the saved policy file: “Minimise error rate among answered validation cases with at least 80% coverage.” All parameters were fitted on validation data only, then frozen before the test set was scored.",
   { x: 7.1, y: 5.5, w: 5.4, h: 0.7, fontSize: 10.5, color: MUTED, italic: true });
-src(s, "results/hybrid_evaluation/controller_validation_policy.json, controller.py | seed 42");
+src(s, "research/05_hybrid_model/controller_validation_policy.json, controller.py | seed 42");
 s.addNotes("Explain the three responsibilities with the colour code: blue MedSigLIP is the primary classifier, green MedGemma is an independent second opinion, purple is the controller that decides what to do with them.\n\nThe weights are not arbitrary. They come from the Brier score on validation - MedGemma was better calibrated, 0.0702 against 0.1044, so it received the larger weight of 59.78%.\n\nThe important methodological point is in the italics at the bottom right: every parameter was fitted on validation and frozen before any test image was scored. That is what makes the next slide's result trustworthy, even though the result is disappointing.");
 
 // =====================================================================
@@ -679,7 +679,7 @@ tbl(s, [
 ], { x: 7.1, y: 4.78, w: 5.4, colW: [2.2, 1.7, 1.5], rowH: 0.29 });
 txt(s, "On validation the hybrid looked better than MedSigLIP. On test it reversed. This is why a held-out test exists.",
   { x: 7.1, y: 6.0, w: 5.4, h: 0.3, fontSize: 10.5, color: MUTED, italic: true });
-src(s, "results/hybrid_evaluation/results.csv (all 6 configurations × validation and test × Overall/Guangzhou/NIH) | 64 test images");
+src(s, "research/05_hybrid_model/results.csv (all 6 configurations × validation and test × Overall/Guangzhou/NIH) | 64 test images");
 s.addNotes("Read the table row by row. Configuration one is the baseline: MedSigLIP alone, 56 correct out of 64.\n\nNow the key point: no configuration beats it. Equal weighting matches it at 56. Reliability weighting, which was the better choice on validation, drops to 55. The full agentic controller gets 52 correct and abstains on 4.\n\nThe grey box on the right is worth explaining carefully, because it is a real methodological lesson. On validation, MedGemma scored 58 and the reliability-weighted hybrid 59, both better than MedSigLIP's 55. On test it completely reversed. We selected a policy on validation that did not hold up. That is exactly what a held-out test set is for, and it is why we are not claiming an improvement.");
 
 // =====================================================================
@@ -721,7 +721,7 @@ card(s, 0.55, 5.0, 12.2, 1.3, { fill: "FBE9E7", line: WRONG, lw: 1.5 });
 txt(s, "Agreement does not guarantee correctness", { x: 0.85, y: 5.15, w: 11.6, h: 0.3, fontSize: 14, bold: true, color: WRONG });
 txt(s, "The two models agreed on 53 images — and were both wrong on 6 of them. A second model only helps where it disagrees, and here MedSigLIP was right in 9 of the 11 disagreements against MedGemma's 2. Deferring to MedGemma on disagreement would have lost 7 images.",
   { x: 0.85, y: 5.5, w: 11.6, h: 0.7, fontSize: 11.5, color: MUTED });
-src(s, "Computed from results/hybrid_evaluation/individual_predictions.csv (test phase, 64 images)");
+src(s, "Computed from research/05_hybrid_model/individual_predictions.csv (test phase, 64 images)");
 s.addNotes("The 2x2 grid is the clearest way to see why the hybrid did not help.\n\nTop left: 47 images where both models are right - a second opinion adds nothing. Bottom right: 6 where both are wrong - a second opinion cannot help either. That is 53 of 64 images, 83 percent, where the collaboration is irrelevant.\n\nThe entire opportunity is the other 11 images. And there MedSigLIP is right 9 times to MedGemma's 2. So any rule that lets MedGemma override MedSigLIP loses on balance - the net is minus seven images.\n\nThe red bar at the bottom is the sentence to remember: agreement feels like confirmation but carries little information, because the two models share blind spots.");
 
 // =====================================================================
@@ -763,7 +763,7 @@ card(s, 9.35, 1.15, 3.4, 2.6, { fill: PANEL, line: PANEL });
 txt(s, "What the agent does NOT do", { x: 9.55, y: 1.3, w: 3.0, h: 0.3, fontSize: 12, bold: true, color: INK });
 txt(s, "It does not automatically resolve a disagreement.\n\nThe human decision is stored separately as unverified feedback — it never retrains a model and never overwrites a label.",
   { x: 9.55, y: 1.65, w: 3.0, h: 1.9, fontSize: 10.5, color: MUTED });
-src(s, "Implementation: frontend/agent_review.py, backend/review_storage.py | Note: results/conditional_review/ holds no saved run — marked Not verified");
+src(s, "Implementation: frontend/agent_review.py, backend/review_storage.py | Note: app_data/conditional_review/ holds no saved run — marked Not verified");
 s.addNotes("Follow the diagram top to bottom. One image, two models, then the agreement question splits the path.\n\nOn the left, agreement is not enough on its own - the safety checks and the reliability threshold still have to pass. That is deliberate, because Part 8 showed the models agreed and were both wrong on six images.\n\nOn the right, the three steps. Step two is worth emphasising because it uses a capability we have not used elsewhere: MedGemma's generative side, which writes a description of the X-ray. That is a different code path from its trained classifier head, and it runs only on disagreements, because it is slow.\n\nThe box on the far right is an important design principle. The agent does not resolve disagreements by itself, and the human's answer is stored as unverified feedback - it never feeds back into training.\n\nBe honest that the conditional_review results folder is empty: this workflow is implemented but has no saved experimental run of its own.");
 
 // =====================================================================
@@ -854,7 +854,7 @@ s.addText([
   { text: "1 possible near match found and excluded", options: { bullet: true, breakLine: true } },
   { text: "All 300 publisher Test checksums verified", options: { bullet: true } },
 ], { x: 7.1, y: 5.06, w: 5.4, h: 1.2, fontSize: 9.5, color: MUTED, isTextBox: true, paraSpaceAfter: 2 });
-src(s, "results/hybrid_tested/ — bangladesh_summary.json, bangladesh_truth_table.csv, bangladesh_dataset_audit.json | data.mendeley.com/datasets/9mkbjw63rs/1");
+src(s, "research/08_final_test_bangladesh/first_run/ — bangladesh_summary.json, bangladesh_truth_table.csv, bangladesh_dataset_audit.json | data.mendeley.com/datasets/9mkbjw63rs/1");
 s.addNotes("Start with the overall table on the left, then move straight to the class split on the right, because the overall table hides the real story.\n\nLook at the Normal rows: only 16 of 100 healthy images were correctly identified by both models, and 64 of 100 were wrong for both. Now the Pneumonia rows: 90 of 100 correct for both. The models are excellent at pneumonia and close to useless at normal.\n\nThat gives MedSigLIP 93% sensitivity and 23% specificity, MedGemma 96% and 29%. This is the same failure direction we measured on CheXpert, where specificity was 60% - here it is far worse.\n\nSo the Normal recognition problem from Part 4 is not a CheXpert quirk. It is the consistent failure of this system across two independent hospitals.");
 
 // =====================================================================
@@ -885,7 +885,7 @@ txt(s, "True label: Normal  ·  MedSigLIP said Pneumonia  ·  MedGemma said Norm
   { x: 0.8, y: 5.45, w: 11.6, h: 0.25, fontSize: 10, bold: true, color: MUTED });
 txt(s, "“Based on the provided chest X-ray, here's a description of the visible lung abnormalities… Left Lower Lobe Opacity: There is a noticeable opacity (whiteness) in the left lower lobe of the lung. This could rep…”",
   { x: 0.8, y: 5.72, w: 11.6, h: 0.5, fontSize: 10.5, color: INK, italic: true });
-src(s, "results/hybrid_tested/bangladesh_truth_table.csv (29 rows with additional_analysis_status = finished) | Generated findings are NOT clinically verified");
+src(s, "research/08_final_test_bangladesh/first_run/bangladesh_truth_table.csv (29 rows with additional_analysis_status = finished) | Generated findings are NOT clinically verified");
 s.addNotes("The four cards give the outcome: 8 helpful, 3 harmful, 18 no use, 0 failures. So on a 29-image sample the generative analysis was useful about a quarter of the time.\n\nThe red box on the left is a finding I did not expect and it is worth stating. Across all 29 analyses, the written text leaned Normal 11 times and was inconclusive 18 times. It never once leaned Pneumonia. On a dataset where the models' main failure is calling healthy people sick, that bias happens to point in the helpful direction - but it is a bias, not reasoning.\n\nRead the example at the bottom aloud. It is fluent, specific, clinically-worded prose describing an opacity - on an image whose reference label is Normal. That is the point: the quality of the writing tells you nothing about the correctness of the conclusion. These generated findings are not clinically verified and must never be presented as if they were.");
 
 // =====================================================================
@@ -938,7 +938,7 @@ fin.forEach((f, i) => {
   txt(s, f[1], { x, y: 5.25, w: 1.9, h: 0.45, fontSize: 24, bold: true, color: f[2], fontFace: "Cambria" });
   txt(s, f[0], { x, y: 5.75, w: 1.9, h: 0.45, fontSize: 10, color: "B7C3CC" });
 });
-src(s, "results/hybrid_tested/bangladesh_summary.json, bangladesh_findings.md, bangladesh_truth_table.csv — all 200 rows reconciled");
+src(s, "research/08_final_test_bangladesh/first_run/bangladesh_summary.json, bangladesh_findings.md, bangladesh_truth_table.csv — all 200 rows reconciled");
 s.addNotes("This is the most important slide in the deck. Take your time on it.\n\nStart at the top: 200 images in. The pipeline splits them into 171 agreements and 29 disagreements. On the left, of the 171 agreements, 106 were both correct and 65 both wrong - but look at the red box: all 171 were rejected by the class-scope checker before reliability was ever considered.\n\nOn the right, the 29 disagreements each triggered a generative analysis. 8 pointed the right way, 3 the wrong way, 18 said nothing useful.\n\nNow the black bar. Zero direct answers. Two hundred human review requests. Zero percent autonomous coverage. Direct-answer accuracy is undefined because there were no direct answers to score.\n\nThe honest framing: the agent did not make a wrong diagnosis on any image, because it did not make a diagnosis on any image. That is safe, and it is also unusable. Part 14 explains why.");
 
 // =====================================================================
@@ -987,7 +987,7 @@ tbl(s, [
 card(s, 0.55, 5.7, 12.2, 0.6, { fill: "FBE9E7", line: WRONG, lw: 1.5 });
 txt(s, "Removing the safety checker would NOT solve the problem: even with the gate off, accuracy among answered cases is only 70.21% — and 28 images would receive a confident wrong diagnosis.",
   { x: 0.85, y: 5.85, w: 11.6, h: 0.35, fontSize: 11.5, bold: true, color: WRONG });
-src(s, "results/hybrid_tested/scope_investigation/ — findings.md, scope_summary.json, downstream_checks.csv | config: backend/config.py OUT_OF_SCOPE_LIMIT = 0.20");
+src(s, "research/08_final_test_bangladesh/first_run/scope_investigation/ — findings.md, scope_summary.json, downstream_checks.csv | config: backend/config.py OUT_OF_SCOPE_LIMIT = 0.20");
 s.addNotes("The table at the top left shows the three gates. Gate two is the problem, and the detail that matters is in the second column: it is driven by the old four-class probe, not by our corrected binary model.\n\nThe rejection-rate table underneath is the evidence that this is systematic, not a Bangladesh quirk. On the original data the gate stops 15 percent. On every external dataset we have tried it stops between 92 and 100 percent. The gate was tuned on one distribution and does not transfer.\n\nThe grey box rules out the easy explanation: five different preprocessing variants all produced 171 of 171 flagged.\n\nThe orange box is a diagnostic, and you must label it as such every time you mention it. With the scope rule switched off, the agent would have answered 94 images - 66 right, 28 wrong - for 47 percent coverage at 70 percent accuracy.\n\nFinish on the red bar. Switching the gate off is not a fix. It would convert silence into 28 confident wrong diagnoses. The real work is making the gate run on the corrected binary model instead of the old four-class one.");
 
 // =====================================================================

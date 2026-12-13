@@ -1,0 +1,364 @@
+{
+  "same_cohort": true,
+  "complete": true,
+  "phase": "exploration",
+  "prompts": [
+    {
+      "prompt": "2c_v1",
+      "n": 10,
+      "raw_correct": 8,
+      "per_source": [
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Normal",
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Pneumonia",
+          "n": 5,
+          "correct": 4,
+          "accuracy": 0.8
+        },
+        {
+          "source": "tb_database",
+          "class": "Normal",
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        }
+      ],
+      "raw_accuracy": 0.8,
+      "accuracy_wilson_95": [
+        0.49016247153664183,
+        0.9433178485456247
+      ],
+      "balanced_accuracy": 0.8,
+      "macro_f1": 0.8444444444444446,
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Pneumonia",
+        "Other"
+      ],
+      "invalid_or_missing_answers": 1,
+      "errors": 0,
+      "scope_accepted": 5,
+      "controller_answered": 4,
+      "controller_correct": 4,
+      "coverage": 0.4,
+      "accuracy_among_answered": 1.0,
+      "scope_gated_counterfactual": {
+        "generation_calls": 5,
+        "skipped_by_scope": 5
+      },
+      "controller_note": "Scope+agreement legacy rule; not the current dashboard's conditional review."
+    },
+    {
+      "prompt": "2c_fs1",
+      "n": 10,
+      "raw_correct": 8,
+      "per_source": [
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Normal",
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Pneumonia",
+          "n": 5,
+          "correct": 4,
+          "accuracy": 0.8
+        },
+        {
+          "source": "tb_database",
+          "class": "Normal",
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        }
+      ],
+      "raw_accuracy": 0.8,
+      "accuracy_wilson_95": [
+        0.49016247153664183,
+        0.9433178485456247
+      ],
+      "balanced_accuracy": 0.8,
+      "macro_f1": 0.8444444444444446,
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Pneumonia",
+        "Other"
+      ],
+      "invalid_or_missing_answers": 1,
+      "errors": 0,
+      "scope_accepted": 5,
+      "controller_answered": 4,
+      "controller_correct": 4,
+      "coverage": 0.4,
+      "accuracy_among_answered": 1.0,
+      "scope_gated_counterfactual": {
+        "generation_calls": 5,
+        "skipped_by_scope": 5
+      },
+      "controller_note": "Scope+agreement legacy rule; not the current dashboard's conditional review."
+    },
+    {
+      "prompt": "label_only",
+      "n": 10,
+      "raw_correct": 9,
+      "per_source": [
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Normal",
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Pneumonia",
+          "n": 5,
+          "correct": 5,
+          "accuracy": 1.0
+        },
+        {
+          "source": "tb_database",
+          "class": "Normal",
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        }
+      ],
+      "raw_accuracy": 0.9,
+      "accuracy_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "balanced_accuracy": 0.9,
+      "macro_f1": 0.898989898989899,
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Pneumonia",
+        "Other"
+      ],
+      "invalid_or_missing_answers": 0,
+      "errors": 0,
+      "scope_accepted": 5,
+      "controller_answered": 5,
+      "controller_correct": 5,
+      "coverage": 0.5,
+      "accuracy_among_answered": 1.0,
+      "scope_gated_counterfactual": {
+        "generation_calls": 5,
+        "skipped_by_scope": 5
+      },
+      "controller_note": "Scope+agreement legacy rule; not the current dashboard's conditional review."
+    },
+    {
+      "prompt": "with_score",
+      "n": 10,
+      "raw_correct": 9,
+      "per_source": [
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Normal",
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Pneumonia",
+          "n": 5,
+          "correct": 5,
+          "accuracy": 1.0
+        },
+        {
+          "source": "tb_database",
+          "class": "Normal",
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        }
+      ],
+      "raw_accuracy": 0.9,
+      "accuracy_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "balanced_accuracy": 0.9,
+      "macro_f1": 0.898989898989899,
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Pneumonia",
+        "Other"
+      ],
+      "invalid_or_missing_answers": 0,
+      "errors": 0,
+      "scope_accepted": 5,
+      "controller_answered": 5,
+      "controller_correct": 5,
+      "coverage": 0.5,
+      "accuracy_among_answered": 1.0,
+      "scope_gated_counterfactual": {
+        "generation_calls": 5,
+        "skipped_by_scope": 5
+      },
+      "controller_note": "Scope+agreement legacy rule; not the current dashboard's conditional review."
+    },
+    {
+      "prompt": "double_check",
+      "n": 10,
+      "raw_correct": 9,
+      "per_source": [
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Normal",
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        {
+          "source": "guangzhou_paediatric",
+          "class": "Pneumonia",
+          "n": 5,
+          "correct": 5,
+          "accuracy": 1.0
+        },
+        {
+          "source": "tb_database",
+          "class": "Normal",
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75
+        }
+      ],
+      "raw_accuracy": 0.9,
+      "accuracy_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "balanced_accuracy": 0.9,
+      "macro_f1": 0.898989898989899,
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Pneumonia",
+        "Other"
+      ],
+      "invalid_or_missing_answers": 0,
+      "errors": 0,
+      "scope_accepted": 5,
+      "controller_answered": 5,
+      "controller_correct": 5,
+      "coverage": 0.5,
+      "accuracy_among_answered": 1.0,
+      "scope_gated_counterfactual": {
+        "generation_calls": 5,
+        "skipped_by_scope": 5
+      },
+      "controller_note": "Scope+agreement legacy rule; not the current dashboard's conditional review."
+    }
+  ],
+  "paired_vs_no_hint": [
+    {
+      "prompt": "2c_v1",
+      "baseline": "2c_v1",
+      "baseline_errors_fixed": 0,
+      "correct_baseline_answers_broken": 0,
+      "exact_mcnemar_p_unadjusted": 1
+    },
+    {
+      "prompt": "2c_fs1",
+      "baseline": "2c_v1",
+      "baseline_errors_fixed": 0,
+      "correct_baseline_answers_broken": 0,
+      "exact_mcnemar_p_unadjusted": 1
+    },
+    {
+      "prompt": "label_only",
+      "baseline": "2c_v1",
+      "baseline_errors_fixed": 1,
+      "correct_baseline_answers_broken": 0,
+      "exact_mcnemar_p_unadjusted": 1
+    },
+    {
+      "prompt": "with_score",
+      "baseline": "2c_v1",
+      "baseline_errors_fixed": 1,
+      "correct_baseline_answers_broken": 0,
+      "exact_mcnemar_p_unadjusted": 1
+    },
+    {
+      "prompt": "double_check",
+      "baseline": "2c_v1",
+      "baseline_errors_fixed": 1,
+      "correct_baseline_answers_broken": 0,
+      "exact_mcnemar_p_unadjusted": 1
+    }
+  ]
+}

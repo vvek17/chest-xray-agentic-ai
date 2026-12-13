@@ -1,0 +1,14 @@
+Preliminary prompt comparison
+
+Same ordered images across logs: True
+All five logs complete: True
+Raw accuracy includes scope failures and is NOT dashboard accuracy.
+Prompt | N | Correct | Raw accuracy | Wilson 95% | Coverage | Errors
+2c_v1 | 40 | 36 | 90.0% | [76.9%, 96.0%] | 67.5% | 0
+2c_fs1 | 40 | 32 | 80.0% | [65.2%, 89.5%] | 57.5% | 0
+label_only | 40 | 38 | 95.0% | [83.5%, 98.6%] | 70.0% | 0
+with_score | 40 | 39 | 97.5% | [87.1%, 99.6%] | 72.5% | 0
+double_check | 40 | 40 | 100.0% | [91.2%, 100.0%] | 75.0% | 0
+
+Top two Wilson intervals overlap: True.
+These small, paired cohorts do not establish a winning prompt. No default was changed.

@@ -1,0 +1,382 @@
+{
+ "split_overlap_images_patients": {
+  "hybrid_validation_vs_medgemma_Training": [
+   0,
+   0
+  ],
+  "hybrid_validation_vs_medgemma_Validation": [
+   0,
+   0
+  ],
+  "hybrid_validation_vs_medsiglip_train": [
+   0,
+   0
+  ],
+  "hybrid_validation_vs_medsiglip_val": [
+   0,
+   0
+  ],
+  "hybrid_test_vs_medgemma_Training": [
+   0,
+   0
+  ],
+  "hybrid_test_vs_medgemma_Validation": [
+   0,
+   0
+  ],
+  "hybrid_test_vs_medsiglip_train": [
+   0,
+   0
+  ],
+  "hybrid_test_vs_medsiglip_val": [
+   0,
+   0
+  ]
+ },
+ "original_internal_test": {
+  "old_2class_original": {
+   "balanced_accuracy": 0.985,
+   "per_collection": {
+    "Normal / Shenzhen Normal": "32/32",
+    "Normal / Guangzhou (paediatric)": "152/158",
+    "Normal / Montgomery Normal": "8/8",
+    "Normal / COVID-19 Radiography Normal (adult)": "502/502",
+    "Pneumonia / Guangzhou (paediatric)": "685/700"
+   }
+  },
+  "old_2class_tidied": {
+   "balanced_accuracy": 0.941,
+   "per_collection": {
+    "Normal / Shenzhen Normal": "32/32",
+    "Normal / Guangzhou (paediatric)": "155/158",
+    "Normal / Montgomery Normal": "8/8",
+    "Normal / COVID-19 Radiography Normal (adult)": "502/502",
+    "Pneumonia / Guangzhou (paediatric)": "620/700"
+   }
+  },
+  "multisource_tidied": {
+   "balanced_accuracy": 0.916,
+   "per_collection": {
+    "Normal / Shenzhen Normal": "32/32",
+    "Normal / Guangzhou (paediatric)": "157/158",
+    "Normal / Montgomery Normal": "5/8",
+    "Normal / COVID-19 Radiography Normal (adult)": "449/502",
+    "Pneumonia / Guangzhou (paediatric)": "640/700"
+   }
+  }
+ },
+ "initial_vs_corrected": {
+  "indiana_80": {
+   "n": 80,
+   "initial": 0.65,
+   "corrected": 0.887,
+   "corrected_95ci": [
+    0.812,
+    0.95
+   ],
+   "gain_95ci": [
+    0.152,
+    0.321
+   ],
+   "initial_only_right": 2,
+   "corrected_only_right": 21,
+   "mcnemar_p": 0.0001
+  },
+  "new_test_all": {
+   "n": 300,
+   "initial": 0.85,
+   "corrected": 0.897,
+   "corrected_95ci": [
+    0.86,
+    0.93
+   ],
+   "gain_95ci": [
+    0.008,
+    0.085
+   ],
+   "initial_only_right": 12,
+   "corrected_only_right": 26,
+   "mcnemar_p": 0.0336
+  },
+  "nih_existing_eval": {
+   "n": 600,
+   "initial": 0.625,
+   "corrected": 0.677,
+   "corrected_95ci": [
+    0.64,
+    0.71
+   ],
+   "gain_95ci": [
+    0.015,
+    0.087
+   ],
+   "initial_only_right": 59,
+   "corrected_only_right": 90,
+   "mcnemar_p": 0.0137
+  }
+ },
+ "hybrid_64_64": {
+  "validation": {
+   "medsiglip_only_right": 2,
+   "medgemma_only_right": 5,
+   "mcnemar_p": 0.4531,
+   "medsiglip_only": {
+    "answered": 64,
+    "correct": 55,
+    "accuracy_95ci": [
+     0.754,
+     0.924
+    ]
+   },
+   "medgemma_only": {
+    "answered": 64,
+    "correct": 58,
+    "accuracy_95ci": [
+     0.81,
+     0.956
+    ]
+   },
+   "equal_weight": {
+    "answered": 64,
+    "correct": 58,
+    "accuracy_95ci": [
+     0.81,
+     0.956
+    ]
+   },
+   "reliability_weighted": {
+    "answered": 64,
+    "correct": 59,
+    "accuracy_95ci": [
+     0.83,
+     0.966
+    ]
+   },
+   "agreement_only": {
+    "answered": 57,
+    "correct": 53,
+    "accuracy_95ci": [
+     0.833,
+     0.972
+    ]
+   },
+   "full_controller": {
+    "answered": 57,
+    "correct": 55,
+    "accuracy_95ci": [
+     0.881,
+     0.99
+    ]
+   },
+   "medgemma_margin_range": [
+    -0.0489,
+    0.061
+   ]
+  },
+  "test": {
+   "medsiglip_only_right": 9,
+   "medgemma_only_right": 2,
+   "mcnemar_p": 0.0654,
+   "medsiglip_only": {
+    "answered": 64,
+    "correct": 56,
+    "accuracy_95ci": [
+     0.772,
+     0.935
+    ]
+   },
+   "medgemma_only": {
+    "answered": 64,
+    "correct": 49,
+    "accuracy_95ci": [
+     0.649,
+     0.853
+    ]
+   },
+   "equal_weight": {
+    "answered": 64,
+    "correct": 56,
+    "accuracy_95ci": [
+     0.772,
+     0.935
+    ]
+   },
+   "reliability_weighted": {
+    "answered": 64,
+    "correct": 55,
+    "accuracy_95ci": [
+     0.754,
+     0.924
+    ]
+   },
+   "agreement_only": {
+    "answered": 53,
+    "correct": 47,
+    "accuracy_95ci": [
+     0.774,
+     0.947
+    ]
+   },
+   "full_controller": {
+    "answered": 60,
+    "correct": 52,
+    "accuracy_95ci": [
+     0.758,
+     0.931
+    ]
+   },
+   "medgemma_margin_range": [
+    -0.0484,
+    0.0578
+   ]
+  }
+ },
+ "bangladesh": {
+  "auc": {
+   "medsiglip": {
+    "auc": 0.68,
+    "ci95": [
+     0.607,
+     0.752
+    ]
+   },
+   "medgemma": {
+    "auc": 0.768,
+    "ci95": [
+     0.701,
+     0.83
+    ]
+   },
+   "fused_calibrated": {
+    "auc": 0.748,
+    "ci95": [
+     0.68,
+     0.814
+    ]
+   }
+  },
+  "heads_alone": {
+   "medsiglip_correct": 116,
+   "medgemma_correct": 125,
+   "medsiglip_only_right": 10,
+   "medgemma_only_right": 19,
+   "mcnemar_p": 0.136,
+   "medsiglip_sens_spec_of_100": [
+    93,
+    23
+   ],
+   "medgemma_sens_spec_of_100": [
+    96,
+    29
+   ],
+   "fused_calibrated_sens_spec_of_100": [
+    98,
+    21
+   ]
+  },
+  "system": {
+   "answered": 175,
+   "tp_fn_tn_fp": [
+    92,
+    1,
+    16,
+    66
+   ],
+   "sensitivity": [
+    92,
+    93,
+    [
+     0.942,
+     0.998
+    ]
+   ],
+   "specificity": [
+    16,
+    82,
+    [
+     0.124,
+     0.294
+    ]
+   ],
+   "answered_accuracy": [
+    108,
+    175,
+    [
+     0.543,
+     0.686
+    ]
+   ],
+   "coverage": [
+    175,
+    200,
+    [
+     0.822,
+     0.914
+    ]
+   ],
+   "precision": [
+    92,
+    158
+   ]
+  },
+  "deferred": {
+   "n": 25,
+   "labels": {
+    "Normal": 18,
+    "Pneumonia": 7
+   },
+   "medsiglip_right": 8,
+   "medgemma_right": 17
+  },
+  "matched_coverage_single_head": {
+   "medsiglip_calibrated": {
+    "answered": 175,
+    "errors": 70,
+    "correct": 105
+   },
+   "medgemma_calibrated": {
+    "answered": 175,
+    "errors": 65,
+    "correct": 110
+   },
+   "fused_calibrated": {
+    "answered": 175,
+    "errors": 70,
+    "correct": 105
+   }
+  },
+  "calibration": {
+   "medsiglip": {
+    "mean_confidence": 0.83,
+    "accuracy": 0.58,
+    "ece_10_bins": 0.25,
+    "brier": 0.306
+   },
+   "medgemma": {
+    "mean_confidence": 0.835,
+    "accuracy": 0.595,
+    "ece_10_bins": 0.242,
+    "brier": 0.285
+   },
+   "fused": {
+    "mean_confidence": 0.82,
+    "accuracy": 0.595,
+    "ece_10_bins": 0.236,
+    "brier": 0.285
+   }
+  },
+  "medgemma_margin": {
+   "range_all": [
+    -0.036,
+    0.0547
+   ],
+   "raw_score_within_0.45_0.55": 200,
+   "normal_median": 0.0069,
+   "pneumonia_median": 0.0177,
+   "normal_share_positive": 0.71,
+   "calibrated_above_0.9_or_below_0.1": 74
+  },
+  "medgemma_calibration_slope": 92.9,
+  "medsiglip_normal_share_positive": 0.77
+ }
+}

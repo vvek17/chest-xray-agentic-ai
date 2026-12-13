@@ -16,7 +16,7 @@ import numpy as np
 
 from training.audit_original_pool import IMAGE_TYPES, ORIGINAL, ROOT, SPLITS, UnionFind
 
-AUDIT = ROOT / "outputs/new_distribution_audit"
+AUDIT = ROOT / "research/02_finding_the_cause/original_pool_audit"
 OUTPUT = ROOT / "data/new_distribution"
 NEW_SPLITS = ("train", "val", "test")
 RATIOS = (0.70, 0.15, 0.15)

@@ -15,6 +15,6 @@ The Streamlit interface shows the original image, preprocessed image, scores for
 
 The internal evaluation reports validation and held-out test results for two-class and four-class softmax and sigmoid probes. The NIH frozen zero-shot evaluation uses separate patient-disjoint development, validation, and test manifests. The development set determines the threshold. Validation and test use the frozen cutoff.
 
-The source dataset has class-correlated differences in acquisition and patient population. Internal split independence is limited by incomplete patient identifiers, and public image overlap with pretraining is unverified. Historical NIH results show that internal performance does not transfer reliably to the external set. The [saved metrics guide](metrics_results/README.md) gives the results and their scope.
+The source dataset has class-correlated differences in acquisition and patient population. Internal split independence is limited by incomplete patient identifiers, and public image overlap with pretraining is unverified. Historical NIH results show that internal performance does not transfer reliably to the external set. The [saved metrics guide](research/01_old_experiment/medsiglip_probes/README.md) gives the results and their scope.
 
 This project is a research prototype for the study of image classification and should not guide patient care.

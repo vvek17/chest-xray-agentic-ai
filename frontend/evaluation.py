@@ -7,9 +7,9 @@ import streamlit as st
 
 from backend import config
 
-RESULTS_DIR = config.PROJECT_ROOT / "metrics_results" / "evaluations"
+RESULTS_DIR = config.PROJECT_ROOT / "research/01_old_experiment/medsiglip_probes" / "evaluations"
 NIH_DIR = RESULTS_DIR / "frozen_nih_threshold"
-MEDGEMMA_DIR = config.PROJECT_ROOT / "results" / "medgemma"
+MEDGEMMA_DIR = config.PROJECT_ROOT / "research" / "01_old_experiment" / "medgemma_first_head"
 
 
 def show_medgemma_evaluation():

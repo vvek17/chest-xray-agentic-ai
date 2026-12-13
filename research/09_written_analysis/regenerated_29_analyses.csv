@@ -1,0 +1,88 @@
+case,file,reference_label,medsiglip,medgemma,hand_coded_before,parser_label_after,ends_properly,chars,text
+15,Test/Normal/Normal_0937.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,192,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinal contours are unremarkable.
+
+Impression: Normal"
+18,Test/Normal/Normal_0995.png,Normal,Normal,Pneumonia,Inconclusive,Normal,False,201,"The lung fields appear relatively clear. There is no obvious consolidation or infiltrates. The heart size is normal. The mediastinum is unremarkable. The bony structures are intact.
+
+Impression: Normal"
+29,Test/Normal/Normal_0907.png,Normal,Normal,Pneumonia,Normal,Normal,False,182,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinum is unremarkable.
+
+Impression: Normal"
+30,Test/Normal/Normal_0988.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,194,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinal structures are unremarkable.
+
+Impression: Normal"
+48,Test/Normal/Normal_0891.png,Normal,Normal,Pneumonia,Normal,Normal,False,194,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinal structures are unremarkable.
+
+Impression: Normal"
+52,Test/Normal/Normal_0899.png,Normal,Normal,Pneumonia,Inconclusive,Normal,False,196,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal, and the mediastinal contours are unremarkable.
+
+Impression: Normal"
+54,Test/Normal/Normal_0886.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,174,"The lung fields appear relatively clear, with no obvious consolidation or infiltrates. The heart size is normal. There is no evidence of pleural effusion.
+
+Impression: Normal"
+60,Test/Normal/Normal_0893.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,194,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinal structures are unremarkable.
+
+Impression: Normal"
+61,Test/Normal/Normal_0892.png,Normal,Pneumonia,Normal,Normal,Normal,False,196,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal, and the mediastinal contours are unremarkable.
+
+Impression: Normal"
+63,Test/Normal/Normal_0888.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,118,"The lung fields appear clear. There is no consolidation or other findings suggestive of pneumonia.
+
+Impression: Normal"
+64,Test/Normal/Normal_0920.png,Normal,Pneumonia,Normal,Normal,Normal,False,196,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal, and the mediastinal contours are unremarkable.
+
+Impression: Normal"
+66,Test/Normal/Normal_0961.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,118,"The lung fields appear clear. There is no consolidation or other findings suggestive of pneumonia.
+
+Impression: Normal"
+70,Test/Normal/Normal_0914.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,268,"The image shows bilateral pleural effusions, obscuring the costophrenic angles. There is also some atelectasis in the lower lung fields. The heart size appears normal. There is no clear evidence of consolidation or infiltrates to suggest pneumonia.
+
+Impression: Normal"
+75,Test/Normal/Normal_0986.png,Normal,Pneumonia,Normal,Normal,Normal,False,182,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinum is unremarkable.
+
+Impression: Normal"
+76,Test/Normal/Normal_0944.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,151,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is enlarged.
+
+Impression: Normal"
+81,Test/Normal/Normal_0890.png,Normal,Pneumonia,Normal,Inconclusive,Normal,False,183,"The lung fields appear relatively clear, with no obvious consolidation or infiltrates. The heart size is mildly enlarged. There is no evidence of pleural effusion.
+
+Impression: Normal"
+87,Test/Normal/Normal_0947.png,Normal,Normal,Pneumonia,Inconclusive,Normal,False,196,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal, and the mediastinal contours are unremarkable.
+
+Impression: Normal"
+96,Test/Normal/Normal_0918.png,Normal,Normal,Pneumonia,Normal,Normal,False,192,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinal contours are unremarkable.
+
+Impression: Normal"
+98,Test/Normal/Normal_0881.png,Normal,Pneumonia,Normal,Normal,Normal,False,183,"The lung fields appear clear with no focal consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinal structures are unremarkable.
+
+Impression: Normal"
+99,Test/Normal/Normal_0930.png,Normal,Normal,Pneumonia,Normal,Normal,False,182,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinum is unremarkable.
+
+Impression: Normal"
+103,Test/Pneumonia/Pneumonia_0909.png,Pneumonia,Pneumonia,Normal,Inconclusive,Normal,False,182,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinum is unremarkable.
+
+Impression: Normal"
+107,Test/Pneumonia/Pneumonia_0919.png,Pneumonia,Normal,Pneumonia,Inconclusive,Normal,False,196,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal, and the mediastinal contours are unremarkable.
+
+Impression: Normal"
+113,Test/Pneumonia/Pneumonia_0952.png,Pneumonia,Normal,Pneumonia,Inconclusive,Normal,False,189,"The lung fields appear relatively clear. There is no obvious consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinum is unremarkable.
+
+Impression: Normal"
+114,Test/Pneumonia/Pneumonia_0968.png,Pneumonia,Normal,Pneumonia,Normal,Normal,False,188,"The lung fields appear relatively clear, with no obvious consolidation or infiltrates. The heart size is within normal limits. There is no evidence of pleural effusion.
+
+Impression: Normal"
+147,Test/Pneumonia/Pneumonia_0852.png,Pneumonia,Normal,Pneumonia,Inconclusive,Normal,False,188,"The lung fields appear relatively clear, with no obvious consolidation or infiltrates. The heart size is within normal limits. There is no evidence of pleural effusion.
+
+Impression: Normal"
+153,Test/Pneumonia/Pneumonia_0973.png,Pneumonia,Normal,Pneumonia,Normal,Normal,False,194,"The lung fields appear clear. There is no evidence of consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinal structures are unremarkable.
+
+Impression: Normal"
+156,Test/Pneumonia/Pneumonia_0894.png,Pneumonia,Pneumonia,Normal,Inconclusive,Normal,False,183,"The lung fields appear relatively clear, with no obvious consolidation or infiltrates. The heart size is mildly enlarged. There is no evidence of pleural effusion.
+
+Impression: Normal"
+170,Test/Pneumonia/Pneumonia_0935.png,Pneumonia,Normal,Pneumonia,Normal,Normal,False,203,"The lung fields appear clear with no focal consolidation, pleural effusion, or pneumothorax. The heart size is normal. The mediastinum is unremarkable. The bony structures are intact.
+
+Impression: Normal"
+174,Test/Pneumonia/Pneumonia_0898.png,Pneumonia,Pneumonia,Normal,Inconclusive,,False,233,"The right lung appears to have increased opacity, particularly in the lower lung field. This could be consistent with pneumonia, but further evaluation is needed to confirm. The left lung appears relatively clear.
+
+Impression: Normal"

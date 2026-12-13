@@ -1,0 +1,438 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+    ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+
+\begin{document}
+
+\title{An Agentic Chest X-ray Reading System Using Frozen Medical Vision-Language Models:\\
+Initial Evaluation, Shortcut Discovery, and Corrected Results}
+
+\author{\IEEEauthorblockN{Vivek Solanki}
+\IEEEauthorblockA{Department of Computer Science\\
+Temple University\\
+vivek.solanki@temple.edu}}
+
+\maketitle
+
+\begin{abstract}
+Chest X-ray classifiers often score well on the data they were built from and poorly on images from other hospitals. This paper reports how that problem appeared in our own project, how we traced its cause, and what the system achieves after correction. Our first system trained linear classifiers on frozen MedSigLIP image embeddings and reached 95.63\% accuracy on a four-class internal test set. On 200 external NIH images the same classifier reached 6.5\% and labelled 179 of them COVID-19. An audit traced the drop to shortcut learning: the internal classes came from different source collections. File size and image dimensions alone, with no image model, separated Normal from Pneumonia with 98.0\% balanced accuracy, and every Pneumonia test image was a JPEG while every Tuberculosis image was a PNG. We rebuilt the data from two sources with source-balanced classes, patient-grouped splits and uniform image formatting. Internal balanced accuracy fell from 0.985 to 0.916, while accuracy on an unseen hospital rose from 0.650 to 0.888. We then combined MedSigLIP with a second frozen backbone, MedGemma, through calibrated, reliability-weighted fusion that can defer to a human. Our main evaluation ran the complete system on 200 images from a hospital in Bangladesh that was kept out of all training and model selection. It found 92 of 100 pneumonia cases, missed one, and deferred 25 difficult images to human review. It made 67 errors, fewer than either model alone (75 and 84), but it also labelled 66 of 100 healthy images as pneumonia. We also report three negative results: the fused controller did not beat the stronger single model on the locked test set, the MedGemma written analysis returned the same conclusion for every image, and a decision threshold chosen on one dataset overfit that dataset and failed on seven others.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Chest X-ray classification, MedSigLIP, MedGemma, shortcut learning, dataset shift, external validation, selective prediction, linear probing, overfitting, generalisation, data leakage.
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Chest X-ray imaging is widely used to examine lung disease because it is fast, affordable, and involves less radiation than computed tomography \cite{acr2024}. It is central to the assessment of pneumonia, tuberculosis (TB), and COVID-19. According to the World Health Organization, pneumonia caused 740,180 deaths among children under five in 2019 \cite{who_pneumonia}. % TODO: verify the TB figures below against the cited report before submission.
+The WHO Global Tuberculosis Report estimated 10.6 million new TB cases and 1.13 million deaths \cite{who_tb}. Reading these images requires trained specialists, and even experienced radiologists disagree on some findings \cite{hopstaken2004}.
+
+Deep learning models can reach high accuracy on chest X-ray benchmarks \cite{rajpurkar2017chexnet}, but that accuracy often does not survive a change of hospital \cite{zech2018}. Models can also learn features that predict the label in the training data without describing the disease, a behaviour known as shortcut learning \cite{geirhos2020shortcut}. In COVID-19 datasets assembled from several sources, such shortcuts have been shown to dominate \cite{degrave2021}.
+
+This project began as an attempt to build a chest X-ray reading system on two frozen medical models from Google: MedSigLIP \cite{medsiglip} and MedGemma \cite{medgemma}. An earlier version of this work reported strong internal results and a sharp drop on external NIH images, without an explanation for the drop. This revised paper keeps those initial results, labels them as superseded, and adds the investigation and correction that followed.
+
+The study has two phases. In the development phase we trained and compared models on five datasets and selected the best components for a hybrid system. In the final phase we froze that system and tested it on a sixth dataset, from a hospital in Bangladesh. This final test is the main evaluation of the paper.
+
+The contributions are:
+\begin{enumerate}
+\item A measured account of how a 95.63\% internal accuracy arose largely from a source shortcut, including a metadata-only baseline at 98.0\% balanced accuracy.
+\item A corrected data protocol that trades 6.9 points of internal accuracy for a 23.8-point gain on an unseen hospital.
+\item A two-model system with calibrated, reliability-weighted fusion and a defer-to-human outcome, tested end to end on 200 images from an unseen hospital in Bangladesh. This is the main evaluation of the paper.
+\item Three negative results, reported in full because each one changed a design decision.
+\end{enumerate}
+
+\section{Related Work}
+
+\subsection{Deep Learning for Chest X-ray Analysis}
+Large public datasets made chest X-ray classification a standard benchmark. ChestX-ray14 from the NIH provides more than 100,000 frontal images with labels mined from reports \cite{wang2017}, and CheXpert adds uncertainty labels from a second hospital \cite{irvin2019}. Kermany et al.\ released a paediatric pneumonia dataset from Guangzhou \cite{kermany2018}. CheXNet reported radiologist-level pneumonia detection on ChestX-ray14 \cite{rajpurkar2017chexnet}. These results were obtained within a single dataset, which is the setting where shortcuts are hardest to see.
+
+\subsection{Medical Vision-Language Models and Linear Probing}
+Contrastive image-text pre-training produces image embeddings that transfer to new tasks with little or no training \cite{radford2021clip}. SigLIP replaces the softmax contrastive loss with a pairwise sigmoid loss \cite{zhai2023siglip}. MedSigLIP adapts this approach to medical images, and MedGemma is a vision-language model for medical text and images \cite{medsiglip,medgemma}. A linear probe, a single linear layer trained on frozen features, is a common way to measure what such embeddings contain \cite{alain2016probes}. We use linear probes throughout, so no backbone weight is ever updated.
+
+\subsection{Dataset Shift and Shortcut Learning}
+Zech et al.\ showed that a pneumonia model could identify the hospital an image came from and that its performance varied across hospital systems \cite{zech2018}. Geirhos et al.\ describe shortcut learning as a general failure in which a model solves the benchmark by a route that does not transfer \cite{geirhos2020shortcut}. DeGrave et al.\ found that COVID-19 classifiers trained on mixed-source data relied on markers such as text and image borders rather than lung findings \cite{degrave2021}. Our initial dataset combined classes from different sources in the same way.
+
+Shortcut learning differs from overfitting. An overfitted model fits noise in its training data and fails on new samples from the same distribution. A model that relies on a shortcut can perform well on new samples from the same distribution and fail only when the spurious correlation breaks, under distribution shift. The two problems need different remedies: regularisation or more data for overfitting, and removal of the confound for shortcut learning.
+
+\subsection{Selective Prediction and Agentic Systems}
+A selective classifier may decline to answer when it is unsure, trading coverage for accuracy \cite{geifman2017selective}. This depends on scores that reflect real error rates, and modern networks are often poorly calibrated \cite{guo2017calibration}. Agentic systems interleave reasoning with tool calls and decide what to do next from intermediate results \cite{yao2023react}. Our system is agentic in a limited sense: it calls a second model and a text-generation step only when needed, and it can stop and defer. It does not plan its own sequence of tools.
+
+\section{Data Sources}
+
+Table~\ref{tab:data} lists every source and the phase in which it was used. Only Guangzhou and NIH images were used to train the final models. The NIH held-out images, Indiana and CheXpert were used to test and compare candidate models during development. The Bangladesh images were kept aside for the final test.
+
+\begin{table}[t]
+\centering
+\caption{Data sources and their roles}
+\label{tab:data}
+\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Source & Phase and role & Images \\
+\midrule
+Four-class pool & Development (initial) & 15,600 \\
+Guangzhou \cite{kermany2018} & Development: training & 700 train \\
+NIH ChestX-ray14 \cite{wang2017} & Development: train, test & 700 train \\
+Indiana \cite{demner2016} & Development: test & 80 \\
+CheXpert \cite{irvin2019} & Development: test & 100 \\
+Bangladesh \cite{bangladesh2024} & \textbf{Final test} & 200 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Initial Evaluation (Superseded)}
+
+This section reports the first version of the system. Its results are kept for comparison and are superseded by the sections that follow.
+
+\subsection{Method}
+The assembled pool contained 15,600 frontal images in four classes: COVID-19, Normal, Pneumonia and TB. After excluding invalid and duplicate images, 2,791 test images remained for the four-class task and 1,393 for the binary Normal versus Pneumonia task. MedSigLIP (\texttt{google/medsiglip-448}) produced a 1,152-dimensional embedding for each image, so the probes use the backbone as a fixed feature extractor (transfer learning without fine-tuning). We trained linear probes with either a softmax and cross-entropy loss or a sigmoid and binary cross-entropy loss, for ten epochs, keeping the checkpoint with the best validation accuracy, a simple form of early stopping. A combined probe mapped the eight softmax and sigmoid outputs to four classes. Separately, MedGemma (\texttt{google/medgemma-1.5-4b-it}) classified Normal versus Pneumonia through few-shot in-context learning, without training.
+
+\subsection{Internal Results}
+Table~\ref{tab:initial} shows the internal results. All probes exceeded 94\% on four classes and 98\% on two. Most four-class errors were between COVID-19 and Normal (Fig.~\ref{fig:initialcm}). The few-shot MedGemma prompt classified 127 of 140 binary test images correctly (90.71\%).
+
+\begin{table}[t]
+\centering
+\caption{Initial internal test accuracy of MedSigLIP probes (superseded)}
+\label{tab:initial}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Probe & Four-class ($n$=2,791) & Binary ($n$=1,393) \\
+\midrule
+Softmax & 95.63\% & 98.35\% \\
+Sigmoid & 94.52\% & 98.49\% \\
+Combined & 95.74\% & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/initial_confusion_4class.png}
+\caption{Initial four-class confusion matrices for the softmax and sigmoid probes. Errors concentrate between COVID-19 and Normal.}
+\label{fig:initialcm}
+\end{figure}
+
+\subsection{External Results}
+On 200 NIH images labelled Normal or Pneumonia, the four-class softmax probe was correct 13 times (6.5\%). It predicted COVID-19 for 179 images, and it did not label any of the 100 Pneumonia images as Pneumonia (Fig.~\ref{fig:nih}). Of its 187 errors, 155 had a top score above 0.80, and the mean top score on errors was 0.91. The binary probe reached 67.0\% on the same images. The gap between in-distribution accuracy (95.63\%) and out-of-distribution accuracy (6.5\%) is a generalisation gap of more than 89 points, and the high scores on wrong answers show that the model was also badly miscalibrated under distribution shift. At this stage the cause of the drop was unknown.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\columnwidth]{figures/nih_external_cm.png}
+\caption{Initial four-class probe on 200 external NIH images. 179 images were labelled COVID-19 and none of the 100 Pneumonia images was labelled Pneumonia. TB: tuberculosis.}
+\label{fig:nih}
+\end{figure}
+
+\section{Finding the Cause}
+
+\subsection{A Metadata-Only Baseline}
+If the classes can be told apart without looking at the lungs, a high score says little about disease. We trained a simple classifier on file size, width, height, aspect ratio, pixel count, bytes per pixel and file format, with no image model at all. On the original pool it separated Normal from Pneumonia with 98.0\% balanced accuracy (Table~\ref{tab:shortcut}).
+
+The reason is visible in the files themselves. In the test partition of the four-class pool, all 581 Pneumonia images were JPEGs, all 583 TB images were PNGs, and 582 of 585 COVID-19 images were PNGs. Normal images were mixed. Each class largely came from its own collection, so format, size and acquisition style travelled with the label.
+
+In machine-learning terms, the source collection was a confounder. It was correlated with the label but carried no information about disease, and the probe exploited this spurious correlation. This was not overfitting in the usual sense: the initial probe performed well on unseen images from the same collections, and it failed only when the link between source and label was broken.
+
+\subsection{A Leak in the First Rebuild}
+Our first rebuild suffered from data leakage, also called train--test contamination. 114 images in the mixed training set and 239 in the control set overlapped with earlier test data. We discarded that rebuild and constructed the protocol described next. We report this because a corrected result is only as reliable as its overlap audit.
+
+\begin{table}[t]
+\centering
+\caption{Metadata-only shortcut checks (no image model)}
+\label{tab:shortcut}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Check & Balanced acc. & 95\% interval \\
+\midrule
+Original pool & 0.980 & -- \\
+New cohort, original files & 0.710 & 0.658--0.763 \\
+New cohort, after formatting & 0.570 & 0.512--0.627 \\
+Chance (sources balanced) & 0.500 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Corrected Protocol and System}
+
+\subsection{Data Protocol}
+The corrected training set uses 700 Guangzhou and 700 NIH images, with Normal and Pneumonia balanced inside each source, so the source alone predicts the label no better than chance. This makes the source statistically independent of the label and removes it as a confounder. Validation and test sets contain 300 images each, built the same way. Splits are grouped by patient to prevent leakage between them, and exact and near-duplicate images were removed before splitting. Every image is converted to greyscale, padded to a centred square, resized to $512\times512$ with Lanczos filtering and saved as PNG. This formatting step lowered the metadata-only baseline from 0.710 to 0.570 (Table~\ref{tab:shortcut}).
+
+Balancing matters more than formatting, for a reason we measured directly. Even in the corrected cohort, a classifier trained on frozen MedSigLIP embeddings identified the source hospital with 99.67\% balanced accuracy. The source cannot be removed from the embeddings. It can only be made useless for predicting the label, which is what source-balanced classes achieve.
+
+\subsection{Two Frozen Heads}
+Each backbone stays frozen. For MedSigLIP we normalise and standardise the 1,152-dimensional pooled embedding and train a linear layer with two outputs. For MedGemma we mean-pool the final hidden states of its vision encoder, normalise the result, and train a second linear layer. Each head has 2,306 trainable parameters. The MedGemma head was trained on only 30 images (15 per class), validated on 70 and tested on 120, where it scored 107 of 120 (89.2\%).
+
+\subsection{Training Behaviour}
+Fig.~\ref{fig:curves} shows the loss curves of both heads. Because the backbones are frozen and each head has only 2,306 parameters, model capacity is low, which acts as a strong form of regularisation. Even so, both heads show fitting problems.
+
+The MedSigLIP head shows mild overfitting. Its validation loss reached its lowest value (0.372) at round 3 and then drifted up to 0.388 by round 10, while training loss kept falling from 0.305 to 0.222. Training accuracy rose to 91.7\% while validation accuracy stayed near 84\%, so the generalisation gap widened from 4.7 to 7.0 points. The effect on accuracy is small, but stopping at the validation-loss minimum would have been the better choice.
+
+The MedGemma head shows the opposite problem, underfitting. Over 20 epochs its training loss fell only from 0.693, the loss of a random guess between two classes, to 0.681. The best epoch was the last one, so training stopped before convergence and the head's outputs stayed close to 0.5. Its correct answers come from the sign of a very small margin. With only 30 training images it also shows high variance: training accuracy reached 90--97\% while validation accuracy stayed near 80\%. Both problems point to too little data and too little training. The calibration step described next rescales the small margins before fusion, which is why the head is still usable.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/learning_curves.png}
+\caption{Loss curves of the two heads. (a) MedSigLIP: validation loss is lowest at round 3 and then rises slightly while training loss keeps falling, a sign of mild overfitting. (b) MedGemma: both losses stay just below the chance level of $\ln 2$, a sign of underfitting.}
+\label{fig:curves}
+\end{figure}
+
+\subsection{Calibrated Fusion and Deferral}\label{sec:rules}
+Fig.~\ref{fig:arch} shows the decision path. Each head's logit margin is mapped to a probability with logistic (Platt) calibration, fitted out-of-fold with stratified four-fold cross-validation on a 64-image validation set. Each model's weight is proportional to the inverse of its Brier score \cite{brier1950}. MedSigLIP scored 0.104 and MedGemma 0.070, giving weights of 0.402 and 0.598. This is a form of late, or score-level, fusion. The controller accepts an answer when both heads agree and the weighted probability supports the same class with confidence of at least 0.60. When the heads disagree, it accepts the weighted winner only if that confidence clears a threshold, and otherwise defers. Images with very low contrast are deferred. The thresholds are hyperparameters, chosen by grid search on validation data to minimise errors among answered cases, the selective risk, while keeping coverage at or above 80\%.
+
+In the deployed application, a disagreement also triggers MedGemma to write a short analysis of the image. The answer is given only if the combined score exceeds 0.70 and the analysis does not name the opposite class. An earlier rule-based scope check, which compared four-class probe scores against fixed limits, was removed after it rejected all 171 cases in which both heads agreed on the Bangladesh set.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=4mm and 4mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\scriptsize, minimum height=6mm, text width=19mm},
+  dec/.style={draw, diamond, aspect=2.2, align=center, font=\scriptsize, inner sep=0.5pt},
+  res/.style={draw, rounded corners=2pt, align=center, font=\scriptsize, fill=gray!12, minimum height=6mm, text width=15mm},
+  arr/.style={-{Latex[length=1.6mm]}, thin}]
+\node[box] (in) {Chest X-ray\\(uploaded)};
+\node[box, below=of in] (prep) {Greyscale, pad,\\resize $512^2$};
+\node[box, below left=5mm and -6mm of prep] (sig) {Frozen MedSigLIP\\+ linear head};
+\node[box, below right=5mm and -6mm of prep] (gem) {Frozen MedGemma\\+ linear head};
+\node[box, below=24mm of prep] (cal) {Calibrate, weight\\(0.402 / 0.598)};
+\node[dec, below=of cal] (agree) {Agree?};
+\node[res, below left=4mm and 2mm of agree] (ans) {Answer:\\Normal or\\Pneumonia};
+\node[box, below right=4mm and 2mm of agree] (gen) {MedGemma\\written analysis};
+\node[dec, below=5mm of gen] (conf) {Score\\$>0.70$?};
+\node[res, below=of conf] (defer) {Defer to\\human review};
+\draw[arr] (in) -- (prep);
+\draw[arr] (prep) -- (sig);
+\draw[arr] (prep) -- (gem);
+\draw[arr] (sig) -- (cal);
+\draw[arr] (gem) -- (cal);
+\draw[arr] (cal) -- (agree);
+\draw[arr] (agree) -| node[font=\scriptsize, above, pos=0.2] {yes} (ans);
+\draw[arr] (agree) -| node[font=\scriptsize, above, pos=0.2] {no} (gen);
+\draw[arr] (gen) -- (conf);
+\draw[arr] (conf) -| node[font=\scriptsize, above, pos=0.25] {yes} (ans.south);
+\draw[arr] (conf) -- node[font=\scriptsize, right] {no} (defer);
+\end{tikzpicture}
+\caption{Decision path of the corrected system. Both backbones stay frozen; only the two linear heads were trained.}
+\label{fig:arch}
+\end{figure}
+
+\section{Development Results}
+
+\subsection{Choosing the MedSigLIP Head}
+Table~\ref{tab:compare} and Fig.~\ref{fig:compare} compare the initial binary MedSigLIP probe with the corrected one on every test set. The initial probe is 6.9 points better on its own internal test set and worse on every other set. On the unseen Indiana hospital it falls to 0.650, against 0.888 for the corrected probe. This is the central development result: removing the shortcut cost internal accuracy and bought external accuracy. On this basis the corrected probe became the MedSigLIP head of the hybrid.
+
+\begin{table}[t]
+\centering
+\caption{Balanced accuracy of the initial and corrected MedSigLIP probes}
+\label{tab:compare}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Test set & $n$ & Initial & Corrected \\
+\midrule
+Original internal test & 1,400 & \textbf{0.985} & 0.916 \\
+New held-out test & 300 & 0.850 & \textbf{0.897} \\
+Indiana (unseen hospital) & 80 & 0.650 & \textbf{0.888} \\
+Indiana subset & 40 & 0.600 & \textbf{0.900} \\
+NIH held-out & 600 & 0.625 & \textbf{0.677} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/initial_vs_corrected.png}
+\caption{Initial and corrected probes across five test sets. The initial probe wins only on its own internal test set.}
+\label{fig:compare}
+\end{figure}
+
+\subsection{Building the Hybrid}
+Table~\ref{tab:hybrid} compares six configurations on 64 validation and 64 test images. On validation the full controller answered 57 cases with two errors (96.5\% accuracy on answered cases). On the locked test set it answered 60 cases with eight errors (86.7\%), slightly below MedSigLIP alone, which answered all 64 with eight errors (87.5\%).
+
+The reason is a reversal between the two sets. MedGemma was the stronger model on validation (90.6\% against 85.9\%) and therefore received the larger weight. On the test set it was clearly weaker (76.6\% against 87.5\%). When the two heads disagreed on test, MedSigLIP was right in 9 of 11 cases and MedGemma in 2. A weight learned from 64 images did not hold on the next 64. This is overfitting to the validation set. The weights and thresholds were chosen because they worked well on those 64 images, so the validation score is an optimistic estimate, and with so few samples the estimates also have high variance. We report the controller as it is: it adds a defer option, but on this test set it did not improve accuracy.
+
+\begin{table}[t]
+\centering
+\caption{Six configurations, validation and locked test (64 images each). Acc.\ is accuracy on answered cases.}
+\label{tab:hybrid}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Validation} & \multicolumn{2}{c}{Test} \\
+Configuration & Answered & Acc. & Answered & Acc. \\
+\midrule
+MedSigLIP only & 64 & 85.9\% & 64 & \textbf{87.5\%} \\
+MedGemma only & 64 & 90.6\% & 64 & 76.6\% \\
+Equal weight & 64 & 90.6\% & 64 & \textbf{87.5\%} \\
+Reliability weighted & 64 & 92.2\% & 64 & 85.9\% \\
+Agreement only & 57 & 93.0\% & 53 & 88.7\% \\
+Full controller & 57 & \textbf{96.5\%} & 60 & 86.7\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{A Development Check on CheXpert}
+On 100 CheXpert images (50 per class) that were never used in training or tuning, the corrected MedSigLIP probe reached 75.0\% accuracy (95\% interval 66--83\%), sensitivity 90\%, specificity 60\% and ROC-AUC 0.876. It called 20 of 50 healthy images Pneumonia. Healthy images that were misclassified had lower similarity to the mean training Normal embedding than correctly classified ones (0.668 against 0.750, $p=0.005$), but they were no closer to the mean training Pneumonia embedding ($p=0.94$). The model did not see pneumonia in these images; it failed to recognise them as normal. This is a sign of covariate shift: healthy images from a new hospital fall outside the region of embedding space covered by the training Normal images. Fig.~\ref{fig:chex} shows the spread of healthy scores.
+
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/chexpert_score_distribution.png}
+\caption{Pneumonia scores of the corrected probe on CheXpert. Pneumonia images cluster near 1.0, while healthy images spread across the range, and many cross the 0.5 line.}
+\label{fig:chex}
+\end{figure}
+
+\subsection{Negative Result: A Transferred Threshold}
+Low specificity suggests raising the decision threshold. On CheXpert, moving it from 0.5 to 0.7 raised balanced accuracy from 0.750 to 0.820. Because this threshold was chosen on the CheXpert images themselves, its gain is biased upward: choosing a hyperparameter on the data used to report it is a form of overfitting to the evaluation set. We therefore tested it on the seven other test sets. It lowered balanced accuracy on all seven (Table~\ref{tab:threshold}). Across 2,380 distinct images in the non-overlapping sets, it would remove 54 false alarms and miss 93 additional pneumonia cases. The threshold had overfit CheXpert, and we kept it at 0.5.
+
+\begin{table}[t]
+\centering
+\caption{Balanced accuracy at thresholds 0.5 and 0.7 (corrected probe)}
+\label{tab:threshold}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Test set & $n$ & 0.5 & 0.7 \\
+\midrule
+CheXpert (threshold chosen here) & 100 & 0.750 & \textbf{0.820} \\
+NIH held-out & 600 & \textbf{0.677} & 0.668 \\
+Original internal test & 1,400 & \textbf{0.916} & 0.902 \\
+New held-out, NIH part & 150 & \textbf{0.833} & 0.813 \\
+New held-out, all & 300 & \textbf{0.897} & 0.867 \\
+New held-out, Guangzhou part & 150 & \textbf{0.960} & 0.920 \\
+Indiana & 80 & \textbf{0.888} & 0.825 \\
+Indiana subset & 40 & \textbf{0.900} & 0.800 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Final Test on an Unseen Hospital}
+
+\subsection{The Final System and the Test Set}
+At the end of development the system was frozen. It uses the corrected MedSigLIP head, the MedGemma head, the fitted weights of 0.402 and 0.598, a decision threshold of 0.5, and the deployed rules of Section~\ref{sec:rules}. It was then tested on a sixth source: the adult chest X-ray archive of Dhaka Medical College Hospital in Bangladesh \cite{bangladesh2024}. No Bangladesh image was used to train either head, to fit the fusion weights, or to choose a threshold. We verified the checksums of 300 test images, grouped 35 duplicate copies supplied by the publisher, removed one possible near match, and screened the rest against 19,996 distinct images used earlier in the project. From the images with no known match we selected 100 Normal and 100 Pneumonia images. Every image passed through the deployed pipeline exactly as a user upload would.
+
+One design change did follow from this test, and we report it so that the result is read correctly. The first run still used the earlier rule-based scope check, which rejected every case in which the two heads agreed, so the system answered none of the 200 images. That check was removed, and the saved model outputs from the same run were decided again under the final rules. No model output was recomputed or changed.
+
+\subsection{Results}
+
+The system answered 175 of the 200 images (87.5\% coverage) and deferred 25 to human review (Fig.~\ref{fig:bangladesh}). It detected 92 of the 100 pneumonia cases, missed one, and deferred seven, giving a sensitivity of 98.9\% among answered cases. Only one pneumonia patient would have been told the image was normal.
+
+The weakness lies in healthy images. Of the 100 Normal images, the system labelled 66 as pneumonia, kept 16 as normal and deferred 18, so specificity among answered cases was only 19.5\%. Almost all of these false alarms (64 of 66) came from cases in which both heads agreed, so the controller had no disagreement to act on. Overall, 108 of the 175 answered images were correct (61.7\%). The heads also ranked these images less well than images from the training sources: ROC-AUC was 0.680 for MedSigLIP and 0.768 for MedGemma.
+
+Table~\ref{tab:bangladesh} compares the complete system with each head used alone on the same 200 images. MedSigLIP alone made 84 errors and MedGemma alone 75. The complete system made 67 errors and passed 25 images to a human instead of guessing. Deferral is what reduced the error count: on the 175 answered images, each head alone would also have been right 108 times. The disagreement route answered only four of its 29 cases, two of them correctly.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\columnwidth]{figures/bangladesh_pipeline_cm.png}
+\caption{Final test: the complete system on 200 images from an unseen hospital in Bangladesh. Deferred images were passed to human review.}
+\label{fig:bangladesh}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Complete system against each head alone on 200 Bangladesh images}
+\label{tab:bangladesh}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+System & Answered & Correct & Errors & Deferred \\
+\midrule
+MedSigLIP head alone & 200 & 116 & 84 & 0 \\
+MedGemma head alone & 200 & 125 & 75 & 0 \\
+Complete system & 175 & 108 & \textbf{67} & 25 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Complete system by route}} \\
+Heads agreed ($n$=171) & 171 & 106 & 65 & 0 \\
+Heads disagreed ($n$=29) & 4 & 2 & 2 & 25 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Negative Result: The Written Analysis}
+On the 29 Bangladesh disagreements, the code could read a class from none of MedGemma's written analyses. Two causes were found: a 192-token limit cut 27 of the 29 replies mid-sentence, and the prompt asked the model not to state a diagnosis while the parser required one. We fixed both for a test run. The parser then read 28 of 29 replies, but the model concluded ``Normal'' in all 29, including all 9 Pneumonia images. The output was insensitive to the input: the model behaved as a constant predictor, and its 20 apparently correct answers simply match the 20 Normal images in the set. The same opening sentence appeared in 16 replies, given to both Normal and Pneumonia images. Because the analysis can only block an answer, a reply that always says Normal would block every Pneumonia answer in a disagreement. We reverted the change. The step currently adds time without adding information.
+
+\section{Discussion}
+
+The initial system was not wrong in a technical sense. Its probes learned the training labels well. The problem was that the labels were tied to the source of each image, and the embeddings recorded the source clearly. A high internal score therefore measured recognition of collections as much as recognition of disease. The external NIH result made this visible, but only the metadata baseline and the file-format count explained it.
+
+Table~\ref{tab:fitting} brings together every fitting and generalisation problem we found. Two points stand out. First, the most damaging problem, shortcut learning, did not look like overfitting at all: training, validation and internal test scores were all high, and only an out-of-distribution test and a model-free baseline revealed it. Second, most of the overfitting we observed came from selection rather than training. Weights, thresholds and a decision line tuned on small or reused evaluation sets overfit those sets, while the small linear heads themselves overfit only mildly.
+
+\begin{table*}[t]
+\centering
+\caption{Fitting and generalisation problems observed in this project}
+\label{tab:fitting}
+\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{6.3cm}>{\raggedright\arraybackslash}p{3.5cm}@{}}
+\toprule
+Where & Problem & Evidence & Response \\
+\midrule
+Initial four-class probe & Shortcut learning (spurious correlation) & 95.63\% in distribution, 6.5\% out of distribution; metadata alone reached 98.0\% & Data rebuilt with balanced sources \\
+First rebuild & Data leakage & 114 + 239 images overlapped earlier test data & Rebuild discarded \\
+Corrected MedSigLIP head & Mild overfitting & Validation loss lowest at round 3; training 91.7\% against validation 84.7\% & Low-capacity head; small effect \\
+MedGemma head & Underfitting and high variance & Loss fell only from 0.693 to 0.681; best epoch was the last; training 90\% against validation 80\% on 30 images & Calibrated before fusion \\
+Fusion weights and thresholds & Overfitting to a small validation set & Controller 96.5\% $\to$ 86.7\%; MedGemma 90.6\% $\to$ 76.6\% & Reported; refit on more data \\
+Decision threshold 0.7 & Overfitting to an evaluation set & +0.070 on CheXpert, worse on all seven other sets & Rejected \\
+Healthy images from new hospitals & Covariate (distribution) shift & Specificity 60\% on CheXpert, 19.5\% on Bangladesh & Needs more varied Normal data \\
+MedGemma written analysis & Input-insensitive output & ``Normal'' for 29 of 29 images & Change reverted \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The Bangladesh evaluation shows what the system can do in its current form. It rarely misses pneumonia, and it passes hard cases to a human rather than guessing, which lowered the error count below that of either model. It cannot yet be trusted to clear a healthy patient.
+
+Correcting the data had the expected cost. Internal accuracy fell, because the easy route was gone. What matters is that accuracy on an unseen hospital rose by 23.8 points. A smaller number that holds is more useful than a larger one that does not.
+
+The second backbone did not help as much as the validation set suggested. With 64 validation images, a few cases can swing which model looks better, and the weights followed that swing. The defer option remains useful in principle, but its value should be shown on a larger validation set before it is trusted.
+
+Specificity is the main open weakness. On CheXpert and Bangladesh, the models find pneumonia but also call many healthy chests sick. Our analysis points to a narrow idea of ``normal'' in training, not to a misplaced threshold, which is why the threshold change failed. The more promising fix is more varied healthy images in training, which this project did not add because its training data was frozen.
+
+\section{Limitations and Future Work}
+
+This is a research prototype and has not been clinically validated. The metadata baseline still reaches 0.570 after correction, so some source signal remains. The fusion controller was fitted and tested on 64 images each, which is small. The MedGemma head was trained on only 30 images and had not converged. NIH and CheXpert labels were extracted from reports by software and were not confirmed by a radiologist. The Bangladesh images have no verified patient identifiers, so cross-source patient overlap cannot be ruled out. Scores are calibrated on validation data, and that calibration is not shown to transfer to other hospitals. The controller follows fixed rules and does not plan its own steps.
+
+Future work should add healthy images from more hospitals, especially portable bedside films, and test the result on sources not used in any decision. The fusion weights should be refit on a larger validation set from more than one hospital. The written-analysis step should be removed or replaced by a model that demonstrably reads the image. Evaluation should continue to report coverage, deferral rate and errors among answered cases, alongside sensitivity and specificity.
+
+\section{Conclusion}
+
+Our first chest X-ray classifier looked excellent and was largely reading the source of each image. A metadata-only baseline at 98.0\% exposed this, and a corrected, source-balanced protocol lowered internal accuracy while raising unseen-hospital accuracy from 0.650 to 0.888. In the final test on 200 images from an unseen hospital, the complete system found 92 of 100 pneumonia cases, made fewer errors than either model alone and deferred 25 cases to a human, although it labelled 66 of 100 healthy images as pneumonia. On our locked test set, however, the system did not outperform its stronger component, and its generative analysis did not read the image. We report these results together because the failures shaped the system as much as the successes did. The broader lesson is simple: an internal accuracy figure should not be trusted until a model-free baseline and an unseen hospital have been checked.
+
+\begin{thebibliography}{99}
+\bibitem{acr2024} American College of Radiology, ``ACR Appropriateness Criteria: Acute respiratory illness in immunocompetent patients,'' 2024. [Online]. Available: \url{https://acsearch.acr.org/docs/69446/Narrative/}
+\bibitem{who_pneumonia} World Health Organization, ``Pneumonia in children,'' fact sheet, 2022. [Online]. Available: \url{https://www.who.int/news-room/fact-sheets/detail/pneumonia}
+\bibitem{who_tb} World Health Organization, \textit{Global Tuberculosis Report}. Geneva: WHO.
+\bibitem{hopstaken2004} R. M. Hopstaken, T. Witbraad, J. M. A. van Engelshoven, and G. J. Dinant, ``Inter-observer variation in the interpretation of chest radiographs for pneumonia in community-acquired lower respiratory tract infections,'' \textit{Clinical Radiology}, vol. 59, no. 8, pp. 743--752, 2004.
+\bibitem{rajpurkar2017chexnet} P. Rajpurkar \textit{et al.}, ``CheXNet: Radiologist-level pneumonia detection on chest X-rays with deep learning,'' arXiv:1711.05225, 2017.
+\bibitem{zech2018} J. R. Zech \textit{et al.}, ``Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: A cross-sectional study,'' \textit{PLOS Medicine}, vol. 15, no. 11, e1002683, 2018.
+\bibitem{geirhos2020shortcut} R. Geirhos \textit{et al.}, ``Shortcut learning in deep neural networks,'' \textit{Nature Machine Intelligence}, vol. 2, pp. 665--673, 2020.
+\bibitem{degrave2021} A. J. DeGrave, J. D. Janizek, and S.-I. Lee, ``AI for radiographic COVID-19 detection selects shortcuts over signal,'' \textit{Nature Machine Intelligence}, vol. 3, pp. 610--619, 2021.
+\bibitem{medsiglip} Google, ``MedSigLIP model card.'' [Online]. Available: \url{https://developers.google.com/health-ai-developer-foundations/medsiglip/model-card}
+\bibitem{medgemma} Google, ``MedGemma model card.'' [Online]. Available: \url{https://developers.google.com/health-ai-developer-foundations/medgemma/model-card}
+\bibitem{wang2017} X. Wang \textit{et al.}, ``ChestX-ray8: Hospital-scale chest X-ray database and benchmarks on weakly-supervised classification and localization of common thorax diseases,'' in \textit{Proc. IEEE CVPR}, 2017, pp. 2097--2106.
+\bibitem{irvin2019} J. Irvin \textit{et al.}, ``CheXpert: A large chest radiograph dataset with uncertainty labels and expert comparison,'' in \textit{Proc. AAAI}, 2019.
+\bibitem{kermany2018} D. S. Kermany \textit{et al.}, ``Identifying medical diagnoses and treatable diseases by image-based deep learning,'' \textit{Cell}, vol. 172, no. 5, pp. 1122--1131, 2018.
+\bibitem{radford2021clip} A. Radford \textit{et al.}, ``Learning transferable visual models from natural language supervision,'' in \textit{Proc. ICML}, 2021.
+\bibitem{zhai2023siglip} X. Zhai, B. Mustafa, A. Kolesnikov, and L. Beyer, ``Sigmoid loss for language image pre-training,'' in \textit{Proc. IEEE/CVF ICCV}, 2023.
+\bibitem{alain2016probes} G. Alain and Y. Bengio, ``Understanding intermediate layers using linear classifier probes,'' arXiv:1610.01644, 2016.
+\bibitem{geifman2017selective} Y. Geifman and R. El-Yaniv, ``Selective classification for deep neural networks,'' in \textit{Proc. NeurIPS}, 2017.
+\bibitem{guo2017calibration} C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, ``On calibration of modern neural networks,'' in \textit{Proc. ICML}, 2017.
+\bibitem{yao2023react} S. Yao \textit{et al.}, ``ReAct: Synergizing reasoning and acting in language models,'' in \textit{Proc. ICLR}, 2023.
+\bibitem{brier1950} G. W. Brier, ``Verification of forecasts expressed in terms of probability,'' \textit{Monthly Weather Review}, vol. 78, no. 1, pp. 1--3, 1950.
+\bibitem{demner2016} D. Demner-Fushman \textit{et al.}, ``Preparing a collection of radiology examinations for distribution and retrieval,'' \textit{J. Am. Med. Inform. Assoc.}, vol. 23, no. 2, pp. 304--310, 2016.
+\bibitem{bangladesh2024} ``Bangladeshi chest X-ray dataset for pneumonia classification,'' version 1, Mendeley Data. [Online]. Available: \url{https://data.mendeley.com/datasets/9mkbjw63rs/1}
+\end{thebibliography}
+
+\end{document}

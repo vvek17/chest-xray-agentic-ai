@@ -503,7 +503,7 @@ def main():
     parser.add_argument("--run", action="store_true", help="Explicitly start the experiment.")
     parser.add_argument("--dataset", type=Path, default=ROOT.parent / "Chest_X-ray")
     parser.add_argument("--manifest", type=Path, default=ROOT / "data/new_distribution/manifests/all_images.csv")
-    parser.add_argument("--output", type=Path, default=ROOT / "results/medgemma")
+    parser.add_argument("--output", type=Path, default=ROOT / "research/01_old_experiment/medgemma_first_head")
     parser.add_argument("--device", choices=("auto", "mps", "cpu"), default="auto")
     args = parser.parse_args()
     if not args.run:

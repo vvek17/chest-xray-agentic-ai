@@ -1,0 +1,14 @@
+CURRENT Analyze X-ray workflow results
+
+Phase | Model/workflow | Correct | Answered | Total | Human review/missing
+exploration | MedSigLIP | 9 | 10 | 10 | 0
+exploration | MedGemma | 9 | 10 | 10 | 0
+exploration | Dashboard workflow | 9 | 10 | 10 | 0
+validation | MedSigLIP | 35 | 40 | 40 | 0
+validation | MedGemma | 30 | 40 | 40 | 0
+validation | Dashboard workflow | 30 | 33 | 40 | 7
+
+No old prompt experiments are included. The dashboard's extra-analysis prompt and rules are unchanged.
+Reviewed cases are not counted as correct. Accuracy among answered cases must be read alongside coverage.
+Both sources and both labels are represented in validation. This is a validation replay, not an independent final test.
+No test images were evaluated, and no user-review database records were created.

@@ -359,7 +359,7 @@ txt(s, "Both models picked Pneumonia. A match is already a shared supported clas
 
 txt(s, "No extra analysis ran. No human review form appeared. The answer was correct: this image is labelled Pneumonia.",
   { x: 4.35, y: 6.2, w: 8.4, h: 0.4, fontSize: 11.5, italic: true, color: GEMMA });
-src(s, "Live capture · results/hybrid_rule_update/bangladesh_new_rule.csv");
+src(s, "Live capture · research/08_final_test_bangladesh/final_rules/bangladesh_new_rule.csv");
 s.addNotes(
   "Walk them through the panel from the top. Final classification: Pneumonia. Outcome: Answered. " +
   "The caption under it states the rule in plain words.\n\n" +
@@ -564,7 +564,7 @@ txt(s, "They were fitted on the saved validation set from each model's out-of-fo
   "The 70% cutoff is a fixed project requirement. It is not fitted to any test set.\n\n" +
   "These are model scores. They are not clinically validated probabilities.",
   { x: 8.38, y: 3.8, w: 4.2, h: 2.6, fontSize: 10.5, color: MUTED, lineSpacingMultiple: 1.08 });
-src(s, "results/hybrid_evaluation/controller_validation_policy.json");
+src(s, "research/05_hybrid_model/controller_validation_policy.json");
 s.addNotes(
   "This is the arithmetic behind the single number that decides the case.\n\n" +
   "0.4022 times 0.4476, plus 0.5978 times 0.8890, gives 0.7115. Above the line, so the app answers.\n\n" +
@@ -659,7 +659,7 @@ txt(s, "The image really is Pneumonia, and the score pointed at Pneumonia. A cut
 
 txt(s, "The yellow bar on screen is the exact sentence the code appended to the reasons list.",
   { x: 0.55, y: 6.4, w: 7.3, h: 0.3, fontSize: 10.5, italic: true, color: MUTED });
-src(s, "Live capture · results/hybrid_rule_update/bangladesh_new_rule.csv");
+src(s, "Live capture · research/08_final_test_bangladesh/final_rules/bangladesh_new_rule.csv");
 s.addNotes(
   "This is the most useful slide for a question-and-answer session, because it shows the rule failing in a way that is easy to argue about.\n\n" +
   "The score was 0.6969. The cutoff is 0.70. The image really is pneumonia. Three thousandths of a point sent a true positive to a human.\n\n" +
@@ -764,7 +764,7 @@ card(s, 0.55, 5.62, 12.2, 0.95, { fill: "FFFFFF", line: TEAL, width: 1.5 });
 txt(s, "What the workflow did deliver: 175 of the 200 answered without a human, and 25 escalated instead of guessed. " +
   "What it did not deliver: any accuracy a single model did not already have.",
   { x: 0.8, y: 5.82, w: 11.7, h: 0.6, fontSize: 13, color: INK, align: "center" });
-src(s, "results/hybrid_rule_update/findings.md · bangladesh_new_rule_summary.json");
+src(s, "research/08_final_test_bangladesh/final_rules/findings.md · bangladesh_new_rule_summary.json");
 s.addNotes(
   "Start with the three route cards. 171, 4, 25. That is where the two hundred images went.\n\n" +
   "Then the left table. 87.5 percent coverage, 61.7 percent accuracy on what it answered.\n\n" +
@@ -799,7 +799,7 @@ limits.forEach(([title, body], i) => {
   txt(s, body, { x: x + 0.3, y: yy + 0.56, w: 5.6, h: 0.82, fontSize: 11, color: MUTED,
     lineSpacingMultiple: 1.05 });
 });
-src(s, "results/hybrid_rule_update/findings.md, Limitations");
+src(s, "research/08_final_test_bangladesh/final_rules/findings.md, Limitations");
 s.addNotes(
   "Read these out rather than skipping them. A capstone audience trusts a presenter who names the limits before being asked.\n\n" +
   "The two I would spend the most time on are the cutoff and the specificity. The 70 percent line was handed to the system as a " +

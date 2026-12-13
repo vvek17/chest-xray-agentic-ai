@@ -18,7 +18,7 @@ MEDSIGLIP_PROMPTS = {
     label: medsiglip_prompt.CLASS_PROMPTS["COVID-19" if label == "Covid-19" else label]
     for label in config.CLASS_NAMES
 }
-MEDGEMMA_CHECKPOINT = config.PROJECT_ROOT / "results" / "medgemma" / "linear_probe.pt"
+MEDGEMMA_CHECKPOINT = config.PROJECT_ROOT / "research" / "01_old_experiment" / "medgemma_first_head" / "linear_probe.pt"
 
 
 def model_result(classes, classifier_scores, prompt_scores, *, findings="", uncertainty=""):

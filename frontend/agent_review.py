@@ -13,7 +13,7 @@ import streamlit as st
 from backend import conditional_review as review
 from backend import review_storage
 
-DATABASE = review.ROOT / "results/conditional_review/review_sessions.sqlite3"
+DATABASE = review.ROOT / "app_data/conditional_review/review_sessions.sqlite3"
 LOGGER = logging.getLogger(__name__)
 ROUTES = {
     "skipped": "Both models predicted the same class, so that class is the final answer. "

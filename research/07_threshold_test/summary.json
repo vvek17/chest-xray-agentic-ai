@@ -1,0 +1,33 @@
+{
+  "question": "Should the deciding line move from 0.5 to 0.7?",
+  "answer": "No. 0.7 is better only on the dataset it was chosen from.",
+  "probe": "multisource",
+  "nothing_changed": true,
+  "test_sets_measured": 8,
+  "test_sets_where_0.7_is_better": [
+    "chexpert_unseen"
+  ],
+  "test_sets_where_0.7_is_worse": [
+    "nih_existing_eval",
+    "original_internal_test",
+    "new_test_nih",
+    "new_test_all",
+    "new_test_guangzhou",
+    "indiana_80",
+    "indiana_40"
+  ],
+  "totals_counted_over": [
+    "original_internal_test",
+    "nih_existing_eval",
+    "new_test_all",
+    "indiana_80"
+  ],
+  "distinct_images_counted": 2380,
+  "extra_pneumonia_missed_at_0.7": 93,
+  "false_alarms_removed_at_0.7": 54,
+  "decision": "Keep 0.5. Recorded as a tested and rejected idea.",
+  "files": [
+    "threshold_sweep.csv",
+    "zero_five_against_zero_seven.csv"
+  ]
+}
