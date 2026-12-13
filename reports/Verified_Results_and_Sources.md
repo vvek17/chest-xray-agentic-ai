@@ -3,7 +3,7 @@
 **An Autonomous Agentic AI System for Chest X-ray Reading Using Frozen Medical Vision-Language Models**  
 Master’s capstone evidence register · December 1, 2026
 
-This register identifies the evidence behind the [editable presentation](../Capstone_Final_Presentation/Agentic_AI_Complete_Research_Workflow.pptx), [speaker notes](../Capstone_Final_Presentation/Speaker_Notes.pdf), [workflow](../Capstone_Final_Presentation/Research_Workflow.pdf) and [metrics workbook](../Capstone_Final_Presentation/Performance_Comparison.xlsx). Local evidence links are relative to the project directory. The capstone build used saved data, primary model and dataset references, and a local Streamlit capture. The capture used cached checkpoints and a temporary review database. No models were retrained and no evaluation, checkpoint, threshold or dataset files were overwritten.
+This register identifies the evidence behind the capstone presentation, its speaker notes, the research workflow and the metrics workbook. Those four files are kept outside this repository. Local evidence links are relative to the project directory. The capstone build used saved data, primary model and dataset references, and a local Streamlit capture. The capture used cached checkpoints and a temporary review database. No models were retrained and no evaluation, checkpoint, threshold or dataset files were overwritten.
 
 ## Results verified from local evidence
 
