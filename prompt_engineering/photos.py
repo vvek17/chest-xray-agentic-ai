@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from backend import config
 
-SPLIT_DIR = config.PROJECT_ROOT / "outputs" / "prompt_split"
+SPLIT_DIR = config.PROJECT_ROOT / "research" / "01_old_experiment" / "prompt_split"
 LOG_DIR = config.PROJECT_ROOT / "outputs" / "prompt_logs"
 SPLIT_SIZES = {"train": 0.10, "val": 0.20, "test": 0.70}
 IMAGE_TYPES = [".png", ".jpg", ".jpeg"]

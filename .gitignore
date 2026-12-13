@@ -13,13 +13,9 @@ data/processed/*
 models/*.bin
 models/*.safetensors
 
-# Feature caches are large and can be rebuilt from the images. The saved result
-# folders under outputs/ are kept, because nothing else holds those numbers.
-outputs/*
-!outputs/new_distribution_audit/
-!outputs/prompt_split/
-!outputs/iu_pipeline_test/
-!outputs/iu_independent_test/
+# Feature caches and scratch outputs are large and can be rebuilt from the images.
+# Every saved result that the paper uses now lives under research/.
+outputs/
 data/external/
 data/new_distribution/*
 !data/new_distribution/README.md

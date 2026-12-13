@@ -45,8 +45,8 @@ def save(path, data):
 
 
 def cohorts(seed=42):
-    siglip = read_csv(ROOT / "results/multisource_corrected/dataset_manifest.csv")
-    gemma = read_csv(ROOT / "results/medgemma_multisource_15_35_60/dataset_splits.csv")
+    siglip = read_csv(ROOT / "research/03_medsiglip_model/dataset_manifest.csv")
+    gemma = read_csv(ROOT / "research/04_medgemma_model/dataset_splits.csv")
     controller = read_csv(review.EVALUATION / "dataset_splits.csv")
     group = lambda row: (row["source"], row["patient_group"])
     training_groups = {group(row) for row in siglip if row["split"] == "train"}

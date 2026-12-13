@@ -12,9 +12,9 @@ whether to answer or ask for a human.
 
 | Part | Checkpoint | Trained on |
 |---|---|---|
-| MedSigLIP head | `results/multisource_corrected/multisource_probe.pth` | 1,400 images, Guangzhou + NIH |
-| MedGemma head | `results/medgemma_multisource_15_35_60/linear_probe.pt` | 30 images |
-| Controller | `results/hybrid_evaluation/controller_validation_policy.json` | tuned on 64 held-out images |
+| MedSigLIP head | `research/03_medsiglip_model/multisource_probe.pth` | 1,400 images, Guangzhou + NIH |
+| MedGemma head | `research/04_medgemma_model/linear_probe.pt` | 30 images |
+| Controller | `research/05_hybrid_model/controller_validation_policy.json` | tuned on 64 held-out images |
 
 **MedSigLIP and MedGemma were never fine-tuned.** Both stay frozen. The only trained part is a
 single `nn.Linear(1152, 2)` layer, which is why each checkpoint is about 25 KB.
@@ -32,7 +32,7 @@ single `nn.Linear(1152, 2)` layer, which is why each checkpoint is about 25 KB.
 | NIH, new test | 150 | **83.33%** | 81.33% | 85.33% | 0.8999 |
 | NIH, larger evaluation set | 600 | **67.67%** | 60.00% | 75.33% | 0.7244 |
 
-Source: `results/multisource_corrected/results.csv`
+Source: `research/03_medsiglip_model/results.csv`
 
 ## The hybrid pipeline
 
@@ -45,7 +45,7 @@ accuracy is counted only on the images it answered.
 | Held-out, test | 64 | 60 | 4 | 52 | **86.67%** |
 | Bangladesh | 200 | 175 | 25 | 108 | **61.71%** |
 
-Source: `experiments/current/hybrid_pipeline/` — three CSVs split by the route each image takes,
+Source: `research/08_final_test_bangladesh/routes/` — three CSVs split by the route each image takes,
 with a README.
 
 ## The finding that matters most
@@ -66,8 +66,8 @@ different sources, so the model learned the hospital and the equipment alongside
 A separate check confirmed it: file size and image dimensions alone, with no model at all,
 reached 98.0% on Normal against Pneumonia.
 
-Source: `metrics_results/evaluations/nih_external_metrics.csv` and
-`metrics_results/evaluations/softmax_vs_sigmoid_metrics.csv`
+Source: `research/01_old_experiment/medsiglip_probes/evaluations/nih_external_metrics.csv` and
+`research/01_old_experiment/medsiglip_probes/evaluations/softmax_vs_sigmoid_metrics.csv`
 
 ## One more unseen hospital
 
@@ -82,7 +82,7 @@ Source: `metrics_results/evaluations/nih_external_metrics.csv` and
 | ROC AUC | 0.8756 |
 | Confusion | TN=30, FP=20, FN=5, TP=45 |
 
-Source: `results/unseen_external_evaluation/metrics.json`
+Source: `research/06_chexpert_check/chexpert_test/metrics.json`
 
 Specificity of 60% means 20 of 50 healthy chests were called pneumonia. That was
 investigated, and the cause was measured: those images are further from the training
@@ -110,7 +110,7 @@ Across the 2,380 distinct images in the non-overlapping test sets, the move woul
 54 false alarms and miss 93 extra pneumonia cases. **The line stays at 0.5.** Nothing in
 the project was changed.
 
-Source: `experiments/current/threshold_validation/` (findings, CSVs and the script)
+Source: `research/07_threshold_test/` (findings, CSVs and the script)
 
 ## Honest limits
 
@@ -136,9 +136,9 @@ decisions about a real patient.
 
 | Looking for | Go to |
 |---|---|
-| Every experiment, current and old | `experiments/README.md` |
-| Old and superseded experiments | `experiments/old/README.md` |
-| The hybrid split three ways | `experiments/current/hybrid_pipeline/README.md` |
-| The 0.5 against 0.7 threshold test | `experiments/current/threshold_validation/findings.md` |
+| Every experiment, current and old | `research/README.md` |
+| Old and superseded experiments | `research/README.md` |
+| The hybrid split three ways | `research/08_final_test_bangladesh/routes/README.md` |
+| The 0.5 against 0.7 threshold test | `research/07_threshold_test/findings.md` |
 | Summary CSVs made for other people | `reports/` |
 | How to run the thing | `docs/USAGE.md` |

@@ -1,7 +1,7 @@
 """Step 1 only: read-only original-data audit, no splits or model inference.
 
 python -m training.audit_original_pool
-Writes audit artifacts under outputs/new_distribution_audit only.
+Writes audit artifacts under research/02_finding_the_cause/original_pool_audit only.
 64-bit DCT pHash, Hamming radius <=6; candidate near-duplicates are not proof
 of identity and are never deleted by this audit.
 """
@@ -20,7 +20,7 @@ from scipy.fft import dctn
 
 ROOT = Path(__file__).resolve().parent.parent
 ORIGINAL = ROOT.parent / "Chest_X-ray"
-OUT = ROOT / "outputs/new_distribution_audit"
+OUT = ROOT / "research/02_finding_the_cause/original_pool_audit"
 SPLITS = ("Training", "Validation", "Testing")
 IMAGE_TYPES = {".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff", ".webp", ".gif", ".dcm"}
 PHASH_RADIUS = 6

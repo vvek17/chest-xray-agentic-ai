@@ -24,14 +24,17 @@ from scipy.special import expit
 import torch
 from torch import nn
 
-from results.hybrid_evaluation.controller import LABELS, calibrate, decisions
+from backend.research_code import hybrid_controller
 from training import train_medgemma
 
+_controller = hybrid_controller()
+LABELS, calibrate, decisions = _controller.LABELS, _controller.calibrate, _controller.decisions
+
 ROOT = Path(__file__).resolve().parents[1]
-EVALUATION = ROOT / "results" / "hybrid_evaluation"
+EVALUATION = ROOT / "research" / "05_hybrid_model"
 CHECKPOINTS = {
-    "MedSigLIP": ROOT / "results/multisource_corrected/multisource_probe.pth",
-    "MedGemma": ROOT / "results/medgemma_multisource_15_35_60/linear_probe.pt",
+    "MedSigLIP": ROOT / "research/03_medsiglip_model/multisource_probe.pth",
+    "MedGemma": ROOT / "research/04_medgemma_model/linear_probe.pt",
 }
 MODELS = tuple(CHECKPOINTS)
 ANALYSIS_PROMPT = (

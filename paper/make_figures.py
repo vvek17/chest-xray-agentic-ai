@@ -69,7 +69,7 @@ def nih_external():
 
 
 def bangladesh():
-    rows = list(csv.DictReader(open(ROOT / "results/hybrid_rule_update/bangladesh_new_rule.csv")))
+    rows = list(csv.DictReader(open(ROOT / "research/08_final_test_bangladesh/final_rules/bangladesh_new_rule.csv")))
     truths = ["Normal", "Pneumonia"]
     cols = ["Normal", "Pneumonia", "Uncertain"]
     counts = Counter((r["truth"], r["new_decision"]) for r in rows)
@@ -93,9 +93,9 @@ def bangladesh():
 
 
 def learning_curves():
-    sig = [r for r in csv.DictReader(open(ROOT / "results/multisource_corrected/training_history.csv"))
+    sig = [r for r in csv.DictReader(open(ROOT / "research/03_medsiglip_model/training_history.csv"))
            if r["probe"] == "multisource"]
-    gem = list(csv.DictReader(open(ROOT / "results/medgemma_multisource_15_35_60/epoch_history.csv")))
+    gem = list(csv.DictReader(open(ROOT / "research/04_medgemma_model/epoch_history.csv")))
     fig, (a, b) = plt.subplots(1, 2, figsize=(3.5, 1.95), dpi=300)
     xs = [int(r["round"]) for r in sig]
     tr = [float(r["train_loss"]) for r in sig]

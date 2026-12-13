@@ -38,7 +38,7 @@ def verify(dataset=OUTPUT):
         assert row["sha256"] == representative["sha256"]
         assert row["group_id"] == representative["group_id"]
     # Validate the cached grouping inputs and reconstruct all transitive groups.
-    audit = Path(__file__).resolve().parent.parent / "outputs/new_distribution_audit"
+    audit = Path(__file__).resolve().parent.parent / "research/02_finding_the_cause/original_pool_audit"
     for name, expected in summary["audit_input_sha256"].items():
         assert sha256(audit / name) == expected, f"Audit input changed: {name}"
     groups, expected_removed = build_groups(originals, read_csv(audit / "duplicate_groups.csv"))

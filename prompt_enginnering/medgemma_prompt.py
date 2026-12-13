@@ -45,8 +45,8 @@ PROMPTS = {
 }
 LABEL_FIELD = "\nLabel:"
 MAX_FINDINGS_TOKENS = 48
-OUTPUT = baseline.ROOT / "results" / "medgemma_prompt"
-SPLIT_FILE = baseline.ROOT / "results" / "medgemma" / "dataset_splits.csv"
+OUTPUT = baseline.ROOT / "outputs" / "medgemma_prompt"
+SPLIT_FILE = baseline.ROOT / "research" / "01_old_experiment" / "medgemma_first_head" / "dataset_splits.csv"
 
 
 def load_split_file():

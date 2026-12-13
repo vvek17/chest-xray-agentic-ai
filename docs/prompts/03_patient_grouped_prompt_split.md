@@ -1,6 +1,6 @@
 # Prompt 3: A leakage-free, source-tagged split for prompt evaluation
 
-Why this prompt exists: the current prompt split in `outputs/prompt_split/` is
+Why this prompt exists: the current prompt split in `research/01_old_experiment/prompt_split/` is
 random per image. The same patient appears in several splits (253 of 335
 pneumonia patients in `train.csv` also appear in `test.csv`). The gold standard
 (CLAIM 2024, item "partition level") asks for splits at the patient level, not
@@ -44,7 +44,7 @@ Step 4 - write outputs/prompt_split_grouped/report.md with:
   - images and patients per split and per class
   - images and patients per source per split and per class
   - the patient overlap between every pair of splits (must be 0)
-  - the same overlap numbers for the old outputs/prompt_split/*.csv, as the
+  - the same overlap numbers for the old research/01_old_experiment/prompt_split/*.csv, as the
     before/after comparison
   - a short plain-English warning that Pneumonia comes from one source only,
     so a per-source reading of any result is required
