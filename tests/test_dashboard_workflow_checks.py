@@ -1,6 +1,5 @@
 """Verify that the new audit measures the actual dashboard, not old prompts."""
 
-from pathlib import Path
 from unittest.mock import Mock
 
 from PIL import Image

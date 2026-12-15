@@ -51,7 +51,7 @@ div[data-testid="stTabs"] [role="tab"] { min-height: 2.85rem; }
 div[data-testid="stTabs"] [role="tab"] p { font-weight: 650; }
 [data-testid="stVerticalBlockBorderWrapper"],
 .st-key-upload_card, .st-key-analysis_controls, .st-key-empty_state,
-.st-key-model_medsiglip, .st-key-model_medgemma, .st-key-workflow_card, .st-key-image_preview {
+.st-key-model_medsiglip, .st-key-model_medgemma, .st-key-image_preview {
     background: #fff;
     border-color: var(--studio-line);
     border-radius: 17px;
@@ -77,45 +77,6 @@ div[data-testid="stTabs"] [role="tab"] p { font-weight: 650; }
 }
 .st-key-empty_state { min-height: 8rem; }
 .st-key-empty_state p { color: var(--studio-muted); }
-.final-card {
-    border: 1px solid #a9d4cc;
-    border-left: 5px solid #2b7f72;
-    border-radius: 16px;
-    background: #eaf7f3;
-    padding: 1.15rem 1.3rem;
-}
-.final-card.review { border-color: #e6ca91; border-left-color: #b17727; background: #fff8e9; }
-.final-kicker { color: var(--studio-muted); font-size: .92rem; font-weight: 650; }
-.final-value {
-    color: var(--studio-ink);
-    font-size: clamp(1.7rem, 3.8vw, 2.55rem);
-    font-weight: 750;
-    letter-spacing: -.035em;
-    line-height: 1.13;
-    margin: .2rem 0 .65rem;
-}
-.final-badge {
-    background: #d6eee6;
-    border-radius: 999px;
-    color: #185f56;
-    display: inline-block;
-    font-size: .82rem;
-    font-weight: 700;
-    padding: .24rem .65rem;
-}
-.review .final-badge { background: #f8e6ba; color: #744d15; }
-.final-card p { margin: .65rem 0 0; max-width: 65ch; }
-.workflow-step {
-    align-items: center;
-    border-top: 1px solid #edf1f4;
-    display: flex;
-    justify-content: space-between;
-    gap: .9rem;
-    padding: .42rem 0;
-}
-.workflow-state { color: var(--studio-muted); font-size: .8rem; white-space: nowrap; }
-.workflow-state.done, .workflow-state.reused { color: #206457; font-weight: 650; }
-.workflow-state.failed { color: #982f2f; font-weight: 650; }
 [data-testid="stMetricValue"] { font-size: clamp(1.12rem, 2.2vw, 1.65rem); }
 [data-testid="stMetricValue"] > div { white-space: normal; }
 @media (max-width: 680px) {

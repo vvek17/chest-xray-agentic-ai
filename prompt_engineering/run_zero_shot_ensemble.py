@@ -15,7 +15,6 @@ import random
 import re
 from pathlib import Path
 
-import torch
 from PIL import Image
 from sklearn.metrics import accuracy_score, confusion_matrix, precision_recall_fscore_support
 

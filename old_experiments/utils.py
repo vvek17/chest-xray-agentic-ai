@@ -33,7 +33,6 @@ def load_model(model, path, device):
     model.to(device)
     model.eval()
     #Line 3: model.eval() switches the model to exam mode.    
-    #return model
     #During training, some parts of the model act a little randomly, to help it learn.
     #In exam mode, they stop, so the answers are stable.
     return model 

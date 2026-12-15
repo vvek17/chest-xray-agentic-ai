@@ -159,7 +159,6 @@ def use_probe(probe_info, numbers):
         scaled = (numbers - probe_info["mean"]) / probe_info["std"]
         probabilities = torch.sigmoid(probe_info["probe"](scaled))[0]
         # The old way (softmax): the scores were forced to add up to 1.
-        # probabilities = torch.softmax(probe_info["probe"](scaled), dim=1)[0]
     result = {}
     for i, name in enumerate(probe_info["classes"]):
         result[name] = probabilities[i].item()

@@ -21,7 +21,6 @@ from time import perf_counter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from PIL import Image
 from backend import config
 from backend.clean_image import clean_xray
 from backend.medgemma import ask_medgemma, load_medgemma, read_answer
@@ -32,7 +31,6 @@ from prompt_engineering.prompts import PROMPTS
 
 PROMPT_NAMES = ("2c_v1", "2c_fs1", "label_only", "with_score", "double_check")
 BINARY_CLASSES = ["Normal", "Pneumonia"]
-PROMPT_LABELS = dict(zip(PROMPT_NAMES, ("No hint", "No hint + 2 examples", "Hint only", "Hint + score", "Double-check")))
 SCORE_KEYS = {"Normal": "normal", "Pneumonia": "pneumonia"}
 
 
@@ -118,10 +116,6 @@ def protocol(phase, per_class, seed, image_dir=None):
                             "Pneumonia source and age are confounded with class.",
                             "Source/pretraining overlap is unverified.",
                             "Offline generations are not current-dashboard evaluations."]}
-
-
-def choose_images(folder, seed):
-    return [Path(case["path"]) for case in sample_cases(pool(folder), 5, seed)]
 
 
 def binary_hint(scores):

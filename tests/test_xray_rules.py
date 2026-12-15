@@ -6,7 +6,6 @@ Run from the chest-xray-pneumonia folder:
 """
 
 import io
-from pathlib import Path
 
 import pytest
 

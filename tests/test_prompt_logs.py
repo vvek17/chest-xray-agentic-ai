@@ -121,8 +121,6 @@ def test_protocol_changes_cannot_overwrite_results(cohort, tmp_path):
 def test_agent_upload_change_removes_old_answer(tmp_path, monkeypatch):
     from frontend import agent_review
     from streamlit.testing.v1 import AppTest
-    from backend import conditional_review as review
-    import io
 
     calls = []
     def classify(original, *args):
@@ -147,7 +145,6 @@ def test_agent_upload_change_removes_old_answer(tmp_path, monkeypatch):
 
 
 def test_standalone_prompt_change_invalidates_only_affected_model():
-    import streamlit as st
     from frontend.app import update_prompt_inputs
     case = {"models": {"MedSigLIP": {"label": "Normal"}, "MedGemma": {"label": "Normal"}}}
     update_prompt_inputs(case, "first", "shared")
