@@ -4,7 +4,7 @@ import pytest
 
 from backend.zero_shot_ensemble import parse_label
 from backend import zero_shot_ensemble
-from prompt_engineering.run_zero_shot_ensemble import evaluate_rows
+from prompt_experiments.run_zero_shot_ensemble import evaluate_rows
 
 
 @pytest.mark.parametrize("answer, expected", [

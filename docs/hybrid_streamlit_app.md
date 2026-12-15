@@ -58,7 +58,7 @@ chest-xray-pneumonia/
     app.py
     evaluation.py
     style.css
-  prompt_engineering/
+  prompt_experiments/
     prompts.py
   backend/                  # existing inference helpers, reused
   outputs/
@@ -118,7 +118,7 @@ How to run, from chest-xray-pneumonia:
     streamlit run frontend/app.py --server.port 8502
 
 No inference function needs replacing. To choose a default, set CURRENT_VERSION
-in prompt_engineering/prompts.py to one of the five keys in PROMPT_LABELS. The evaluation folder is
+in prompt_experiments/prompts.py to one of the five keys in PROMPT_LABELS. The evaluation folder is
 RESULTS_DIR in frontend/evaluation.py. Styling is in frontend/style.css.
 """
 
@@ -142,8 +142,8 @@ from backend.clean_image import clean_xray
 from backend.medgemma import ask_medgemma, load_medgemma, read_answer
 from backend.predict import PROBE_4_CLASSES, load_classifier, predict
 from frontend.evaluation import show_evaluation
-from prompt_engineering.prompts import CURRENT_VERSION, PROMPTS
-from prompt_engineering.photos import get_examples
+from prompt_experiments.prompts import CURRENT_VERSION, PROMPTS
+from prompt_experiments.photos import get_examples
 
 # Change these plain labels here; the prompt keys stay linked to prompts.py.
 PROMPT_LABELS = {
@@ -745,7 +745,7 @@ Open http://localhost:8502. Models load only when Analyze X-ray is clicked.
 ## Lines you may change yourself
 
 - No inference function needs replacing.
-- `prompt_engineering/prompts.py:11`: CURRENT_VERSION chooses the default. Valid app keys are with_score, label_only, double_check, 2c_v1, and 2c_fs1. Current default is 2c_fs1.
+- `prompt_experiments/prompts.py:11`: CURRENT_VERSION chooses the default. Valid app keys are with_score, label_only, double_check, 2c_v1, and 2c_fs1. Current default is 2c_fs1.
 - `frontend/app.py:35`: PROMPT_LABELS contains the only prompt key-to-display-label mapping. Evaluation receives that same dictionary.
 - `frontend/evaluation.py:16`: RESULTS_DIR selects the saved-results directory. It defaults to outputs/hybrid_siglip_medgemma/. The older staged evaluator uses another folder; it is never silently substituted.
 - `frontend/style.css`: colors, rounded cards, score bars, and theme-aware spacing.

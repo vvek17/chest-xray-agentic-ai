@@ -34,5 +34,5 @@ frozen features was both steadier and far cheaper: it trains in well under a sec
 checkpoint is about 25 KB. The current heads are in `research/03_medsiglip_model/` and
 `research/04_medgemma_model/`.
 
-The code that produced these files is still in `prompt_engineering/` at the top of the repo.
+The code that produced these files is still in `prompt_experiments/` at the top of the repo.
 It was left there because Python imports it by that path.

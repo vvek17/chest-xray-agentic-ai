@@ -60,22 +60,21 @@ def predict(classifier, image):
       clean (gray + empty borders cut) -> MedSigLIP's processor (448 x 448, normalize)
       -> same length -> same scale (training mean and std) -> probe
     """
-    # 0. Clean the photo first, so it looks like the training photos
+    # Clean the photo first, so it looks like the training photos
     image = clean_xray(image)
 
     with torch.no_grad():
-        # 1. MedSigLIP turns the X-ray into 1152 numbers
         inputs = classifier["processor"](images=[image], return_tensors="pt")
         inputs = inputs.to(config.DEVICE, classifier["number_type"])
         numbers = classifier["model"].get_image_features(**inputs).pooler_output.float().cpu()
 
-        # 2. The same steps as in training: same length, then same scale
+        # The same steps as in training: same length, then same scale
         numbers = torch.nn.functional.normalize(numbers, dim=1)
         numbers = (numbers - classifier["mean"]) / classifier["std"]
 
-        # 3. The probe gives a score per disease. Sigmoid turns EACH score into its own
-        #    number between 0 and 1. They do NOT add up to 1, so all of them can be low
-        #    at the same time: that is the model saying "I do not know".
+        # The probe gives a score per disease. Sigmoid turns EACH score into its own
+        # number between 0 and 1. They do NOT add up to 1, so all of them can be low
+        # at the same time: that is the model saying "I do not know".
         scores = classifier["probe"](numbers)
         if classifier.get("activation", "sigmoid") == "softmax":
             confidences = torch.softmax(scores, dim=1)[0]

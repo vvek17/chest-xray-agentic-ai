@@ -1,6 +1,6 @@
 """Reproducible pretrained MedGemma evaluation; no weight updates.
 
-Run: python -m prompt_engineering.evaluate_medgemma
+Run: python -m prompt_experiments.evaluate_medgemma
 Uses the existing frozen 2c_fs1 prompt and original split manifests.
 """
 import csv
@@ -16,8 +16,8 @@ from sklearn.metrics import classification_report, confusion_matrix, accuracy_sc
 
 from backend import config
 from backend.medgemma import ask_medgemma, load_medgemma, read_answer, MEDGEMMA_NAME
-from prompt_engineering.photos import get_examples, load_split, LOG_DIR
-from prompt_engineering.prompts import PROMPTS
+from prompt_experiments.photos import get_examples, load_split, LOG_DIR
+from prompt_experiments.prompts import PROMPTS
 
 CLASSES = ['Normal', 'Pneumonia']
 SIZES = {'train': 20, 'val': 40, 'test': 70}

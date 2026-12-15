@@ -1,11 +1,11 @@
 """Evaluate a frozen four-class probe hint followed by frozen MedGemma.
 
 How to run (from chest-xray-pneumonia):
-    python -m prompt_engineering.evaluate_hybrid --stage prepare
-    python -m prompt_engineering.evaluate_hybrid --stage dev
-    python -m prompt_engineering.evaluate_hybrid --stage val
-    python -m prompt_engineering.evaluate_hybrid --stage freeze
-    python -m prompt_engineering.evaluate_hybrid --stage test
+    python -m prompt_experiments.evaluate_hybrid --stage prepare
+    python -m prompt_experiments.evaluate_hybrid --stage dev
+    python -m prompt_experiments.evaluate_hybrid --stage val
+    python -m prompt_experiments.evaluate_hybrid --stage freeze
+    python -m prompt_experiments.evaluate_hybrid --stage test
 
 No inference runs during prepare. Test inference requires a frozen configuration.
 No function needs manual replacement: get_hint uses backend.predict.predict.
@@ -30,9 +30,9 @@ from backend import config
 from backend.clean_image import clean_xray
 from backend.medgemma import MEDGEMMA_NAME, ask_medgemma, load_medgemma, read_answer
 from backend.predict import MEDSIGLIP_NAME, PROBE_4_CLASSES, load_classifier, predict
-from prompt_engineering.evaluate_medgemma import metrics
-from prompt_engineering.photos import LOG_DIR, get_examples, load_split
-from prompt_engineering.prompts import PROMPTS
+from prompt_experiments.evaluate_medgemma import metrics
+from prompt_experiments.photos import LOG_DIR, get_examples, load_split
+from prompt_experiments.prompts import PROMPTS
 
 CLASSES = ["Normal", "Pneumonia"]
 SIZES = {"dev": 20, "val": 40, "test": 70}
@@ -169,8 +169,8 @@ def experiment_spec():
     prompt_settings = {}
     for version in PROMPT_VERSIONS:
         prompt_settings[version] = PROMPTS[version]
-    source_names = ["prompt_engineering/evaluate_hybrid.py", "prompt_engineering/photos.py",
-                    "prompt_engineering/evaluate_medgemma.py", "backend/predict.py",
+    source_names = ["prompt_experiments/evaluate_hybrid.py", "prompt_experiments/photos.py",
+                    "prompt_experiments/evaluate_medgemma.py", "backend/predict.py",
                     "backend/medgemma.py", "backend/clean_image.py", "backend/config.py"]
     source_hashes = {}
     for name in source_names:

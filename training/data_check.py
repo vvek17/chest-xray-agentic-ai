@@ -33,9 +33,6 @@ from backend import config
 IMAGE_TYPES = [".png", ".jpg", ".jpeg"]
 
 
-# ============================================================
-# STEP 1: Find all images in the 3 original folders
-# ============================================================
 def list_images():
     """Return a list of (split, path, disease) for every image."""
     images = []
@@ -48,16 +45,11 @@ def list_images():
     return images
 
 
-# ============================================================
-# STEP 2: Remove empty and broken images
-# ============================================================
 def is_good_image(path):
     """Return True if the file has data and opens as an image."""
-    # Empty file? (0 bytes = no picture inside)
     if path.stat().st_size == 0:
         return False
 
-    # Does it open as an image?
     try:
         with Image.open(path) as img:
             img.verify()  # checks that the file is not damaged
@@ -78,9 +70,6 @@ def remove_bad_images(images):
     return good, bad
 
 
-# ============================================================
-# STEP 3: Remove duplicate images
-# ============================================================
 def fingerprint(path):
     """Same picture -> same fingerprint. Used to find duplicates."""
     file_bytes = path.read_bytes()
@@ -121,9 +110,6 @@ def remove_duplicates(images):
     return keep, removed
 
 
-# ============================================================
-# STEP 4: Copy the good images to data/processed/
-# ============================================================
 def copy_images(images):
     """Copy every image to data/processed/<split>/<disease>/."""
     # Delete the old clean copy first, so we start fresh
@@ -139,9 +125,6 @@ def copy_images(images):
         shutil.copy2(path, new_folder / path.name)
 
 
-# ============================================================
-# STEP 5: Count the images and save a report
-# ============================================================
 def count_images(images):
     """Count images for each split and disease."""
     counts = {}
@@ -178,7 +161,6 @@ def write_report(counts, bad, duplicates):
     print()
     print(report)
 
-    # Save the report and the list of removed files
     config.LOGS_DIR.mkdir(parents=True, exist_ok=True)
     (config.LOGS_DIR / "data_report.txt").write_text(report + "\n")
 
@@ -194,9 +176,6 @@ def write_report(counts, bad, duplicates):
     print(f"Saved: {config.LOGS_DIR / 'removed_files.txt'}")
 
 
-# ============================================================
-# Run every step, one after the other
-# ============================================================
 def run_all():
     print("Step 1: finding images ...")
     images = list_images()

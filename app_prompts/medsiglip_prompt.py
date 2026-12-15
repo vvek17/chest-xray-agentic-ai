@@ -1,7 +1,7 @@
 """Classify one chest X-ray with MedSigLIP and four short prompts.
 
 From the project folder:
-    python -m prompt_enginnering.medsiglip_prompt /path/to/xray.png
+    python -m app_prompts.medsiglip_prompt /path/to/xray.png
 """
 
 import argparse

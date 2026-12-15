@@ -52,9 +52,7 @@ MESSAGE_INVALID_FILE = ("This file could not be opened as an image, so it was no
 DISCLAIMER = "Research prototype: this is not a medical diagnosis."
 
 
-# ============================================================
 # The decision (no model inside, so it is easy to test)
-# ============================================================
 def decide(xray_score, four, two):
     """
     xray_score: similarity to the training X-rays (0 to 1)
@@ -96,9 +94,7 @@ def decide(xray_score, four, two):
             "xray_score": xray_score, "out_of_scope_score": out_of_scope_score}
 
 
-# ============================================================
 # Loading the models
-# ============================================================
 def make_averages():
     """The average numbers of the training X-rays, one per class (made once and saved)."""
     saved = torch.load(config.FEATURES_DIR / "medsiglip-448_Training.pt")
@@ -135,9 +131,7 @@ def load_checker():
     }
 
 
-# ============================================================
 # From a photo to a result
-# ============================================================
 def photo_to_numbers(checker, image):
     """Clean the photo (in memory), then MedSigLIP turns it into 1152 numbers (same length)."""
     image = clean_xray(image)
@@ -189,7 +183,6 @@ def analyze_upload(checker, uploaded_file):
 
     cleaned = clean_xray(original)
     return check_xray(checker, cleaned), cleaned
-
 
 
 if __name__ == "__main__":

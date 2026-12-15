@@ -39,7 +39,7 @@ The training code is shared, so it lives outside this folder:
 - [training/train_probe.py](../../training/train_probe.py) trains the four-class probes, k-NN, logistic regression and zero-shot matching.
 - [training/train_2class_probe.py](../../training/train_2class_probe.py) and [training/train_combined_probe.py](../../training/train_combined_probe.py) train the binary and combined probes.
 - [training/train_medgemma.py](../../training/train_medgemma.py) trains the first MedGemma head.
-- [prompt_engineering/](../../prompt_engineering/) holds the prompt, few-shot and ensemble scripts.
+- [prompt_experiments/](../../prompt_experiments/) holds the prompt, few-shot and ensemble scripts.
 - [training/score_frozen_nih.py](../../training/score_frozen_nih.py) and the related frozen-threshold scripts produced `medsiglip_probes/evaluations/frozen_nih_threshold/`.
 - The checkpoints in [models/](../../models/) are these initial probes. The app's legacy upload check still uses them.
 

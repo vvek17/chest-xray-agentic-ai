@@ -140,5 +140,4 @@ decisions about a real patient.
 | Old and superseded experiments | `research/README.md` |
 | The hybrid split three ways | `research/08_final_test_bangladesh/routes/README.md` |
 | The 0.5 against 0.7 threshold test | `research/07_threshold_test/findings.md` |
-| Summary CSVs made for other people | `reports/` |
 | How to run the thing | `docs/USAGE.md` |

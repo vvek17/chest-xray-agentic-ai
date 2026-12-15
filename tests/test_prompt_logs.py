@@ -7,7 +7,7 @@ from unittest.mock import Mock
 from PIL import Image
 import pytest
 
-from prompt_engineering import run_prompt_logs as logs
+from prompt_experiments import run_prompt_logs as logs
 
 
 @pytest.fixture

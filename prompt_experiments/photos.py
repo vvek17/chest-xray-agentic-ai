@@ -132,4 +132,4 @@ def save_log(results, version, classes, part):
 
 if __name__ == "__main__":
     print("This file is only a helper. It is not meant to be run.")
-    print("Run prompt_engineering/run_prompts.py instead.")
+    print("Run prompt_experiments/run_prompts.py instead.")

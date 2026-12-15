@@ -33,7 +33,7 @@ Some code is used by several experiments and by the app, so it stays in its own 
 | [backend/](../backend/) | The deployed system: image cleaning, both heads, the decision rules |
 | [frontend/](../frontend/) | The Streamlit app |
 | [training/](../training/) | Training, data audit and NIH split scripts shared by several experiments |
-| [prompt_engineering/](../prompt_engineering/) | The MedGemma prompt experiments of the initial evaluation |
+| [prompt_experiments/](../prompt_experiments/) | The MedGemma prompt experiments of the initial evaluation |
 | [tests/](../tests/) | Automatic tests |
 
 Folders whose names start with a number cannot be imported by Python. The app therefore loads `05_hybrid_model/controller.py` by its path, through [backend/research_code.py](../backend/research_code.py).

@@ -5,7 +5,7 @@ How to use:
   1. Write a new version below (v2, v3, ...). Never delete old versions:
      they are the record of your prompt engineering.
   2. Set CURRENT_VERSION to the version you want to try.
-  3. Run prompt_engineering/run_prompts.py.
+  3. Run prompt_experiments/run_prompts.py.
 """
 
 CURRENT_VERSION = "2c_fs1"

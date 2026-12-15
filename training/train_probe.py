@@ -44,7 +44,6 @@ def list_images(folder):
     """Return a list of (path, label number) for one split folder."""
     images = []
     for label, disease in enumerate(config.CLASS_NAMES):
-        # Map each disease to its numerical label.
         for path in sorted((folder / disease).iterdir()):
             if path.suffix.lower() in IMAGE_TYPES:
                 images.append((path, label))
@@ -96,9 +95,6 @@ def get_embeddings(split, processor, model):
     return embeddings, labels
 
 
-# ============================================================
-# STEP 3: Print the results
-# ============================================================
 def print_results(title, true_labels, predicted_labels):
     """Print the accuracy for each disease and the confusion matrix."""
     n = config.NUM_CLASSES
@@ -136,13 +132,9 @@ def print_results(title, true_labels, predicted_labels):
         print(row)
 
 
-# ============================================================
-# STEP 2c: Linear probe trained with epochs (like train.py)
 # Only this small layer learns. The big model stays frozen.
-# ============================================================
 def train_probe_with_epochs(train_X, train_y, val_X, val_y, activation="sigmoid"):
     """Train a linear layer for EPOCHS epochs and keep the best epoch on Validation."""
-    # From numpy to PyTorch
     train_X = torch.tensor(train_X, dtype=torch.float32)
     train_y = torch.tensor(train_y, dtype=torch.long)
     val_X = torch.tensor(val_X, dtype=torch.float32)
@@ -172,18 +164,16 @@ def train_probe_with_epochs(train_X, train_y, val_X, val_y, activation="sigmoid"
     print()
     print(f"Linear probe with epochs: training for {config.EPOCHS} epochs")
     for epoch in range(config.EPOCHS):
-        # ---- Learn: go through all Training numbers in a new random order ----
         probe.train()
         order = torch.randperm(len(train_X))
         for start in range(0, len(order), 64):           # batches of 64
             batch = order[start:start + 64]
-            optimizer.zero_grad()                         # 1. forget the old fixes
-            guesses = probe(train_X[batch])               # 2. the probe guesses
-            loss = loss_function(guesses, targets[batch])  # 3. how wrong?
-            loss.backward()                               # 4. find how to fix it
-            optimizer.step()                              # 5. fix it a little
+            optimizer.zero_grad()
+            guesses = probe(train_X[batch])
+            loss = loss_function(guesses, targets[batch])
+            loss.backward()
+            optimizer.step()
 
-        # ---- Check on Validation ----
         # The highest score still wins, exactly as before: sigmoid does not change the
         # order of the scores, so the accuracy can be compared with the old runs.
         probe.eval()
@@ -203,7 +193,6 @@ def train_probe_with_epochs(train_X, train_y, val_X, val_y, activation="sigmoid"
         else:
             print()
 
-    # Go back to the best epoch
     probe.load_state_dict(best_weights)
     print(f"  Best epoch: {best_epoch} ({best_accuracy:.2%})")
 
@@ -228,9 +217,6 @@ def probe_predict(probe, mean, std, X):
         return probe(X).argmax(dim=1).numpy()
 
 
-# ============================================================
-# STEP 2d: Zero-shot (MedSigLIP only) - no training at all
-# ============================================================
 def zero_shot_predict(processor, model, image_X):
     """Compare each X-ray with one sentence per disease, and pick the closest sentence."""
     sentences = []
@@ -248,7 +234,6 @@ def zero_shot_predict(processor, model, image_X):
         text_X = model.get_text_features(**text_inputs).pooler_output.float().cpu()
     text_X = torch.nn.functional.normalize(text_X, dim=1)
 
-    # How similar is each X-ray to each sentence? (higher = more similar)
     image_X = torch.tensor(image_X, dtype=torch.float32)     # already normalized in main()
     similarity = image_X @ text_X.T                          # one row per X-ray, one column per disease
     return similarity.argmax(dim=1).numpy()                  # the most similar sentence wins
@@ -262,16 +247,12 @@ def accuracy(true_labels, predicted_labels):
     return correct / len(true_labels)
 
 
-# ============================================================
-# Run everything
-# ============================================================
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--activation", choices=("sigmoid", "softmax"), default="sigmoid")
     activation = parser.parse_args().activation
     torch.manual_seed(config.SEED)
 
-    # ---- Step 1: embeddings for the 3 parts ----
     processor, model = load_medsiglip()
     train_X, train_y = get_embeddings("Training", processor, model)
     val_X, val_y = get_embeddings("Validation", processor, model)
@@ -286,7 +267,6 @@ def main():
     val_y = val_y.numpy()
     test_y = test_y.numpy()
 
-    # ---- Step 2a: k-NN ----
     # Try a few values of k on Validation, and keep the best one.
     print()
     print("k-NN: choosing k on the Validation X-rays")
@@ -306,7 +286,6 @@ def main():
     knn.fit(train_X, train_y)
     print_results(f"k-NN (k = {best_k}): TEST RESULTS", test_y, knn.predict(test_X))
 
-    # ---- Step 2b: Linear probe (logistic regression) ----
     scaler = StandardScaler()                      # put all 1152 numbers on the same scale
     train_scaled = scaler.fit_transform(train_X)
     val_scaled = scaler.transform(val_X)
@@ -319,12 +298,10 @@ def main():
     print(f"Linear probe: validation accuracy = {accuracy(val_y, probe.predict(val_scaled)):.2%}")
     print_results("Linear probe: TEST RESULTS", test_y, probe.predict(test_scaled))
 
-    # ---- Step 2c: Linear probe with epochs, keep the best epoch ----
     epoch_probe, mean, std = train_probe_with_epochs(train_X, train_y, val_X, val_y, activation)
     print_results("Linear probe with epochs (best epoch): TEST RESULTS",
                   test_y, probe_predict(epoch_probe, mean, std, test_X))
 
-    # ---- Step 2d: Zero-shot (only MedSigLIP understands words) ----
     print_results("Zero-shot (no training at all): TEST RESULTS",
                   test_y, zero_shot_predict(processor, model, test_X))
 

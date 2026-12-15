@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from prompt_engineering import evaluate_hybrid as hybrid
-from prompt_engineering.photos import get_examples
+from prompt_experiments import evaluate_hybrid as hybrid
+from prompt_experiments.photos import get_examples
 
 
 # A raw prediction is valid only when it is exactly one permitted label.

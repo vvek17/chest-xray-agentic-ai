@@ -1,7 +1,7 @@
 """
 MedGemma: load it, ask it about one X-ray, and read its answer.
 
-Used by: frontend/app.py and prompt_engineering/run_prompts.py
+Used by: frontend/app.py and prompt_experiments/run_prompts.py
 """
 
 import sys
@@ -102,4 +102,4 @@ def read_answer(answer, classes):
 
 if __name__ == "__main__":
     print("This file is only a helper. It is not meant to be run.")
-    print("Run prompt_engineering/run_prompts.py or the web page instead.")
+    print("Run prompt_experiments/run_prompts.py or the web page instead.")

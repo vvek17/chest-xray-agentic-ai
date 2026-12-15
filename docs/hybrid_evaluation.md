@@ -10,12 +10,12 @@ From `chest-xray-pneumonia`:
 
 ```bash
 source ../.venv/bin/activate
-python -m prompt_engineering.evaluate_hybrid --stage prepare
-python -m prompt_engineering.evaluate_hybrid --stage dev
-python -m prompt_engineering.evaluate_hybrid --stage val
-python -m prompt_engineering.evaluate_hybrid --stage freeze
-python -m prompt_engineering.evaluate_hybrid --stage test
-python -m prompt_engineering.evaluate_hybrid --stage report
+python -m prompt_experiments.evaluate_hybrid --stage prepare
+python -m prompt_experiments.evaluate_hybrid --stage dev
+python -m prompt_experiments.evaluate_hybrid --stage val
+python -m prompt_experiments.evaluate_hybrid --stage freeze
+python -m prompt_experiments.evaluate_hybrid --stage test
+python -m prompt_experiments.evaluate_hybrid --stage report
 ```
 
 Preparation hashes/selects images but never runs inference. The default stage is

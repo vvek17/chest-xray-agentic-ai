@@ -1,6 +1,6 @@
 """Run 20 development / 40 validation / 140 test photos, without weight training.
 
-python -m prompt_engineering.run_zero_shot_ensemble
+python -m prompt_experiments.run_zero_shot_ensemble
 
 Two fixed prompt candidates are evaluated on development and validation.
 Select highest validation accuracy, then development accuracy, then definition order.

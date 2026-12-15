@@ -1,7 +1,7 @@
 """Compare five unchanged prompts; separate exploration from validation.
 
-python -m prompt_engineering.run_prompt_logs --phase exploration
-python -m prompt_engineering.run_prompt_logs --phase validation
+python -m prompt_experiments.run_prompt_logs --phase exploration
+python -m prompt_experiments.run_prompt_logs --phase validation
 
 Only original Training and Validation images are eligible. Testing is never
 read. Offline mode generates answers despite a failed scope check; the gated
@@ -26,8 +26,8 @@ from backend.clean_image import clean_xray
 from backend.medgemma import ask_medgemma, load_medgemma, read_answer
 from backend.predict import predict
 from backend.xray_check import ACCEPTED, check_xray, load_checker
-from prompt_engineering.photos import IMAGE_TYPES, get_examples
-from prompt_engineering.prompts import PROMPTS
+from prompt_experiments.photos import IMAGE_TYPES, get_examples
+from prompt_experiments.prompts import PROMPTS
 
 PROMPT_NAMES = ("2c_v1", "2c_fs1", "label_only", "with_score", "double_check")
 BINARY_CLASSES = ["Normal", "Pneumonia"]

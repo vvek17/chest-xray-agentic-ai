@@ -1,7 +1,7 @@
 """Run the CURRENT Analyze X-ray workflow, not the old five-prompt experiment.
 
-python -m prompt_engineering.check_dashboard_workflow --prepare-only
-python -m prompt_engineering.check_dashboard_workflow
+python -m prompt_experiments.check_dashboard_workflow --prepare-only
+python -m prompt_experiments.check_dashboard_workflow
 
 Writes five checking files under logs/dashboard_workflow_checks. Model functions,
 policy, calibration, thresholds, and the user-review database are not changed.
