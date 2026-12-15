@@ -224,14 +224,14 @@ def run_review(original, classifiers, policy, validation, check_safety, generate
 
     # Rule 2. The labels differ, so run all three additional analysis steps below.
     # Nothing about the size of the two initial scores changes this.
-    # Step 1 of 3: how reliable each chosen class was on the saved validation set.
+    # How reliable each chosen class was on the saved validation set.
     for name, entry in entries.items():
         entry["validation_reliability"] = class_reliability(validation[name], entry["label"])
     low, high = np.percentile(np.asarray(prepared.convert("L")), [1, 99])
     contrast = float((high - low) / 255)
 
-    # Step 2 of 3: the combined score, from the same calibrated scores and the same
-    # saved validation weights as before. The weights are unchanged.
+    # The combined score uses the calibrated scores and the weights learned on the
+    # validation set (0.402 MedSigLIP, 0.598 MedGemma).
     margins = np.array([raw_margins])
     probabilities = np.array([calibrated])
     predictions, scores, audit = decisions(margins, probabilities, np.array([contrast]), policy)
@@ -278,8 +278,8 @@ def run_review(original, classifiers, policy, validation, check_safety, generate
         result["reasons"].append("Additional MedGemma analysis could not finish. Human review is still needed.")
         return result
 
-    # Step 3 of 3 is the free text above. A class is read from it only when the report
-    # states one class clearly and says nothing against it.
+    # A class is read from the free-text analysis only when the report states one
+    # class clearly and says nothing against it.
     resolution["analysis_label"] = explicit_analysis_label(text)
     resolution["analysis_conflicts"] = bool(
         valid_score and resolution["analysis_label"] not in (None, candidate)

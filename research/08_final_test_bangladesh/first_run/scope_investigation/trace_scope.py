@@ -181,7 +181,7 @@ def main():
         writer.writeheader()
         writer.writerows(rows)
     old = torch.load(predict.PROBE_4_CLASSES, map_location="cpu", weights_only=True)
-    backup = predict.PROBE_4_CLASSES.with_name(predict.PROBE_4_CLASSES.stem + "_SOFTMAX_backup.pth")
+    backup = ROOT / "research/01_old_experiment/medsiglip_first_runs/checkpoints/probe_medsiglip-448_SOFTMAX_backup.pth"
     backup_state = torch.load(backup, map_location="cpu", weights_only=True)
     same_weights_as_backup = all(torch.equal(t, backup_state["weights"][key]) for key, t in old["weights"].items())
     np.savez_compressed(

@@ -11,7 +11,7 @@ from torch import nn
 from PIL import Image
 from sklearn.metrics import roc_auc_score
 
-ROOT = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 sys.path.insert(0, ROOT)
 from backend import config
 from backend.clean_image import clean_xray
@@ -99,7 +99,7 @@ man = list(csv.DictReader(open(os.path.join(OUT, "dataset_manifest.csv"))))
 sets = {}
 orig = []
 for lab in CLASSES:
-    d = "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/" + lab
+    d = os.path.dirname(ROOT) + "/Chest_X-ray/Testing/" + lab
     for n in sorted(os.listdir(d)):
         if n.lower().endswith((".png",".jpg",".jpeg")): orig.append((os.path.join(d,n), lab))
 sets["original_internal_test"] = orig

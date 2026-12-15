@@ -20,7 +20,7 @@ from scipy.fft import dctn
 
 SHARD = sys.argv[1]
 TARGET = sys.argv[2]
-PROJECT = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
+PROJECT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 WANT_EACH, SEED = 50, 42
 
 PRESENT, FRONTAL = 3, 0

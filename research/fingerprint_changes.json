@@ -1,0 +1,169 @@
+{
+  "note": "SHA-256 of each saved result file before and after absolute machine paths were replaced with paths relative to the project root. No value other than path text changed. Where another file recorded one of these fingerprints, the record was updated to the new value.",
+  "files": {
+    "research/01_old_experiment/indiana_independent_test/predictions.csv": {
+      "before": "a66713f26b46d950913375becdbf3ccfc4d6ef11694312b463f999bdbc58dc49",
+      "after": "9a05c437b3fcc6676447fd909e348f756cb8cea6633bacf80960ed27942aa9e4"
+    },
+    "research/01_old_experiment/medgemma_covid19_archived/medgemma/dataset_splits.csv": {
+      "before": "5de8d840b6e15453150c27fe80a69177d37d88f3035d599e6d44e60ae1bf197f",
+      "after": "90b10aa6934fec2482b6fda68ecf69e4083203652b6aa69b860b6cb0f34e58b8"
+    },
+    "research/01_old_experiment/medgemma_covid19_archived/medgemma/predictions.csv": {
+      "before": "a55919e16acfb89f240109f3fa12ac2601d9ae2bee7767d88c9bcfc003d976a2",
+      "after": "bb61a83b21f3b6e8ebbeb0b2bb315022c0a6acaf1165aaf3a5e5a7a1c209a9fa"
+    },
+    "research/01_old_experiment/medgemma_covid19_archived/medgemma_prompt/selected_prompt.json": {
+      "before": "f0207c3343965455d683b912bdbc6c4d1289469bfb94810103b00a5c30347bdb",
+      "after": "1428e20dbf12f1c79e0da9b214c4b0a2df15c57169faf7a23991387b841d420c"
+    },
+    "research/01_old_experiment/medgemma_covid19_archived/medgemma_prompt/testing_protocol.json": {
+      "before": "a6ad64b04d45381e614dd34546b45c59da26391a5f9e673c1e8e98d8c61161f5",
+      "after": "f9263c6b97296ce3ae606d402091fcc30af5721bd571112c16963a9d45bb484e"
+    },
+    "research/01_old_experiment/medgemma_covid19_archived/medgemma_prompt/training_protocol.json": {
+      "before": "8be5eda242c48d609ef857575e5b40ba7625484d9b2e43f1d2b2e8a03bd1f226",
+      "after": "d482c2e4e1ef0c3ed8853b15174295dee6c43f8bfbdb212f6862a1543fa26ffb"
+    },
+    "research/01_old_experiment/medgemma_covid19_archived/medgemma_prompt/validation_explicit_evidence_rule_protocol.json": {
+      "before": "5f60fb502215bf609e8008521be42b1faceb78112611c1054b8b2c198810fbb6",
+      "after": "95e7d7a4767ac66bec3437c85c618c65c677a6216e02bb30cbf25c695fc2723d"
+    },
+    "research/01_old_experiment/medgemma_covid19_archived/medgemma_prompt/validation_feature_guided_protocol.json": {
+      "before": "393e29b9612274b61302af0fc3d9f1bdd206458a31fad65d8a51c80e0010464d",
+      "after": "8072e42b6cccb6a559ac7a82cdcc5727b39b13268716ea4cda76a251fb5529bc"
+    },
+    "research/01_old_experiment/medgemma_first_head/dataset_splits.csv": {
+      "before": "12774ad2ccb0d27b5d53d3e90798e30cfe55b9f946c7bbe85ceef4c522c78fd7",
+      "after": "b08ea62774aab793ad9d9d65a9ffd90856c58a557b6428bf5928e0976db7621b"
+    },
+    "research/01_old_experiment/medgemma_first_head/predictions.csv": {
+      "before": "acf6173647488f0ad53d228c0a78ac08acc8983bae5652fdd272b8a9d34a9890",
+      "after": "f0b90d1f6c115bbaca34641edd68857736cdb570578e0d6bf7a9d37a10b6dc4d"
+    },
+    "research/01_old_experiment/prompt_split/reserved_original_testing.json": {
+      "before": "e02c37b53a8c7a38a375397a85d83e3edcc5967a74bb407fbd25e2a70ce668e3",
+      "after": "35f64a3d599693ca83c08fca072fe8b53a5a700b0132f62c6a2b2602156059b4"
+    },
+    "research/02_finding_the_cause/first_rebuild_with_leak/cohort_selection.csv": {
+      "before": "6793b02386e134f6d30046448ae567a07906c450ca0765fca190239fad782ea8",
+      "after": "d67ed72bdb306aba6d6e56a216e953240c96f09da02ceccf5102dd9b585cbabc"
+    },
+    "research/02_finding_the_cause/first_rebuild_with_leak/dataset_manifest.csv": {
+      "before": "5b1af211a550ba19d8a49f5a6fb9cc9c0ba812d50a6fdc5b4f4e1830bcd7bbdf",
+      "after": "440cf49b3a449b9e1a2e01c429e8f4bd310964135394343023c704ac317205eb"
+    },
+    "research/02_finding_the_cause/original_pool_audit/audit_summary.json": {
+      "before": "efd1ba4e82b4357c73d88bd26376295e43fdfe121668eb9d52991052352aeaa9",
+      "after": "114e6ef353c59661bed2d38be5366b804d1e45ef96685e2a7d3edd784c366c09"
+    },
+    "research/02_finding_the_cause/original_pool_audit/image_inventory.csv": {
+      "before": "930e82c65e113c7291d9663c371a1897a83f9de3fcdfc8b6576a2f3b32a10e98",
+      "after": "c1cef770dffd023c279ae6f2c23a856274aa2b4fcacb60a5b455cce8ce9639d9"
+    },
+    "research/02_finding_the_cause/pneumonia_external_investigation/cohort.csv": {
+      "before": "cbbcba621e71fb5bec340788d05d7f218f47a818a80c2bc109ff24173ee694a2",
+      "after": "baacd10a24509e27606e02a1ed11af44ca068d8f2887ab86d6a958c00fe19854"
+    },
+    "research/02_finding_the_cause/pneumonia_prediction_trace/chest_xray/measurements.json": {
+      "before": "e1ad2a4463eef049b8fa090ce84274ba9c8707bc334cdee1c343f85f040b4ee2",
+      "after": "969c42c7a5d471c56ff96249b7e36d59c40378aa3a27670b22a8dd50a89023b4"
+    },
+    "research/02_finding_the_cause/pneumonia_prediction_trace/iu_indiana/measurements.json": {
+      "before": "486c40325eab1dbe56be1eaf515b25d6d2aa852fff4abe02220ef271a4423479",
+      "after": "ee0cfce2ba745cea419490d773eb65e64757c62555f53d5ef86772299be610df"
+    },
+    "research/03_medsiglip_model/cohort_selection.csv": {
+      "before": "19d4b18e5c399f4af2edee1f1c8dc9d9073a482b3bf7ba8048f20ebfd034161a",
+      "after": "4c3c8afa7b9f608aeff6ce77f466f78526e3cc096384b67ef82f31ae749e3def"
+    },
+    "research/03_medsiglip_model/dataset_manifest.csv": {
+      "before": "5bca836aa16a911de0c80f10014c55c3f9e234e3f8c10c6577ea75ca3539811d",
+      "after": "ed02347c31a90b840e1e3de6bff54c7feb014017091b56210f5735834979574a"
+    },
+    "research/04_medgemma_model/dataset_splits.csv": {
+      "before": "eaf4f3378697712ba4231a733dd5dc2e95c3d2d4bc3b29d87147e407f7c325ab",
+      "after": "3aab48f05f4613b64462f0f6a9eff460309e2006f3c795e2086bc76ea1827f0c"
+    },
+    "research/04_medgemma_model/evaluation_metrics.json": {
+      "before": "8ece98b5de3250bac4e4f8d82c4d213237469f8a02da7011f3d9e6062e230629",
+      "after": "8fc16da43dc8c2c57267e580a7d9909794070cf7f9e20260611402d3e9a4d1e8"
+    },
+    "research/04_medgemma_model/predictions.csv": {
+      "before": "188cc981c5bf15bf62bcc13817cee8e57fc5e0b6728729a620789f23c1d139dc",
+      "after": "6b1f28ea24e76d1937e730284dc0cc0f9499a0bfe71ed9f1d42a2aead5a0dbc3"
+    },
+    "research/05_hybrid_model/dataset_splits.csv": {
+      "before": "ba874e3cc7f479ee4f06440e0779dc99a7afe2b59259d07f39f09a6bf6548f45",
+      "after": "7f402bc863d4db8210f597de5fab001a8cfb23ed8cf46c8370dace03a2ec1569"
+    },
+    "research/05_hybrid_model/independent_test_scores.csv": {
+      "before": "3ec408114b40d0b89e1c561b5d1348f4581ee1f65d6abfeb6737bfc5460a01b3",
+      "after": "4b4dcca2424fa47ae18e7e522c9cf7ffee5c534b261699d3b107a6206114304b"
+    },
+    "research/05_hybrid_model/independent_validation_scores.csv": {
+      "before": "a55c074a59a3c5d24c50552c1d4b7c8de4507eaf8a37fbf55a44aaf057f14565",
+      "after": "fce9c87a904fe2bd49f596a8ab5e2d541e7d88ae9c1fabdb1df4cc73222d8556"
+    },
+    "research/05_hybrid_model/individual_predictions.csv": {
+      "before": "7efe414b2d2860911eb43c7fc769a76becab9f269cf4a0350ac85bc3b0999ab6",
+      "after": "21cd9674db2e85c993f5b5225d1af9a02f4ac7eaabb2fd6fb8987f15e86a61b2"
+    },
+    "research/08_final_test_bangladesh/first_run/bangladesh_dataset_audit.json": {
+      "before": "2c695805b774503d249843c239e2734d977e829a0632b49d87ce0a7ba8324020",
+      "after": "460d871b104825c6e52becf7ec4d37c3f3cccd49fe0bf8d01ce1b26098a3e67b"
+    },
+    "research/08_final_test_bangladesh/first_run/bangladesh_overlap_audit.csv": {
+      "before": "aaac4123e9082f99108d17ca1645a885e8f70b1150a826676780286d84754ea3",
+      "after": "ffbd68d4754125afa70858c7f58ca6e79e371c4f2933554cb29b39b00c252e20"
+    },
+    "research/08_final_test_bangladesh/first_run/bangladesh_pipeline_results.jsonl": {
+      "before": "3946466d32fa658f80ceaaffb244bee773835e96711e2550220715a5e66fa608",
+      "after": "beb7cc3cce3b0d1f714795415af8480f34bdcee12a2080d794011a5821bd3e2c"
+    },
+    "research/08_final_test_bangladesh/first_run/bangladesh_run_identity.json": {
+      "before": "25cf5bf2c138cd2289b1d522562794dd79376e2c88413b1e6c0ea0fe5ca377d7",
+      "after": "a65b37693c549bd2acaf25675cf6e73056749d44ac0f0a8122fe20f23292b2c2"
+    },
+    "research/08_final_test_bangladesh/first_run/bangladesh_selected_manifest.csv": {
+      "before": "c21cea7be7fe6b26c916e9c4ee30fa042771ab84844462af824c05f353b2910e",
+      "after": "bc47d2837f48335fd85851395c536e8e04c1d2e18fe546ff912e69dcc4ed15a7"
+    },
+    "research/08_final_test_bangladesh/first_run/scope_investigation/provenance.json": {
+      "before": "6ed240087c3b1953a4a46632783e28ac501ede9ccfb164a0442be2e2de87681d",
+      "after": "de1abc4d0600922796ca67ee878121fbb2b0fb838a925319cbaa30897a9d764e"
+    },
+    "research/08_final_test_bangladesh/first_run/scope_investigation/scope_scores.csv": {
+      "before": "22499f64302b225b66e5b2d723bcedbc7b4162bd5bb9fe2da2632c001dedc8e3",
+      "after": "233b69e8a8c613a1531bfb3a7b6975b0ab8489cabaa69230c99a2aacd2d715fc"
+    },
+    "research/not_in_paper/normal_recognition/holdout_existing_scores.csv": {
+      "before": "91f37ecdbde87289a77053430b2a36060b404dc3bd3bcc3378e3bfd6321143ce",
+      "after": "57628061b4bd8ff506d4188dd8e81448d3562f3591c88a7f6a2a5cf06fc65fba"
+    },
+    "research/not_in_paper/normal_recognition/holdout_predictions.csv": {
+      "before": "6e7dfe067408062e1a1d909e323a8b59786acb772e0ae3a5eb89ed76bc0f72ed",
+      "after": "32193ea67953360ee7d1a1dddf4001739f71750662058a9b986f90caebb09bcd"
+    },
+    "research/not_in_paper/normal_recognition/identity.json": {
+      "before": "745d490b5b74d50479597b5aefc60a6326f918f3fd4271eb12ff4da371f5d482",
+      "after": "78a042d401b6b34e818083d4a86dee8351338f7f591a80b288770da9f2d8b746"
+    },
+    "research/not_in_paper/normal_recognition/overlap_checks.csv": {
+      "before": "36cba232752eda0b757d19b39f6ea9d7ecb05242325149df65ba482af7299b7b",
+      "after": "8d628d51e4da1b7bb9b7343f6ed9e2b4d366ddb6b53543611fd47383425abc77"
+    },
+    "research/not_in_paper/normal_recognition/selected_images.csv": {
+      "before": "ffd7a7d14e829256fdc0a1d0965692aa2223bbcf528e01110b38fabbee0a395e",
+      "after": "cba9fd358f72a6acb5589f5cd22ea81e2510422c358e0527b5d4272967a43b37"
+    },
+    "research/not_in_paper/normal_recognition/validation_existing_scores.csv": {
+      "before": "d881ea4e4f229bb5fdfc147f0a20089da2f72b22f194e701ecc78b77a7057d3d",
+      "after": "6ee91a85ff4ddfa1294a2ee52c795ab7d136f7fdd9b5640113810d9478965333"
+    },
+    "research/not_in_paper/normal_recognition/validation_publisher_crop_scores.csv": {
+      "before": "97be4eff078e8b381c01b372534f4a3cfb0513b9ba38cde33913ffccd184e75c",
+      "after": "98d50f246f9a8439435aad7c62005da55c8d97deaa5316ad46b7dece4dc0b36c"
+    }
+  }
+}

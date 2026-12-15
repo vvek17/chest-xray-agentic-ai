@@ -10,7 +10,8 @@
 # We stop as soon as we have all 1,000 images.
 # ============================================================
 
-WORK=/private/tmp/claude-501/-Users-vivek-Desktop-Alzaimer-AgenticAI/dae34e29-1563-4e84-9d99-325862a920de/scratchpad/nih_dl
+PROJECT="$(cd "$(dirname "$0")/../../../.." && pwd)"
+WORK="${TMPDIR:-/tmp}/nih_dl"   # the zips are large, so work in a temporary folder
 PICTURES=$WORK/images          # where the images we keep will go
 LIST=$WORK/needed.txt          # the names of the 1,000 images we want
 VERSION=36778e3b0e4f4b4fad31d1728d6190f3eda5b543
@@ -21,7 +22,7 @@ mkdir -p "$PICTURES"
 # Make the list of wanted file names, one per line.
 python3 -c "
 import json
-names = json.load(open('/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/results/multisource_rebuild/nih_needed_files.json'))
+names = json.load(open('$PROJECT/results/multisource_rebuild/nih_needed_files.json'))
 print('\n'.join(sorted(names)))
 " > "$LIST"
 

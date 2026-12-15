@@ -1,5 +1,5 @@
 {
-  "image_path": "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/external/IU_Indiana/Pneumonia/CXR1777_IM-0509-1001.png",
+  "image_path": "data/external/IU_Indiana/Pneumonia/CXR1777_IM-0509-1001.png",
   "image_sha256": "cfd2ac60cc0d3927bd31a6d7323b48335b4c4d3c008746252a33cb2b81476506",
   "original_file_mode": "RGB",
   "dataset_label": "Pneumonia",

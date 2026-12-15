@@ -73,7 +73,7 @@ def cohorts(seed=42):
                     if phase == "validation" and (patient in training_groups | development_groups
                             or {row["old_sha256"], row["new_sha256"]} & training_hashes):
                         continue
-                    path = Path(row["new_path"])
+                    path = (ROOT / row["new_path"]).resolve()
                     if digest(path) != row["new_sha256"]:
                         raise ValueError(f"Image hash mismatch: {path}")
                     used.add(patient)

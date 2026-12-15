@@ -22,8 +22,8 @@
 # ============================================================
 import csv, hashlib, json, os, random, re, collections
 
-PROJECT  = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
-ORIGINAL = "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray"
+PROJECT  = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
+ORIGINAL = os.path.dirname(PROJECT) + "/Chest_X-ray"
 RESULTS  = PROJECT + "/research/03_medsiglip_model"
 
 SEED, MAX_PER_PATIENT = 42, 3

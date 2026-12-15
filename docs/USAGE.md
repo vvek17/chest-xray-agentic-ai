@@ -12,7 +12,9 @@ python -m training.data_check
 ```
 
 This checks for unreadable and duplicate files and prepares `data/processed/`. The original images
-and the dataset ZIP are left untouched.
+and the dataset ZIP are left untouched. On the original pool it found no broken images and removed
+38 duplicates, leaving 10,777 training, 1,994 validation and 2,791 test images
+([report](../research/01_old_experiment/medsiglip_probes/evaluations/logs/data_report.txt)).
 
 ## Inference
 
@@ -78,6 +80,31 @@ python -m training.assert_nih_splits
 
 `assert_nih_splits` verifies the NIH manifests, class labels, image files and split independence.
 See the [distribution notes](../data/new_distribution/README.md).
+
+## Probe-hint prompt experiment
+
+`prompt_experiments/evaluate_hybrid.py` compares MedSigLIP, MedGemma zero-shot, MedGemma few-shot and
+three prompts that show MedGemma the four-class probe's hint, on 20, 40 and 70 images per class from
+the original Testing folder. It runs in stages, and `test` refuses to start until `freeze` has locked
+the choice made on validation:
+
+```sh
+python -m prompt_experiments.evaluate_hybrid --stage prepare
+python -m prompt_experiments.evaluate_hybrid --stage dev
+python -m prompt_experiments.evaluate_hybrid --stage val
+python -m prompt_experiments.evaluate_hybrid --stage freeze
+python -m prompt_experiments.evaluate_hybrid --stage test
+python -m prompt_experiments.evaluate_hybrid --stage report
+```
+
+Results go to `outputs/hybrid_original_testing_20_40_70/`. The saved run in
+`research/01_old_experiment/medgemma_prompts/` stopped before any results were recorded.
+
+## Research scripts
+
+Run every script under `research/` from the project root. Saved manifests store image paths
+relative to the project root, so a script started from another folder will not find its images.
+External datasets are expected next to the project folder, for example `../Chest_X-ray_Multisource_v2/`.
 
 ## Tests
 

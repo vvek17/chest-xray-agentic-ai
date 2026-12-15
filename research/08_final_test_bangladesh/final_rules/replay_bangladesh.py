@@ -37,9 +37,7 @@ EVAL = review.EVALUATION
 LABELS = ("Normal", "Pneumonia")
 
 
-# ============================================================
-# Step 1. Prove we are using the same policy and the same images
-# ============================================================
+# Check that the policy, weights and images are the ones the first run used.
 # The first run saved each file under the folder it had then. The folders were
 # renamed later to follow the paper, so a new path is turned back into the old
 # one before its fingerprint is compared. The files themselves did not change.
@@ -53,7 +51,7 @@ OLD_FOLDERS = {
 
 def recorded_path(path):
     """The path this file had when the first run saved its fingerprint."""
-    text = str(path)
+    text = Path(path).relative_to(PROJECT).as_posix()
     for new, old in OLD_FOLDERS.items():
         text = text.replace(new, old)
     return text
@@ -75,14 +73,11 @@ def check_inputs(rows):
     rule_file = Path(review.__file__)
     changed_rules = file_sha256(rule_file) != saved[recorded_path(rule_file)]
     for row in rows:
-        if file_sha256(Path(row["path"])) != row["sha256"]:
+        if file_sha256((PROJECT / row["path"]).resolve()) != row["sha256"]:
             raise ValueError(f"Image changed: {row['path']}")
     return changed_rules
 
 
-# ============================================================
-# Step 2. Replay one image through the updated rules
-# ============================================================
 def replay(row, policy, validation):
     """Give run_review the saved numbers and the saved text, nothing else."""
     saved = row["pipeline"]
@@ -98,7 +93,7 @@ def replay(row, policy, validation):
             raise AssertionError("The first run has no saved text for this image.")
         return saved["additional_analysis"]
 
-    with Image.open(row["path"]) as handle:
+    with Image.open((PROJECT / row["path"]).resolve()) as handle:
         original = handle.convert("RGB")
     result = review.run_review(
         original,
@@ -124,9 +119,6 @@ def replay(row, policy, validation):
     return result
 
 
-# ============================================================
-# Step 3. Count what changed
-# ============================================================
 def counts(records):
     answered = [r for r in records if r["new_status"] == "accepted"]
     correct = [r for r in answered if r["new_decision"] == r["truth"]]

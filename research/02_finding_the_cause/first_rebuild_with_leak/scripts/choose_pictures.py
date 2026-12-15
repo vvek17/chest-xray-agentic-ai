@@ -24,8 +24,8 @@
 # ============================================================
 import csv, json, os, random, re, collections
 
-PROJECT  = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
-ORIGINAL = "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray"
+PROJECT  = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+ORIGINAL = os.path.dirname(PROJECT) + "/Chest_X-ray"
 RESULTS  = PROJECT + "/results/multisource_rebuild"
 
 SEED = 42                 # same number every time, so the choice can be repeated

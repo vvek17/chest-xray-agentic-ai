@@ -16,7 +16,7 @@ The trained linear heads replaced all of it. Nothing here is loaded by the app.
 | `nih_zero_shot_ensemble_20_each/` | The NIH ensemble with 20 images per class |
 | `medgemma_20_40_70/` | An early MedGemma split, 20 train, 40 validation, 70 test per class |
 | `medgemma_fresh_20_40_70/` | A rerun of that split |
-| `hybrid_original_testing_20_40_70/` | The first hybrid test on that split |
+| `hybrid_original_testing_20_40_70/` | A planned probe-hint comparison on that split. It stopped before any results, so only the report header was saved. |
 | `new_distribution_fusion/` | Fusing MedSigLIP and MedGemma scores on the new distribution |
 | `prompt_logs/` | Saved prompts and the answers that came back |
 | `prompt_run_logs/` | Raw run logs |
@@ -25,7 +25,7 @@ The trained linear heads replaced all of it. Nothing here is loaded by the app.
 
 The `combined_model_*` files are the metrics, the full score dump and the confusion and curve
 figures for the fused model. The `prompt_test_*` and `prompt_pipeline_*` files compare the
-combined model against MedGemma alone. The `.log` files are run output.
+combined model against MedGemma alone.
 
 ## Why it was replaced
 

@@ -1,6 +1,6 @@
 {
   "stage": "STEP 1 CHECKPOINT",
-  "original_dataset": "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray",
+  "original_dataset": "../Chest_X-ray",
   "classes": [
     "Covid-19",
     "Normal",

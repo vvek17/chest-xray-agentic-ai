@@ -1,13 +1,13 @@
 """Re-generate the 29 disagreement analyses with the fixed prompt and token limit.
 
 Test only. No model is trained. Nothing in results/ is overwritten; output goes
-to the scratchpad for comparison.
+to a temporary folder for comparison.
 """
-import csv, json, sys, time
+import csv, json, sys, tempfile, time
 from pathlib import Path
 
-ROOT = Path("/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia")
-OUT = Path("/private/tmp/claude-501/-Users-vivek-Desktop-Alzaimer-AgenticAI/e621db79-8df8-45a7-bf1d-25cb82eafabd/scratchpad")
+ROOT = Path(__file__).resolve().parents[2]
+OUT = Path(tempfile.gettempdir()) / "regenerated_disagreement_analyses"
 sys.path.insert(0, str(ROOT))
 
 from PIL import Image
