@@ -1,9 +1,0 @@
-{
-  "tests": 38,
-  "failures": 0,
-  "errors": 0,
-  "skipped": 0,
-  "runtime_s": 5.391,
-  "scope": "Current dashboard routing, invalid inputs, saved UI behavior, dataset separation and audit runner parity. Test doubles are used only in regression tests.",
-  "passed": 38
-}

@@ -52,3 +52,39 @@ Workflow_Presentation
 
 # The app's local review database. The app creates this folder when it saves a review.
 app_data/
+
+# Run logs and generated reports. The scripts recreate them; results used by the paper
+# are kept under research/.
+/logs/
+/reports/
+*.log
+!research/**/*.log
+
+# Test, lint and build caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# LaTeX build files
+paper/*.aux
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz
+
+# Personal notes, backups and AI assistant files
+paper/backup/
+docs/prompts/
+ppts/codex_*
+CLAUDE.md
+.claude/
+prompt*.txt
+notes.txt
+ideas.md
+chatgpt_*
+todo*
+TODO*
+*.bak
+*~

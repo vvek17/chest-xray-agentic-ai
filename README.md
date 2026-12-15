@@ -1,132 +1,148 @@
 # Pneumonia Detection on Chest X-rays with Frozen Medical Vision-Language Models
 
-The code, data records and results behind the final paper, [paper/main.pdf](paper/main.pdf).
+This project classifies a chest X-ray as **Normal** or **Pneumonia** and, when it is not sure, refers the image to a human instead of guessing. It uses two frozen medical models from Google, MedSigLIP and MedGemma, each with one small trained layer on top, and a controller that combines their answers. The full study, including the problems we found along the way, is written up in [paper/main.pdf](paper/main.pdf).
 
-Two frozen medical vision models, each with one small trained layer on top, and a controller
-that decides whether to answer or ask a human. It answers one question, **Normal or
-Pneumonia**, and refuses anything else.
+This is a student research project. It is not a medical device and must not be used to make decisions about real patients.
 
-Not for clinical use. This is a student research project.
+## Features
 
----
+- Upload a chest X-ray in a web app and get Normal, Pneumonia, or "needs human review"
+- Two independent models: if they agree, the answer is returned straight away
+- When they disagree, the case is checked against calibrated scores and a short written analysis from MedGemma before anything is returned
+- Rejects images that are not chest X-rays, broken files and very low-contrast images
+- Command-line prediction for a single image
+- Saved evaluation results, viewable in the app without loading any model
+- Every experiment from the paper, with its scripts, outputs and a README, in [research/](research/)
 
-## I just want to run it
+## Project structure
 
-Three steps. You need Python 3.12 and about 8 GB of free disk for the model weights.
+```
+chest-xray-pneumonia/
+├── frontend/             Streamlit web app (app.py is the entry point)
+├── backend/              Image cleaning, model loading, upload checks and the hybrid decision
+├── app_prompts/          Prompt code the app uses to question a model about one X-ray
+├── prompt_experiments/   Scripts that test many prompts on many X-rays and compare them
+├── training/             Training, data preparation and evaluation scripts
+├── research/             One folder per paper section: scripts, saved results and a README
+├── models/               Initial probe checkpoints used by the upload check
+├── data/                 Prepared images (most are not in the repository, see below)
+├── paper/                Paper source, PDF, figures and the figure script
+├── tests/                Automatic tests (pytest)
+├── docs/                 Command reference and experiment notes
+├── notebooks/            Data exploration notebook
+├── old_experiments/      Early DenseNet fine-tuning code, kept for reference
+├── requirements.txt
+└── RESULTS.md            Every headline number with the file it comes from
+```
 
-**1. Install**
+## How it works
+
+1. **Clean the image.** The X-ray is converted to greyscale, padded to a square and resized to 512 x 512.
+2. **Check the input.** Files that are not chest X-rays, or that have invalid values or almost no contrast, go straight to human review.
+3. **Score with two models.** MedSigLIP and MedGemma each turn the image into features, and a small linear layer on each gives a Normal or Pneumonia score.
+4. **Calibrate and combine.** Both scores are calibrated and then combined with fixed weights (0.402 for MedSigLIP, 0.598 for MedGemma) that were learned on held-out validation images.
+5. **Decide.**
+   - If both models give the same class, that class is the answer.
+   - If they disagree, MedGemma writes a short description of the image. The answer is returned only if the combined score is above 0.70 and the description does not point to the other class. Otherwise the case is sent to a human.
+
+## Installation
+
+You need Python 3.12, about 8 GB of free disk space for the model weights, and a free Hugging Face account. A machine with an Apple Silicon GPU (MPS) is used if one is available; otherwise everything runs on the CPU.
 
 ```sh
+git clone https://github.com/vvek17/chest-xray-agentic-ai.git
+cd chest-xray-agentic-ai
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-**2. Get the model weights**
-
-The two backbones come from Hugging Face. Accept the terms for
-[medsiglip-448](https://huggingface.co/google/medsiglip-448) and
-[medgemma-1.5-4b-it](https://huggingface.co/google/medgemma-1.5-4b-it) on their pages, then:
+Both backbones are gated on Hugging Face. Accept the terms on the [medsiglip-448](https://huggingface.co/google/medsiglip-448) and [medgemma-1.5-4b-it](https://huggingface.co/google/medgemma-1.5-4b-it) pages, then log in once:
 
 ```sh
 hf auth login
 ```
 
-**3. Run**
+The weights are downloaded automatically the first time they are needed.
+
+## How to run it
+
+**Web app**
 
 ```sh
 streamlit run frontend/app.py --server.port 8502
 ```
 
-Open the page. The first tab is the hybrid model. Upload a chest X-ray and it answers, or tells
-you it needs a human.
+Open http://localhost:8502 and upload an X-ray on the **Analyze X-ray** tab. The other tabs let you try each model on its own, browse the saved evaluation results and read about the method.
 
-That is everything. You do not need anything else on this page.
-
-### What the hybrid does with your image
-
-This is Figure 4 of the paper.
-
-```
-Your X-ray
-   |
-   +-- Greyscale, pad to a square, resize to 512 x 512
-   +-- Very low contrast or invalid values?  -> human review
-   |
-   +-- MedSigLIP head gives a score    MedGemma head gives a score
-   +-- Both scores are calibrated and weighted (0.402 and 0.598)
-   |
-   +-- Do the heads agree?
-          Yes -> you get the answer straight away
-          No  -> MedGemma writes a short analysis of the image.
-                 Combined score above 0.70, and the text does not name the other class?
-                    Yes -> you get the answer
-                    No  -> it asks for a human instead of guessing
-```
-
-One command line prediction, without the web page:
+**One image from the command line**
 
 ```sh
-python -m backend.predict photo.png
+python -m backend.predict path/to/xray.png
 ```
 
----
+For a pneumonia X-ray from the original test set, the output looks like this:
 
-## I want to check everything
+```
+Status : accepted
+Message: Model output: Pneumonia (100.0% confidence). Research prototype: this is not a medical diagnosis.
+```
 
-The repository follows the paper. Each section of the paper has one folder in [research/](research/), and each folder has its own scripts, saved outputs and README.
+For an image the model is not confident about, such as `data/external/NIH/Normal/00000041_003.png` from a hospital it never saw:
+
+```
+Status : needs_review
+Message: This X-ray could not be classified reliably as Normal or Pneumonia. It needs review by a qualified professional.
+```
+
+Add `--2class` or `--4class` to see the raw scores of a single probe without the safety checks.
+
+**Tests**
+
+```sh
+python -m pytest -p no:cacheprovider
+```
+
+The suite has 134 tests. One of them, `test_supported_xrays[Pneumonia]`, is expected to fail: the model labels one viral pneumonia image as Normal with high confidence. The test is left as it is because it records a real model error.
+
+[docs/USAGE.md](docs/USAGE.md) lists the commands for training, data preparation and the external evaluations.
+
+## Configuration
+
+- **Settings** are in [backend/config.py](backend/config.py): supported labels, the upload-check limits (`XRAY_SIMILARITY_LIMIT`, `OUT_OF_SCOPE_LIMIT`, `CONFIDENCE_LIMIT`), folder paths and training settings. The hybrid cutoff of 0.70 is `DISAGREEMENT_CUTOFF` in [backend/conditional_review.py](backend/conditional_review.py).
+- **Model checkpoints** used by the app are already in the repository:
+  - `research/03_medsiglip_model/multisource_probe.pth` (MedSigLIP head)
+  - `research/04_medgemma_model/linear_probe.pt` (MedGemma head)
+  - `research/05_hybrid_model/controller_validation_policy.json` (calibration and weights)
+  - `models/` (initial probes and reference vectors for the upload check)
+- **Training data** is only needed to retrain or re-evaluate. Place the original dataset in `../Chest_X-ray/` with `Training`, `Validation` and `Testing` folders, then run `python -m training.data_check` to build `data/processed/`.
+- **Environment variables.** None are required. Hugging Face stores its login token itself after `hf auth login`. To run without network access once the weights are cached, set `HF_HUB_OFFLINE=1` and `TRANSFORMERS_OFFLINE=1`.
+- **App theme** is in [.streamlit/config.toml](.streamlit/config.toml). Reviews saved from the app go to `app_data/`, which is created on first use and is not committed.
+
+## Results
+
+The repository follows the paper. Each section has one folder in [research/](research/), and [research/README.md](research/README.md) is the best place to start.
 
 | Paper section | Folder | What it shows |
 |---|---|---|
-| IV. Initial Evaluation | [research/01_old_experiment](research/01_old_experiment/) | The first probes reached 95.63% inside and 6.5% on outside NIH images |
-| V. Finding the Cause | [research/02_finding_the_cause](research/02_finding_the_cause/) | File size and format alone reached 98.0%: a source shortcut |
-| VI-A, VI-B, VII-A | [research/03_medsiglip_model](research/03_medsiglip_model/) | Source-balanced data: Indiana rose from 0.650 to 0.888 |
-| VI-B, VI-C | [research/04_medgemma_model](research/04_medgemma_model/) | The MedGemma head: 107 of 120 correct |
-| VI-E, VII-B | [research/05_hybrid_model](research/05_hybrid_model/) | Fusion and deferral on 64 + 64 images |
-| VII-C | [research/06_chexpert_check](research/06_chexpert_check/) | CheXpert: sensitivity 90%, specificity 60% |
-| VII-D | [research/07_threshold_test](research/07_threshold_test/) | A 0.7 threshold overfit CheXpert, so the threshold stays at 0.5 |
-| VIII-A, VIII-B | [research/08_final_test_bangladesh](research/08_final_test_bangladesh/) | The final test: 92 of 100 pneumonia found, 25 deferred, 66 of 100 healthy images called pneumonia |
-| VIII-D | [research/09_written_analysis](research/09_written_analysis/) | MedGemma's written analysis said Normal for all 29 images |
-| VI-D, VIII-C | [research/10_post_hoc_review](research/10_post_hoc_review/) | Intervals, paired tests and the calibration check |
+| IV. Initial Evaluation | [01_old_experiment](research/01_old_experiment/) | The first probes reached 95.63% internally but 6.5% on outside NIH images |
+| V. Finding the Cause | [02_finding_the_cause](research/02_finding_the_cause/) | File size and format alone reached 98.0%: a source shortcut |
+| VI-A, VI-B, VII-A | [03_medsiglip_model](research/03_medsiglip_model/) | Source-balanced data raised Indiana accuracy from 0.650 to 0.888 |
+| VI-B, VI-C | [04_medgemma_model](research/04_medgemma_model/) | The MedGemma head: 107 of 120 correct |
+| VI-E, VII-B | [05_hybrid_model](research/05_hybrid_model/) | Fusion and deferral on 64 + 64 images |
+| VII-C | [06_chexpert_check](research/06_chexpert_check/) | CheXpert: sensitivity 90%, specificity 60% |
+| VII-D | [07_threshold_test](research/07_threshold_test/) | A 0.7 threshold overfit CheXpert, so the threshold stays at 0.5 |
+| VIII-A, VIII-B | [08_final_test_bangladesh](research/08_final_test_bangladesh/) | Final test: 92 of 100 pneumonia cases found, but 66 of 100 healthy images called pneumonia |
+| VIII-D | [09_written_analysis](research/09_written_analysis/) | MedGemma's written analysis said Normal for all 29 images |
+| VI-D, VIII-C | [10_post_hoc_review](research/10_post_hoc_review/) | Confidence intervals, paired tests and a calibration check |
 
-Start with [research/README.md](research/README.md). [RESULTS.md](RESULTS.md) lists every main number with its source file, and [docs/USAGE.md](docs/USAGE.md) lists every command.
+In short: the first model looked excellent but had learned which hospital each image came from. Rebuilding the data to remove that shortcut lowered internal accuracy and improved results on unseen hospitals. On the final outside test, the system rarely missed pneumonia but flagged most healthy images as pneumonia. [RESULTS.md](RESULTS.md) lists every main number with its source file.
 
-### Where everything else is
+## Technologies
 
-| Folder | What it holds |
-|---|---|
-| [paper/](paper/) | The paper source, PDF, figures, figure script and backups of earlier versions |
-| [backend/](backend/), [frontend/](frontend/) | The deployed system and the Streamlit app |
-| [training/](training/), [prompt_engineering/](prompt_engineering/) | Code shared by several experiments |
-| [models/](models/) | The initial probe checkpoints from Section IV. The app's legacy upload check still uses them. |
-| [tests/](tests/) | Automatic tests. Run them with `python -m pytest`. |
-| `app_data/` | The app's local review database. The app creates it on first use, and it is not on GitHub. |
-| [reports/](reports/), [docs/](docs/) | The results register, summary tables and guides |
-| Presentation folders | The capstone and workflow slide decks |
-
-### The models, by name
-
-**Nothing was fine-tuned.** Both backbones stay frozen. The only thing ever trained is a single linear layer, which is why each checkpoint is 21 to 30 KB.
-
-| Name | File | Classes | Trained on |
-|---|---|---|---|
-| MedSigLIP backbone | `google/medsiglip-448` | None | **Never trained. Frozen.** |
-| MedGemma backbone | `google/medgemma-1.5-4b-it` | None | **Never trained. Frozen.** |
-| MedSigLIP head (live) | `research/03_medsiglip_model/multisource_probe.pth` | Normal, Pneumonia | 1,400 images, Guangzhou + NIH |
-| MedGemma head (live) | `research/04_medgemma_model/linear_probe.pt` | Normal, Pneumonia | 30 images |
-| Hybrid controller (live) | `research/05_hybrid_model/controller_validation_policy.json` | None | Tuned on 64 held-out images |
-| Initial four-class probe | `models/probe_medsiglip-448.pth` | COVID-19, Normal, Pneumonia, TB | 10,777 train, 1,994 val, 2,791 test |
-| Initial two-class probe | `models/probe_medsiglip-448_2class.pth` | Normal, Pneumonia | 5,385 train, 994 val, 1,393 test |
-| Upload-check averages | `models/xray_averages_medsiglip-448.pt` | None | Reference vectors, not a classifier |
-
-### The headline finding
-
-The first classifier reached 95.63% on its own test data and 6.5% on 200 outside NIH images. The internal classes came from different sources, so the model learned the source alongside the disease. A source-balanced rebuild lowered internal accuracy and raised unseen-hospital accuracy. On the final test, the system rarely missed pneumonia but called most healthy images pneumonia. The paper reports these failures in full.
-
----
-
-## Scope
-
-A research prototype for studying image classification. Not a medical device. Not a basis for
-any decision about a real patient. The [project overview](PROJECT_SHOWCASE.md) states the
-limitations in full.
+- Python 3.12, PyTorch, Hugging Face Transformers
+- [MedSigLIP-448](https://huggingface.co/google/medsiglip-448) and [MedGemma 1.5 4B](https://huggingface.co/google/medgemma-1.5-4b-it), both frozen
+- scikit-learn, NumPy, SciPy and pandas for training and evaluation
+- Streamlit for the web app
+- Matplotlib for figures, LaTeX for the paper
+- pytest for testing

@@ -31,9 +31,7 @@ from transformers import AutoModel, AutoProcessor
 
 from backend import config
 
-# ============================================================
 # SETTINGS
-# ============================================================
 CLASSES = ["Normal", "Pneumonia"]
 MAKE_NUMBERS_FROM_PHOTOS = False  # True  = step 1 runs: MedSigLIP looks at all photos (about 20 min)
                                   # False = reuse the numbers saved by your last run (seconds)
@@ -48,9 +46,6 @@ PHOTOS_AT_ONCE = 32               # how many photos MedSigLIP looks at together
 IMAGE_TYPES = [".png", ".jpg", ".jpeg"]
 
 
-# ============================================================
-# STEP 1: MedSigLIP turns every photo into 1152 numbers
-# ============================================================
 def load_medsiglip():
     """Load MedSigLIP. It is frozen: it is only used, never trained."""
     print(f"Loading {MEDSIGLIP_NAME} ...")
@@ -123,9 +118,6 @@ def get_numbers(split, medsiglip):
     return numbers, labels, medsiglip
 
 
-# ============================================================
-# STEP 2: Train the linear probe
-# ============================================================
 def train_probe(train_X, train_y, val_X, val_y, activation="sigmoid"):
     torch.manual_seed(config.SEED)        # same result every run
 
@@ -151,18 +143,16 @@ def train_probe(train_X, train_y, val_X, val_y, activation="sigmoid"):
     best_weights = None
 
     for epoch in range(EPOCHS):
-        # ---- Learn ----
         probe.train()
         order = torch.randperm(len(train_X))
         for start in range(0, len(order), BATCH_SIZE):
             batch = order[start:start + BATCH_SIZE]
-            optimizer.zero_grad()                          # 1. forget the old fixes
-            guesses = probe(train_X[batch])                # 2. the probe guesses
-            loss = loss_function(guesses, targets[batch])  # 3. how wrong?
-            loss.backward()                                # 4. find how to fix it
-            optimizer.step()                               # 5. fix it a little
+            optimizer.zero_grad()
+            guesses = probe(train_X[batch])
+            loss = loss_function(guesses, targets[batch])
+            loss.backward()
+            optimizer.step()
 
-        # ---- Check on Validation ----
         # The highest score still wins, exactly as before: sigmoid does not change the
         # order of the scores, so the accuracy can be compared with the old runs.
         probe.eval()
@@ -187,9 +177,6 @@ def train_probe(train_X, train_y, val_X, val_y, activation="sigmoid"):
     return probe, mean, std, best_epoch
 
 
-# ============================================================
-# STEP 3: Test
-# ============================================================
 def test_probe(probe, mean, std, test_X, test_y):
     with torch.no_grad():
         predicted = probe((test_X - mean) / std).argmax(dim=1)
@@ -215,16 +202,12 @@ def test_probe(probe, mean, std, test_X, test_y):
         print(row)
 
 
-# ============================================================
-# Run everything
-# ============================================================
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--activation", choices=("sigmoid", "softmax"), default="sigmoid")
     activation = parser.parse_args().activation
     print("Classes:", CLASSES)
 
-    # ---- STEP 1: numbers for every photo ----
     medsiglip = None          # loaded only if we need it
     train_X, train_y, medsiglip = get_numbers("Training", medsiglip)
     val_X, val_y, medsiglip = get_numbers("Validation", medsiglip)
@@ -232,12 +215,10 @@ def main():
     print(f"Training: {len(train_y)} X-rays | Validation: {len(val_y)} | Testing: {len(test_y)}")
     print()
 
-    # ---- STEP 2 and 3: train and test the probe ----
 
     probe, mean, std, best_epoch = train_probe(train_X, train_y, val_X, val_y, activation)
     test_probe(probe, mean, std, test_X, test_y)
 
-    # ---- STEP 4: Save ----
     save_path = SAVE_PATH.with_stem(f"{SAVE_PATH.stem}_softmax") if activation == "softmax" else SAVE_PATH
     config.MODEL_DIR.mkdir(parents=True, exist_ok=True)
     torch.save({"weights": probe.state_dict(), "mean": mean, "std": std,

@@ -2,7 +2,7 @@
 Prompt engineering with MedGemma.
 
 What you do:
-  1. Write a prompt in prompt_engineering/prompts.py
+  1. Write a prompt in prompt_experiments/prompts.py
   2. Choose MODE below and press Run
   3. Read the answers, improve the prompt, and run again
 
@@ -18,14 +18,12 @@ from pathlib import Path
 # Let the VS Code Run button find the project folders
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from prompt_engineering import prompts
+from prompt_experiments import prompts
 from backend.medgemma import ask_medgemma, load_medgemma, read_answer
-from prompt_engineering.photos import get_examples, get_photos, save_log
+from prompt_experiments.photos import get_examples, get_photos, save_log
 
 
-# ============================================================
 # SETTINGS: change these
-# ============================================================
 MODE = "validate"                               # "try", "validate" or "test"
 CLASSES = ["Normal", "Pneumonia"]          # the classes MedGemma must choose from
 
@@ -42,11 +40,7 @@ PHOTOS_PER_CLASS = {"try": 10, "validate": 20, "test": 70}
 PART_FOR_MODE = {"try": "train", "validate": "val", "test": "test"}
 
 
-# ============================================================
-# The main program
-# ============================================================
 def main():
-    # ---- 1. Which prompt? ----
     # A probe has no prompt: it only looks at the picture. So this part is
     # printed only when MedGemma is answering.
     version = prompts.CURRENT_VERSION
@@ -60,20 +54,17 @@ def main():
         print("Model:", WHO, "(no prompt: it only looks at the X-ray)")
     print()
 
-    # ---- 2. Which photos? ----
     part = PART_FOR_MODE[MODE]
     number_of_photos = PHOTOS_PER_CLASS[MODE] * len(CLASSES)   # for example 10 x 2 = 20
     photos = get_photos(part, number_of_photos, CLASSES)
     print("Mode:", MODE, "|", len(photos), "photos |", "Classes:", CLASSES)
 
-    # ---- 2b. Few-shot examples? (only if the prompt asks for them) ----
     examples = []
     examples_per_class = prompt.get("examples_per_class", 0)
     if examples_per_class > 0:
         examples = get_examples(CLASSES, examples_per_class)
         print("Few-shot examples:", len(examples), "solved examples are shown before each question")
 
-    # ---- 3. Load whoever is answering ----
     medgemma = None
     classifier = None
     if WHO == "medgemma":
@@ -85,7 +76,6 @@ def main():
                       "2class": PROBE_2_CLASSES}[WHO]
         classifier = load_classifier(probe_path)
 
-    # ---- 4. Ask about every photo ----
     results = []
     number_correct = 0
 
@@ -121,12 +111,10 @@ def main():
             print(f"  {WHO} said:", answer.replace("\n", " / "))
             print("  Read as      :", predicted, "->", mark)
 
-    # ---- 5. Accuracy ----
     print()
     accuracy = number_correct / len(photos) * 100
     print("Accuracy:", number_correct, "/", len(photos), "=", round(accuracy, 1), "%")
 
-    # ---- 6. Confusion matrix: what did MedGemma say for each true class? ----
     print()
     print(f"What {WHO} said for each true class:")
     for true_class in CLASSES:
@@ -138,7 +126,6 @@ def main():
                 counts[result["predicted"]] = counts[result["predicted"]] + 1
         print(" ", true_class, "->", counts)
 
-    # ---- 7. Save every answer ----
     print()
     save_log(results, version, CLASSES, part)
 

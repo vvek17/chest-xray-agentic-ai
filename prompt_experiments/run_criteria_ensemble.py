@@ -1,6 +1,6 @@
 """Compare criteria prompts on 20 dev / 40 validation cases, then NIH 200.
 
-Run: python -m prompt_engineering.run_criteria_ensemble
+Run: python -m prompt_experiments.run_criteria_ensemble
 No fine-tuning. Resume from per-case CSV logs; lock selection before NIH inference.
 The previously reviewed 40 NIH cases are reported separately from the other 160.
 """
@@ -19,8 +19,8 @@ from backend.medgemma import ask_medgemma, load_medgemma
 from backend.zero_shot_ensemble import (
     PROMPTS_V2, PROMPTS_V2_SOFTENED, ensemble_answer, load_zero_shot, parse_label, zero_shot_scores,
 )
-from prompt_engineering.prompts import PROMPTS as LEGACY_PROMPTS
-from prompt_engineering.run_zero_shot_ensemble import evaluate_rows
+from prompt_experiments.prompts import PROMPTS as LEGACY_PROMPTS
+from prompt_experiments.run_zero_shot_ensemble import evaluate_rows
 
 OUT = config.PROJECT_ROOT / "outputs/criteria_ensemble_v2_softened"
 OLD = config.PROJECT_ROOT / "outputs/zero_shot_ensemble"

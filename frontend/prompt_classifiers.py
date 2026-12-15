@@ -6,7 +6,7 @@ from torch.nn.functional import normalize
 
 from backend import config
 from backend.clean_image import clean_xray
-from prompt_enginnering import medsiglip_prompt
+from app_prompts import medsiglip_prompt
 from training import train_medgemma
 
 DEFAULT_PROMPT = (

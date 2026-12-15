@@ -8,9 +8,10 @@ The file is kept here so the old prompt work stays complete and readable. It is 
 `tests/`, and `pytest.ini` sets `testpaths = tests`, so pytest does not collect it and the
 test suite stays green.
 
-The script it belongs with, `prompt_engineering/run_prompt_logs.py`, imports the same removed
-names. It is left in place because Python imports `prompt_engineering` by that path, but it
-will not run against the current app either.
+The script it belongs with, `prompt_experiments/run_prompt_logs.py` (the folder was called
+`prompt_engineering` when this test was written), imports the same removed names. It is left
+in place because Python imports it from that folder, but it will not run against the current
+app either.
 
 ## Second stale test
 

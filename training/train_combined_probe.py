@@ -42,9 +42,7 @@ import torch.nn as nn
 
 from backend import config
 
-# ============================================================
 # SETTINGS (the same ones as the two old probes, so the test is fair)
-# ============================================================
 SOFTMAX_PATH = config.MODEL_DIR / "probe_medsiglip-448_softmax.pth"
 SIGMOID_PATH = config.MODEL_DIR / "probe_medsiglip-448_sigmoid.pth"
 SAVE_PATH = config.MODEL_DIR / "probe_medsiglip-448_combined.pth"
@@ -56,9 +54,6 @@ LEARNING_RATE = 0.001
 BATCH_SIZE = 64
 
 
-# ============================================================
-# STEP 1: load the saved numbers and the two old probes
-# ============================================================
 def get_numbers(split):
     """The 1152 numbers of every X-ray in one split (made by train_probe.py)."""
     path = config.FEATURES_DIR / f"medsiglip-448_{split}.pt"
@@ -106,9 +101,6 @@ def make_votes(numbers, softmax_parts, sigmoid_parts):
                       ask_old_probe(sigmoid_parts, numbers, "sigmoid")], dim=1)
 
 
-# ============================================================
-# STEP 2: train the new layer, and stop early
-# ============================================================
 def train_combined(train_votes, train_y, val_votes, val_y):
     torch.manual_seed(config.SEED)        # same result every run
 
@@ -125,20 +117,18 @@ def train_combined(train_votes, train_y, val_votes, val_y):
 
     print(f"Training the new layer (stops early after {PATIENCE} epochs with no progress)")
     for epoch in range(1, MAX_EPOCHS + 1):
-        # ---- Learn ----
         combined.train()
         order = torch.randperm(len(train_votes))
         total_loss = 0.0
         for start in range(0, len(order), BATCH_SIZE):
             batch = order[start:start + BATCH_SIZE]
-            optimizer.zero_grad()                           # 1. forget the old fixes
-            guesses = combined(train_votes[batch])          # 2. the layer guesses
-            loss = loss_function(guesses, train_y[batch])   # 3. how wrong?
-            loss.backward()                                 # 4. find how to fix it
-            optimizer.step()                                # 5. fix it a little
+            optimizer.zero_grad()
+            guesses = combined(train_votes[batch])
+            loss = loss_function(guesses, train_y[batch])
+            loss.backward()
+            optimizer.step()
             total_loss += loss.item() * len(batch)
 
-        # ---- Check on Validation ----
         combined.eval()
         with torch.no_grad():
             train_guesses = combined(train_votes)
@@ -171,9 +161,6 @@ def train_combined(train_votes, train_y, val_votes, val_y):
     return combined, best_epoch, history
 
 
-# ============================================================
-# STEP 3: test, and draw the curves
-# ============================================================
 def test_combined(combined, test_votes, test_y):
     with torch.no_grad():
         predicted = combined(test_votes).argmax(dim=1)
@@ -225,9 +212,6 @@ def draw_curves(history, best_epoch):
     print("Curves saved:", CURVES_PATH)
 
 
-# ============================================================
-# Run everything
-# ============================================================
 def main():
     print("Loading the two old probes (frozen) ...")
     softmax_parts = load_old_probe(SOFTMAX_PATH)

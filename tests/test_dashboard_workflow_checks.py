@@ -5,7 +5,7 @@ from unittest.mock import Mock
 from PIL import Image
 import pytest
 
-from prompt_engineering import check_dashboard_workflow as checks
+from prompt_experiments import check_dashboard_workflow as checks
 
 
 def result(decision, status='accepted'):

@@ -1,5 +1,5 @@
 import pytest
-from prompt_engineering.evaluate_medgemma import metrics
+from prompt_experiments.evaluate_medgemma import metrics
 
 
 def test_unparsed_answers_count_as_missed_cases():

@@ -2,7 +2,7 @@
 
 A critical review of `paper/main.tex` against the saved project results. No model was trained, retrained or rerun. All new numbers come from saved prediction files and are reproduced by `audit.py`, which writes `results.json`. `make_calibration_figure.py` draws `paper/figures/bangladesh_calibration.png`.
 
-Backups of the paper before this review are in `paper/backup/`.
+Backups of the paper from before this review were stored in `paper/backup/`. That folder is no longer part of the repository, but the files remain in its git history.
 
 ## Verified: paper numbers that match the saved files
 

@@ -25,18 +25,16 @@ def learn_one_epoch(model, train_batches, loss_function, optimizer):
     model.train()   # "learning mode"
 
     for photos, answers in train_batches:
-        # photos  = 32 X-rays (as numbers)
-        # answers = the 32 correct diseases (0 = Covid-19, 1 = Normal, 2 = Pneumonia)
         photos = photos.to(config.DEVICE)
         answers = answers.to(config.DEVICE)
 
-        optimizer.zero_grad()                       # 1. forget the old fixes
+        optimizer.zero_grad()
 
-        guesses = model(photos)                     # 2. the model guesses
-        loss = loss_function(guesses, answers)      # 3. how wrong are the guesses?
+        guesses = model(photos)
+        loss = loss_function(guesses, answers)
 
-        loss.backward()                             # 4. find how to fix the model
-        optimizer.step()                            # 5. fix the model a little (= learning!)
+        loss.backward()
+        optimizer.step()
 
 
 def check_accuracy(model, batches):
@@ -62,10 +60,8 @@ def check_accuracy(model, batches):
 
 
 def main():
-    # STEP 1: Same "random" every run, so results can be compared
     set_seed(config.SEED)
 
-    # STEP 2: Load the photos
     train_photos = load_photos(config.TRAIN_DIR)
     val_photos = load_photos(config.VAL_DIR)
 
@@ -77,15 +73,12 @@ def main():
     train_batches = make_batches(train_photos, shuffle=True)
     val_batches = make_batches(val_photos, shuffle=False)
 
-    # STEP 3: Build the model and move it to the GPU
     model = build_model(pretrained=True)
     model = model.to(config.DEVICE)
 
-    # STEP 4: Tools for learning
     loss_function = nn.CrossEntropyLoss()       # measures HOW WRONG the guesses are
     optimizer = torch.optim.Adam(model.parameters(), lr=config.LEARNING_RATE)  # fixes the model
 
-    # STEP 5: Train, and keep the BEST model
     best_accuracy = 0
 
     for epoch in range(config.EPOCHS):
