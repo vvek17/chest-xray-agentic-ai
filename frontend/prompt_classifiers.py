@@ -34,11 +34,6 @@ def model_result(classes, classifier_scores, prompt_scores, *, findings="", unce
     }
 
 
-def winning_label(classes, classifier_scores, prompt_scores):
-    """Give the saved classifier and the prompt equal weight."""
-    return model_result(classes, classifier_scores, prompt_scores)["label"]
-
-
 def medsiglip_image_features(classifier, images, *, normalize_on_cpu=False):
     """Encode images that have already gone through MedSigLIP preprocessing."""
     model = classifier["model"]

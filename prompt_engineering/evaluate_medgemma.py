@@ -16,7 +16,7 @@ from sklearn.metrics import classification_report, confusion_matrix, accuracy_sc
 
 from backend import config
 from backend.medgemma import ask_medgemma, load_medgemma, read_answer, MEDGEMMA_NAME
-from prompt_engineering.photos import get_photos, get_examples, load_split, LOG_DIR
+from prompt_engineering.photos import get_examples, load_split, LOG_DIR
 from prompt_engineering.prompts import PROMPTS
 
 CLASSES = ['Normal', 'Pneumonia']

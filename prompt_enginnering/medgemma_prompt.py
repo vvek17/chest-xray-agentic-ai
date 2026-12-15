@@ -3,7 +3,6 @@
 import argparse
 import csv
 import fcntl
-import hashlib
 import json
 import re
 from pathlib import Path

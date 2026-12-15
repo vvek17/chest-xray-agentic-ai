@@ -11,7 +11,6 @@ import torch
 from PIL import Image
 from torch import nn
 
-from backend import config
 from backend.clean_image import clean_xray
 from backend.medgemma import MEDGEMMA_NAME, load_medgemma
 from backend.zero_shot_ensemble import MODEL_NAME, load_zero_shot

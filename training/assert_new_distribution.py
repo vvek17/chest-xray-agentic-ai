@@ -2,7 +2,6 @@
 
 import concurrent.futures
 import json
-from collections import defaultdict
 from pathlib import Path
 
 from training.create_new_distribution import NEW_SPLITS, OUTPUT, build_groups, read_csv, sha256
