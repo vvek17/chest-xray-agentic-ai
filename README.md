@@ -103,7 +103,7 @@ Add `--2class` or `--4class` to see the raw scores of a single probe without the
 python -m pytest -p no:cacheprovider
 ```
 
-The suite has 134 tests. One of them, `test_supported_xrays[Pneumonia]`, is expected to fail: the model labels one viral pneumonia image as Normal with high confidence. The test is left as it is because it records a real model error.
+The expected result is 133 passed and 1 xfailed. The expected failure, `test_supported_xrays[Pneumonia]`, records a real model error: one viral pneumonia image is labelled Normal with high confidence. The image is kept in the test set on purpose.
 
 [docs/USAGE.md](docs/USAGE.md) lists the commands for training, data preparation and the external evaluations.
 

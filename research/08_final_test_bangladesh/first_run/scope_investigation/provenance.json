@@ -8,6 +8,6 @@
   "scope_threshold": 0.2,
   "downstream_score_threshold": 0.8,
   "similarity_threshold": 0.43,
-  "bangladesh_results_sha256": "3946466d32fa658f80ceaaffb244bee773835e96711e2550220715a5e66fa608",
+  "bangladesh_results_sha256": "beb7cc3cce3b0d1f714795415af8480f34bdcee12a2080d794011a5821bd3e2c",
   "device": "mps"
 }

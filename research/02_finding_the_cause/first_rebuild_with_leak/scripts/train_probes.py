@@ -18,7 +18,7 @@ import torch
 from torch import nn
 from PIL import Image
 
-sys.path.insert(0, "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia")
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..")))
 from backend import config
 from transformers import AutoModel, AutoProcessor
 

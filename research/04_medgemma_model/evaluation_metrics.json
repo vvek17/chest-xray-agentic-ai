@@ -50,8 +50,8 @@
     }
   },
   "source_manifest": "results/multisource_corrected/dataset_manifest.csv",
-  "source_manifest_sha256": "5bca836aa16a911de0c80f10014c55c3f9e234e3f8c10c6577ea75ca3539811d",
-  "selected_manifest_sha256": "eaf4f3378697712ba4231a733dd5dc2e95c3d2d4bc3b29d87147e407f7c325ab",
+  "source_manifest_sha256": "ed02347c31a90b840e1e3de6bff54c7feb014017091b56210f5735834979574a",
+  "selected_manifest_sha256": "3aab48f05f4613b64462f0f6a9eff460309e2006f3c795e2086bc76ea1827f0c",
   "grouping_check": "220 distinct source-qualified groups, file paths, processed hashes, and source hashes",
   "training_seconds": 0.01174958294723183,
   "feature_extraction_seconds": {

@@ -14,8 +14,8 @@ from PIL import Image
 from scipy.fft import dctn
 from scipy.stats import mannwhitneyu, fisher_exact
 
-ROOT = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
-DATA = "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_CheXpert_Unseen"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+DATA = os.path.dirname(ROOT) + "/Chest_X-ray_CheXpert_Unseen"
 OUT = ROOT + "/results/normal_misclassification_analysis"
 
 rows = [r for r in csv.DictReader(open(OUT + "/predictions_with_all_labels.csv"))

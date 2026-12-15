@@ -17,14 +17,14 @@
   "prior_distinct_file_hashes": 19996,
   "prior_unreadable": [],
   "local_source_roots": [
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray",
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/processed",
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/new_distribution",
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource",
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Multisource_v2",
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/data/external",
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_Independent_IU",
-    "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_CheXpert_Unseen"
+    "../Chest_X-ray",
+    "data/processed",
+    "data/new_distribution",
+    "../Chest_X-ray_Multisource",
+    "../Chest_X-ray_Multisource_v2",
+    "data/external",
+    "../Chest_X-ray_Independent_IU",
+    "../Chest_X-ray_CheXpert_Unseen"
   ],
   "exact_prior_matches_in_test": 0,
   "possible_near_prior_matches_in_test": 1,

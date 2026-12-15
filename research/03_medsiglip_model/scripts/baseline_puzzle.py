@@ -7,7 +7,7 @@ import csv, json, os, sys
 import numpy as np, torch
 from torch import nn
 from PIL import Image
-ROOT="/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
+ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 sys.path.insert(0, ROOT)
 from backend import config
 from backend.clean_image import clean_xray

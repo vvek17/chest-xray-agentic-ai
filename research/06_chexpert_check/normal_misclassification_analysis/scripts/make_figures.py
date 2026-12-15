@@ -12,8 +12,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ROOT = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
-DATA = "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray_CheXpert_Unseen"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+DATA = os.path.dirname(ROOT) + "/Chest_X-ray_CheXpert_Unseen"
 OUT = ROOT + "/results/normal_misclassification_analysis"
 sys.path.insert(0, ROOT)
 from backend import config

@@ -180,7 +180,7 @@ def run_images(directory, name, prompt, cases, processor, model, device):
         raise ValueError(f"Saved {name} predictions are out of order.")
     with path.open("a", encoding="utf-8") as handle:
         for case in cases[len(rows):]:
-            image_path = Path(case["path"])
+            image_path = (baseline.ROOT / case["path"]).resolve()
             if baseline.file_sha256(image_path) != case["sha256"]:
                 raise ValueError(f"Image changed: {image_path}")
             start = perf_counter()

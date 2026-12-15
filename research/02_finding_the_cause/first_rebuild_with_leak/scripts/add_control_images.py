@@ -12,8 +12,9 @@
 # ============================================================
 import csv, os, random, re, collections
 
-ORIGINAL = "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray"
-RESULTS  = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia/results/multisource_rebuild"
+PROJECT  = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+ORIGINAL = os.path.dirname(PROJECT) + "/Chest_X-ray"
+RESULTS  = PROJECT + "/results/multisource_rebuild"
 CAP, EXTRA_WANTED, SEED = 3, 350, 42
 
 cohort = list(csv.DictReader(open(RESULTS + "/cohort_selection.csv")))

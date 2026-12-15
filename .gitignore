@@ -30,7 +30,7 @@ data/new_distribution/*
 # OS / editor
 .DS_Store
 
-# Node packages for the presentation decks (reinstall with npm install)
+# Node packages
 node_modules/
 
 # Local copy of the Bangladesh test images. The dataset is not ours to redistribute.
@@ -46,10 +46,6 @@ Hybrid_Tested_Dataset_Bangladesh/
 .run.lock
 .bangladesh.lock
 
-# The capstone presentation is kept locally, not on GitHub.
-Capstone_Final_Presentation/
-Workflow_Presentation
-
 # The app's local review database. The app creates this folder when it saves a review.
 app_data/
 
@@ -58,7 +54,6 @@ app_data/
 /logs/
 /reports/
 *.log
-!research/**/*.log
 
 # Test, lint and build caches
 .pytest_cache/
@@ -74,17 +69,6 @@ paper/*.out
 paper/*.toc
 paper/*.synctex.gz
 
-# Personal notes, backups and AI assistant files
-paper/backup/
-docs/prompts/
-ppts/codex_*
-CLAUDE.md
-.claude/
-prompt*.txt
-notes.txt
-ideas.md
-chatgpt_*
-todo*
-TODO*
+# Editor backups
 *.bak
 *~

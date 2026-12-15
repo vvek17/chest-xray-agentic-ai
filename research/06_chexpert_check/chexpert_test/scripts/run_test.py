@@ -14,7 +14,7 @@ from torch import nn
 from PIL import Image
 from sklearn.metrics import roc_auc_score, roc_curve
 
-ROOT = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 sys.path.insert(0, ROOT)
 from backend import config
 from transformers import AutoModel, AutoProcessor

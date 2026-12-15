@@ -15,7 +15,7 @@ import torch
 from torch import nn
 from PIL import Image
 
-ROOT = "/Users/vivek/Desktop/Alzaimer-AgenticAI/chest-xray-pneumonia"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 sys.path.insert(0, ROOT)
 from backend import config
 from backend.clean_image import clean_xray
@@ -132,7 +132,7 @@ def load_test_sets():
     # 1. the project's own original test pictures
     original = []
     for label in CLASSES:
-        folder = "/Users/vivek/Desktop/Alzaimer-AgenticAI/Chest_X-ray/Testing/" + label
+        folder = os.path.dirname(ROOT) + "/Chest_X-ray/Testing/" + label
         for name in sorted(os.listdir(folder)):
             if name.lower().endswith((".png", ".jpg", ".jpeg")):
                 original.append((os.path.join(folder, name), label))

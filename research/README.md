@@ -41,3 +41,7 @@ Folders whose names start with a number cannot be imported by Python. The app th
 ## Data that is not in this repository
 
 The X-ray images are not committed, because they are large and some are not ours to redistribute. The scripts expect them next to the project folder, for example `../Chest_X-ray_Multisource_v2/` and `Hybrid_Tested_Dataset_Bangladesh/`. Each README names the data it needs.
+
+## Saved paths
+
+Saved manifests and result files store image paths relative to the project root, and datasets outside the project as `../<folder>/`. Run the scripts from the project root. The files originally held absolute paths from the machine they were made on; these were replaced without changing any other value. Because that changed the files' SHA-256 fingerprints, [fingerprint_changes.json](fingerprint_changes.json) lists the old and new fingerprint of every affected file.

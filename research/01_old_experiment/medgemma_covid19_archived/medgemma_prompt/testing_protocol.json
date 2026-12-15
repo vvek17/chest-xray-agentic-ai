@@ -3,7 +3,7 @@
   "label_field": "\nLabel:",
   "max_findings_tokens": 48,
   "weights": "91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b",
-  "split_sha256": "5de8d840b6e15453150c27fe80a69177d37d88f3035d599e6d44e60ae1bf197f",
+  "split_sha256": "90b10aa6934fec2482b6fda68ecf69e4083203652b6aa69b860b6cb0f34e58b8",
   "scorer_sha256": "57ab38ff30580cc7b1f08ce2d3fd09b5a34ed53b08ce9b8710c237b5ce73f0d2",
   "device": "mps",
   "torch": "2.14.0",

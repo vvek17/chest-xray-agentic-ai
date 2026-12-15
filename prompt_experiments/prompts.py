@@ -12,8 +12,7 @@ CURRENT_VERSION = "2c_fs1"
 
 PROMPTS = {
     # Hint + score: show the binary hint and rescaled score to MedGemma.
-    # Exact user-supplied wording; confidence here is not calibrated certainty.
-    # Result: not evaluated yet.
+    # The confidence shown is not a calibrated probability.
     "with_score": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -24,7 +23,6 @@ PROMPTS = {
         "max_tokens": 10,
     },
     # Hint only: show the classifier label without its numerical score.
-    # Exact user-supplied wording. Result: not evaluated yet.
     "label_only": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -35,7 +33,6 @@ PROMPTS = {
         "max_tokens": 10,
     },
     # Double-check: ask for image review before overriding the scored hint.
-    # Exact user-supplied wording. Result: not evaluated yet.
     "double_check": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -50,7 +47,6 @@ PROMPTS = {
     # App: Hint + score. Same instructions as hybrid_confidence_v1.
     # Hybrid v1: add the four-class probe's binary hint and winning score.
     # Scores are uncalibrated; do not present them as diagnostic probabilities.
-    # Result: not evaluated yet; compare on the locked hybrid manifests.
     "with_score_previous_v1": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -67,7 +63,6 @@ PROMPTS = {
     # App: Hint only. Same instructions as hybrid_label_v1.
     # Hybrid v2: show only the hint label, removing the numeric score.
     # Everything else, including the few-shot examples, stays fixed.
-    # Result: not evaluated yet.
     "label_only_previous_v1": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -82,7 +77,6 @@ PROMPTS = {
     # App: Double-check. Review the image before considering the hint.
     # Hybrid v3: change the label-only decision rule to verify, then override.
     # Do not request an explanation; the parser requires a single label.
-    # Result: not evaluated yet.
     "double_check_previous_v1": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -98,7 +92,6 @@ PROMPTS = {
     # Legacy versions remain available for earlier evaluation manifests.
     # Hybrid v1: add the four-class probe's binary hint and winning score.
     # Scores are uncalibrated; do not present them as diagnostic probabilities.
-    # Result: not evaluated yet; compare on the locked hybrid manifests.
     "hybrid_confidence_v1": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -114,7 +107,6 @@ PROMPTS = {
     },
     # Hybrid v2: show only the hint label, removing the numeric score.
     # Everything else, including the few-shot examples, stays fixed.
-    # Result: not evaluated yet.
     "hybrid_label_v1": {
         "system": "You are an expert radiologist.",
         "user": (
@@ -128,7 +120,6 @@ PROMPTS = {
     },
     # Hybrid v3: change the label-only decision rule to verify, then override.
     # Do not request an explanation; the parser requires a single label.
-    # Result: not evaluated yet.
     "hybrid_verify_v1": {
         "system": "You are an expert radiologist.",
         "user": (
